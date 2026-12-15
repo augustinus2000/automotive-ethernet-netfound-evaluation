@@ -282,4 +282,4 @@ The full list of 26 references is in the paper.
 
 ## License
 
-The code written for this study is released under the MIT License (see [`LICENSE`](LICENSE) for its scope). The pktcap tokenizer is derived from netFound and remains under netFound's MIT license. Datasets, the netFound checkpoint, and external repositories are not included and keep their own terms; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
+The code written for this study is released under the MIT License ([`LICENSE`](LICENSE)); its scope is stated in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md). The pktcap tokenizer is derived from netFound and remains under netFound's MIT license. Datasets, the netFound checkpoint, and external repositories are not included and keep their own terms; see [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).

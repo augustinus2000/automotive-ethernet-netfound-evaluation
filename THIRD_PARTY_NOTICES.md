@@ -3,6 +3,15 @@
 This repository does **not** redistribute datasets, model weights, or third-party source code,
 except for one file derived from netFound (below).
 
+## License scope of this repository
+
+The MIT License in [`LICENSE`](LICENSE) (Copyright (c) 2026 Junhyeok Im) covers the code written
+for this study (`repro/`, `setup/`, `figures/src/`).
+`netfound_overlay/pre_process_src/Tokenize_subflow_meta_pktcap.py` is derived from netFound and
+remains under netFound's MIT license (Copyright (c) 2025 Systems & Networking Lab, UCSB), reproduced
+below. The datasets, the netFound code and checkpoint, and the other external repositories are not
+part of this repository and keep their own terms.
+
 ## netFound (code, MIT License)
 
 `netfound_overlay/pre_process_src/Tokenize_subflow_meta_pktcap.py` is derived from
