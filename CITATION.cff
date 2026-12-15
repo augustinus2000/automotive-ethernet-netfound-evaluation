@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use the code or results in this repository, please cite it using the metadata below. The scope of the MIT license is described in THIRD_PARTY_NOTICES.md."
+type: software
+title: "Evaluating Frozen netFound-small for Automotive Ethernet Intrusion Detection: Input Coverage and Simple Traffic Baselines"
+abstract: >-
+  Research software and results for evaluating a frozen netFound-small network
+  foundation model on automotive Ethernet intrusion detection (TOW-IDS and
+  CarDS): input coverage of the preprocessing pipeline, frozen-model kNN
+  detection, validation-calibrated thresholds, and simple traffic baselines.
+  The accompanying manuscript was prepared for a graduate course assignment
+  and has not been submitted for peer review or formally published.
+authors:
+  - family-names: Im
+    given-names: Junhyeok
+repository-code: "https://github.com/augustinus2000/automotive-ethernet-netfound-evaluation"
+url: "https://github.com/augustinus2000/automotive-ethernet-netfound-evaluation"
+license: MIT
+version: 1.0.0
+keywords:
+  - automotive Ethernet
+  - intrusion detection
+  - network foundation model
+  - netFound
+  - TOW-IDS
+  - CarDS

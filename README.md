@@ -5,7 +5,6 @@
 This repository contains the evaluation pipeline, result tables, figures, and the final manuscript of a study that applies a network foundation model (FM) pretrained on general network traffic to automotive Ethernet intrusion detection.
 
 - Paper (14-page manuscript prepared for a graduate course assignment; not submitted for peer review and not formally published): [`paper/frozen-netfound-automotive-ethernet-ids.pdf`](paper/frozen-netfound-automotive-ethernet-ids.pdf)
-- The study is complete; no further development is planned.
 
 ## Overview
 
@@ -264,6 +263,10 @@ pdflatex -output-directory=figures/regenerated figures/src/fig_tokenization.tex
 
 - One NVIDIA A40 (46 GB) was used for the embedding stages, with bfloat16 inference.
 - Derived data recorded during the study: about 2 GB for TOW-IDS stage 02, and about 11 GB (c0), 44 GB (c1), and 51 GB (c2) for CarDS.
+
+## Citation
+
+If you use the code or results in this repository, please cite the repository itself. Its citation metadata is in [`CITATION.cff`](CITATION.cff); on GitHub, use **Cite this repository** in the sidebar to get the reference in APA or BibTeX format. The citation refers to the research software and results in this repository, not to a published paper. A Zenodo DOI will be added here once it has been issued.
 
 ## Paper and references
 
