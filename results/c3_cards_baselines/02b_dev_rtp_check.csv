@@ -1,0 +1,9 @@
+trace,role,rtp_rows,ssrcs,seq_steps,ts_step_min,ts_step_max
+train/benign/Benign-ReverseDriving-DrivingSchool-NA-NA,P1 train,294345,22216944,0:146776 1:147370 65535:198,0,39989220
+train/advanced/Advanced-ReverseDriving-DrivingSchool-Break-NA,dev (unused),284888,22216944,0:142151 1:142590 65535:146,0,39989220
+train/fuzzing/Fuzzing-FastDriving-University-CAN1-WholePayload_20ms,dev (unused),117103,98566908,0:58362 1:58644 2:1 65535:95,-2032377728,1608584280
+train/fuzzing/Fuzzing-ReverseDriving-University-GearSwitch-CRC,dev (unused),298111,22347816,0:148567 1:149288 2:8 65534:2 65535:245,0,39989220
+train/replay/Replay-ReverseDriving-DrivingSchool-Sunroof-NA,dev (unused),283482,22216944,0:141539 1:141841 65535:101,0,39989180
+train/replay/Replay-SlowDriving-University-IndicatorLeft-NA_1,dev (unused),9141,25887562,0:4558 1:4576 65535:6,0,79978220
+train/v_mode/Vmode-FastDriving-University-GearSwitch-Inverted_ForgedCRC,dev (unused),203234,3932795,0:101397 1:101726 65535:110,-343817856,2040518332
+train/v_mode/Vmode-ReverseDriving-DrivingSchool-IndicatorLeft-ModifySignal_OriginalCRC,dev (unused),596282,38011225,0:297476 1:298471 2:1 65535:333,0,39989240

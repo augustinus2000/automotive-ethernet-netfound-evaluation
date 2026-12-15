@@ -1,0 +1,3 @@
+dump,packets,ipv4,ipv4_fragments,ipv4_tcp,ipv4_udp,ipv4_icmp,ipv4_other_proto,ipv4_other_proto_values,ipv6,ipv6_next_header,vlan_tagged,ipv4_inside_vlan
+dump1,1203737,839292,0,0,805527,0,33765,[0],2,"{17: 1, 58: 1}",287013,0
+dump2,791611,558433,0,0,541624,0,16809,[0],0,{},197961,0

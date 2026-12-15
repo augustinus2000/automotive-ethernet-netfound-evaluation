@@ -1,0 +1,24 @@
+N,direction,p_option,test,exit_code,cannot_open,files,packets_in,packets_written
+100,same,,n100_same,0,False,101,102,102
+100,reversed,,n100_rev,0,False,101,102,102
+240,same,,n240_same,0,False,241,242,242
+240,reversed,,n240_rev,0,False,241,242,242
+245,same,,n245_same,0,False,246,247,247
+245,reversed,,n245_rev,0,False,246,247,247
+248,same,,n248_same,0,False,249,250,250
+248,reversed,,n248_rev,0,False,249,250,250
+249,same,,n249_same,0,False,250,251,251
+249,reversed,,n249_rev,0,False,250,251,251
+250,same,,n250_same,0,False,251,252,252
+250,reversed,,n250_rev,0,False,251,252,252
+251,same,,n251_same,0,False,252,253,253
+251,reversed,,n251_rev,0,True,251,253,251
+252,same,,n252_same,0,False,253,254,254
+252,reversed,,n252_rev,0,True,252,254,252
+255,same,,n255_same,0,False,256,257,257
+255,reversed,,n255_rev,0,True,255,257,255
+260,same,,n260_same,0,False,261,262,262
+260,reversed,,n260_rev,0,True,260,262,260
+400,same,,n400_same,0,False,401,402,402
+400,reversed,,n400_rev,0,True,400,402,400
+400,reversed,-p 1000,n400_rev_p1000,0,True,400,402,400

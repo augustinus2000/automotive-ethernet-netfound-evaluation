@@ -1,0 +1,17 @@
+dump,method,set_a,set_b,packets_a,packets_b,shared_packets
+dump1,pktcap,train,val,70986,14113,0
+dump1,pktcap,train,test,70986,706767,0
+dump1,pktcap,val,test,14113,706767,0
+dump1,pktcap,memory (train & Normal),test,70986,706767,0
+dump1,fixed12,train,val,70992,14160,0
+dump1,fixed12,train,test,70992,706800,0
+dump1,fixed12,val,test,14160,706800,0
+dump1,fixed12,memory (train & Normal),test,70992,706800,0
+dump2,pktcap,train,val,94099,14075,0
+dump2,pktcap,train,test,94099,423080,0
+dump2,pktcap,val,test,14075,423080,0
+dump2,pktcap,memory (train & Normal),test,94099,423080,0
+dump2,fixed12,train,val,94044,14088,0
+dump2,fixed12,train,test,94044,423504,0
+dump2,fixed12,val,test,14088,423504,0
+dump2,fixed12,memory (train & Normal),test,94044,423504,0

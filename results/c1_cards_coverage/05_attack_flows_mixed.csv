@@ -1,0 +1,42 @@
+flow,packets,malicious,file,misc,mal_pos_min,mal_pos_max,mal_nf_default,mal_nf_larger,mal_nf_fix_default,mal_nf_fix_larger,mal_first5,mal_etbert,mal_t_offset_s,flow_type,view,stem,role,attack
+0,333294,21568,c05-connection-0000000.pcap,False,0,181218,5,6,5,6,4,4,0.0,benign과 섞인 flow,V2,c05,test,ReplaceRTP
+3,9125,27,c05-misc.pcap,True,2695,6758,0,0,0,0,0,0,18.524041,misc 파일(TCP/UDP 아님),V2,c05,test,ReplaceRTP
+0,304471,21568,c05-connection-0000000.pcap,False,0,152396,9,11,,,5,5,0.0,benign과 섞인 flow,V1,c05,test,ReplaceRTP
+105,374,27,c05-misc.pcap,True,95,295,0,0,,,0,0,17.847309,misc 파일(TCP/UDP 아님),V1,c05,test,ReplaceRTP
+30,32822,4,c06-misc.pcap,True,1984,22533,0,0,0,0,0,0,13.703998,misc 파일(TCP/UDP 아님),V2,c06,test,Nmap sS
+63,1227,4,c06-misc.pcap,True,78,830,0,0,,,0,0,13.563576,misc 파일(TCP/UDP 아님),V1,c06,test,Nmap sS
+22,16190,21,c07-misc.pcap,True,278,2641,0,0,0,0,0,0,1.846177,misc 파일(TCP/UDP 아님),V2,c07,test,Nmap sA
+129,749,21,c07-misc.pcap,True,24,148,0,0,,,0,0,0.920776,misc 파일(TCP/UDP 아님),V1,c07,test,Nmap sA
+138,8,4,c09-connection-0000138.pcap,False,0,6,4,4,4,4,3,3,0.0,benign과 섞인 flow,V2,c09,test,RestAPI crash
+0,9376,48,c22-misc.pcap,True,2698,9087,0,0,0,0,0,0,18.62793,misc 파일(TCP/UDP 아님),V2,c22,attack_extra,ReplaceRTP
+1,298207,10873,c22-connection-0000001.pcap,False,1,207857,1,1,1,1,1,1,0.000164,benign과 섞인 flow,V2,c22,attack_extra,ReplaceRTP
+0,246833,10873,c22-connection-0000000.pcap,False,1,164008,9,11,,,1,1,0.000164,benign과 섞인 flow,V1,c22,attack_extra,ReplaceRTP
+118,352,48,c22-misc.pcap,True,84,346,0,0,,,0,0,17.771062,misc 파일(TCP/UDP 아님),V1,c22,attack_extra,ReplaceRTP
+39,17839,23,c24-misc.pcap,True,256,12915,0,0,0,0,0,0,1.720239,misc 파일(TCP/UDP 아님),V2,c24,attack_extra,Nmap sA
+98,699,23,c24-misc.pcap,True,8,517,0,0,,,0,0,1.282575,misc 파일(TCP/UDP 아님),V1,c24,attack_extra,Nmap sA
+22,22449,2,c26-misc.pcap,True,714,715,0,0,0,0,0,0,4.816547,misc 파일(TCP/UDP 아님),V2,c26,attack_extra,Nmap sS
+963,7,1,c26-connection-0000963.pcap,False,0,0,1,1,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+27809,7,1,c26-connection-0027809.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+28051,8,1,c26-connection-0028051.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+28869,7,1,c26-connection-0028869.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+31227,7,1,c26-connection-0031227.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+90525,7,1,c26-connection-0090525.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+95354,7,1,c26-connection-0095354.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+112443,7,1,c26-connection-0112443.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+127695,7,1,c26-connection-0127695.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+128734,7,1,c26-connection-0128734.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+170583,6,1,c26-connection-0170583.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+183670,5,1,c26-connection-0183670.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+190957,4,1,c26-connection-0190957.pcap,False,0,0,0,0,1,1,1,1,0.0,benign과 섞인 flow,V2,c26,attack_extra,Nmap sS
+163,846,2,c26-misc.pcap,True,33,34,0,0,,,0,0,3.796029,misc 파일(TCP/UDP 아님),V1,c26,attack_extra,Nmap sS
+6,3409,18,c27-misc.pcap,True,546,2022,0,0,0,0,0,0,3.788569,misc 파일(TCP/UDP 아님),V2,c27,attack_extra,Nmap sS
+879,3,2,c27-connection-0000879.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+1081,3,2,c27-connection-0001081.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+1106,3,2,c27-connection-0001106.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+1123,3,2,c27-connection-0001123.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+1255,3,2,c27-connection-0001255.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+1498,3,2,c27-connection-0001498.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+1537,3,2,c27-connection-0001537.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+1643,3,2,c27-connection-0001643.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+1902,3,2,c27-connection-0001902.pcap,False,0,2,0,0,2,2,2,0,0.0,benign과 섞인 flow,V2,c27,attack_extra,Nmap sS
+80,150,18,c27-misc.pcap,True,25,97,0,0,,,0,0,3.371302,misc 파일(TCP/UDP 아님),V1,c27,attack_extra,Nmap sS

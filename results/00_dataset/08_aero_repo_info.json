@@ -1,0 +1,16 @@
+{
+  "url": "https://github.com/sallysooo/AERO",
+  "path": "~/external/AERO",
+  "commit": "38765ca067174eacca6f5458d4bc88aac9563819",
+  "commit_date": "2025-08-16 16:18:44 +0900",
+  "dirty": false,
+  "authors": [
+    "Jisoo Kim <<redacted>>",
+    "kimjisoo <<redacted>>",
+    "sallysooo <<redacted>>"
+  ],
+  "files": {
+    "Modularization/src/utils/data_utils.py": "dcc6f454b77bbb39ca539aa706c4ad253a6c8e941d9ff4e9dd3f80fcca629522",
+    "Modularization/src/utils/data_utils_ver2.py": "713d24e72b93efad9b49f7039f3ad69afbc4a9a2d7d6815923d71f47551a4de2"
+  }
+}

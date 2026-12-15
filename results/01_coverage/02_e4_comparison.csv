@@ -1,0 +1,17 @@
+source,dump,cls,e4_total,new_total,e4_kept,new_kept,e4_keep_ratio,new_keep_ratio,match
+outputs/tow_full_attack_analysis/train_attack_protocol_filter_summary.csv,dump1,C_D,85466.0,85466,85466.0,85466,1.0,1.0,True
+outputs/tow_full_attack_analysis/train_attack_protocol_filter_summary.csv,dump1,C_R,29847.0,29847,29847.0,29847,1.0,1.0,True
+outputs/tow_full_attack_analysis/train_attack_protocol_filter_summary.csv,dump1,F_I,35112.0,35112,0.0,0,0.0,0.0,True
+outputs/tow_full_attack_analysis/train_attack_protocol_filter_summary.csv,dump1,M_F,33765.0,33765,0.0,0,0.0,0.0,True
+outputs/tow_full_attack_analysis/train_attack_protocol_filter_summary.csv,dump1,Normal,954912.0,954912,690215.0,690215,0.7228048239000033,0.7228048239000033,True
+outputs/tow_full_attack_analysis/train_attack_protocol_filter_summary.csv,dump1,P_I,64635.0,64635,0.0,0,0.0,0.0,True
+PROJECT_AUDIT.md §2.2 E4 / Table 1 (e4_reference.json),dump1,ALL,1203737.0,1203737,805528.0,805528,,0.669189366115688,True
+"PROJECT_AUDIT.md §2.2 E4 (e4_reference.json, 4 decimals)",dump1,Normal,,954912,,690215,0.7228,0.7228048239000033,True
+outputs/tow_full_attack_analysis/test_attack_protocol_filter_summary.csv,dump2,C_D,41203.0,41203,41203.0,41203,1.0,1.0,True
+outputs/tow_full_attack_analysis/test_attack_protocol_filter_summary.csv,dump2,C_R,29847.0,29847,29847.0,29847,1.0,1.0,True
+outputs/tow_full_attack_analysis/test_attack_protocol_filter_summary.csv,dump2,F_I,16962.0,16962,0.0,0,0.0,0.0,True
+outputs/tow_full_attack_analysis/test_attack_protocol_filter_summary.csv,dump2,M_F,16809.0,16809,0.0,0,0.0,0.0,True
+outputs/tow_full_attack_analysis/test_attack_protocol_filter_summary.csv,dump2,Normal,660777.0,660777,470574.0,470574,0.7121525113616243,0.7121525113616243,True
+outputs/tow_full_attack_analysis/test_attack_protocol_filter_summary.csv,dump2,P_I,26013.0,26013,0.0,0,0.0,0.0,True
+PROJECT_AUDIT.md §2.2 E4 / Table 1 (e4_reference.json),dump2,ALL,791611.0,791611,541624.0,541624,,0.684204741975541,True
+"PROJECT_AUDIT.md §2.2 E4 (e4_reference.json, 4 decimals)",dump2,Normal,,660777,,470574,0.7122,0.7121525113616243,True

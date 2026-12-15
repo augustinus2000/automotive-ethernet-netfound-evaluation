@@ -1,0 +1,7 @@
+dump,split,benign,intrusion
+dump1,train,97427,0
+dump1,val,19551,0
+dump1,test,817042,214315
+dump2,train,130113,0
+dump2,val,19883,0
+dump2,test,494526,112417

@@ -1,0 +1,7 @@
+dump,label,packets,msg_types,src_macs,dst_macs,n_clock_id,sync_n,sync_unique_seq,sync_seq_top,sync_flags,sync_with_followup_same_seq,sync_interval_ms_median,sync_logint
+dump1,Normal,9379,"{'Sync': 4413, 'Follow_Up': 4413, 'Pdelay_Req': 553}",00:fc:70:00:00:02,01:80:c2:00:00:0e,1.0,4413.0,4413.0,"{29827: 1, 25415: 1}",{520: 4413},1.0,125.136,{-3: 4413}
+dump1,P_I,64635,{'Sync': 64635},00:fc:70:00:00:02,01:80:c2:00:00:0e,1.0,64635.0,1.0,{18895: 64635},{520: 64635},0.0,1.124,{-3: 64635}
+dump1,Normal Sync inside P_I window,623,,,,,,,,,,125.137,
+dump2,Normal,6737,"{'Sync': 3170, 'Follow_Up': 3170, 'Pdelay_Req': 397}",00:fc:70:00:00:02,01:80:c2:00:00:0e,1.0,3170.0,3170.0,"{34299: 1, 31130: 1}",{520: 3170},1.0,125.137,{-3: 3170}
+dump2,P_I,26013,{'Sync': 26013},00:fc:70:00:00:02,01:80:c2:00:00:0e,1.0,26013.0,1.0,{18895: 26013},{520: 26013},0.0,1.121,{-3: 26013}
+dump2,Normal Sync inside P_I window,236,,,,,,,,,,125.137,

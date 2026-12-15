@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-10-15T15:32:16",
+  "project_git_head_at_run": "54f20f46cac15687b0ca1dadbe9666e6017c0b80",
+  "split_function": {
+    "path": "repro/00_dataset/splits.py",
+    "sha256": "ae51fae998813b394b9894d5bc5219189023443d7377d35ac791efb3b27373e2"
+  },
+  "tokenizer_under_study": {
+    "path": "pre_process_src/Tokenize_subflow_meta_pktcap.py",
+    "sha256": "014eaee472de84053c01458ee64850c09731a7d4113233d8cbff35a610e1e376"
+  },
+  "checkpoint": {
+    "path": "checkpoints/netFound-small",
+    "model_sha256": "9e0080bbf00f6cd54e1394eb7ad484dd3f5b0758404c80d9ac91a77243e06a70"
+  },
+  "settings": {
+    "K_FIXED": 10,
+    "K_SENS": [
+      1,
+      3,
+      5,
+      10,
+      20,
+      50,
+      100
+    ],
+    "FIXED_N": 12,
+    "ORIGINAL_POOLING_BATCH": 128
+  },
+  "gpu": "NVIDIA A40",
+  "torch": "2.9.1+cu128",
+  "intermediate_files": {
+    "data/derived/02_shortcut/dump1/subflows/fixed12/combined.arrow": {
+      "bytes": 42698832,
+      "sha256": "d40d00c91e67c9473f7b1c37f305dc414617a53cbddd42b73df2a76b06e02241"
+    },
+    "data/derived/02_shortcut/dump1/subflows/fixed12/emb_ids.parquet": {
+      "bytes": 552212,
+      "sha256": "42c83927dea65c1a1165d23941ac4f57eedbe198697ba31d2640b52210fc4af4"
+    },
+    "data/derived/02_shortcut/dump1/subflows/fixed12/emb_masked.npy": {
+      "bytes": 137447552,
+      "sha256": "a6e8c0f1f8d51403309b5f7d2bad6462d04a9180a947cf71af13a3d44b13bce2"
+    },
+    "data/derived/02_shortcut/dump1/subflows/fixed12/emb_original.npy": {
+      "bytes": 137447552,
+      "sha256": "392b54cf5e69a00abd7485938ec8884897a107a5bea69bf211ffcc9bf0615532"
+    },
+    "data/derived/02_shortcut/dump1/subflows/fixed12/packet_idx.npz": {
+      "bytes": 6980268,
+      "sha256": "4fb7ba4ce6b1fc474c5bb53aa38bc7118c53d4d6953fed970a2f676f931ec343"
+    },
+    "data/derived/02_shortcut/dump1/subflows/fixed12/packet_ts.npy": {
+      "bytes": 6442976,
+      "sha256": "b9e656db8587f68698d75d8c113b70f499f98ed761da0e3901f3f870566dbcb4"
+    },
+    "data/derived/02_shortcut/dump1/subflows/pktcap/combined.arrow": {
+      "bytes": 41341040,
+      "sha256": "fd283f06cda260d5dd40619fa89988d5a83b1f9f8d65d78710229fe6f2b86883"
+    },
+    "data/derived/02_shortcut/dump1/subflows/pktcap/emb_ids.parquet": {
+      "bytes": 409292,
+      "sha256": "8c9753c550dcb6f98403c6eb78d1125f219eaa1c68968d52033c13dda318f09b"
+    },
+    "data/derived/02_shortcut/dump1/subflows/pktcap/emb_masked.npy": {
+      "bytes": 118435968,
+      "sha256": "029118691e27e719edf2236a4697d44abd5cd99e0dbc7a107d87ce62f53da70c"
+    },
+    "data/derived/02_shortcut/dump1/subflows/pktcap/emb_original.npy": {
+      "bytes": 118435968,
+      "sha256": "e239aa05f8c1dc3726ef27a7faaf33b6fb4773817374281cd168f7650ea13f46"
+    },
+    "data/derived/02_shortcut/dump1/subflows/pktcap/packet_idx.npz": {
+      "bytes": 6906788,
+      "sha256": "04213d9265500e5cab7b2bd08142aeb486cbad5485c14bf853887d32041e6299"
+    },
+    "data/derived/02_shortcut/dump2/subflows/fixed12/combined.arrow": {
+      "bytes": 28613360,
+      "sha256": "b5d7005aa5ab37c5ee2ffb87be5e707899d72852cc3273391d170bfac656bae1"
+    },
+    "data/derived/02_shortcut/dump2/subflows/fixed12/emb_ids.parquet": {
+      "bytes": 314982,
+      "sha256": "967d8f1dd04af5e7f304c2f996626a803774225727f0fdcfe7c2d5d569697865"
+    },
+    "data/derived/02_shortcut/dump2/subflows/fixed12/emb_masked.npy": {
+      "bytes": 92407936,
+      "sha256": "0252fc6ec04602b029030bf3f38ac6a481a11227da797658c100790030a00102"
+    },
+    "data/derived/02_shortcut/dump2/subflows/fixed12/emb_original.npy": {
+      "bytes": 92407936,
+      "sha256": "6b5453b98dfc45abaf2ee02abe01689f3175b75ec071730eba1ca77a1b3c0d83"
+    },
+    "data/derived/02_shortcut/dump2/subflows/fixed12/packet_idx.npz": {
+      "bytes": 4693100,
+      "sha256": "b3b1fcec91a5023a8a66aafe56cc9c970e1bde0f7e1e65c788ac3643af6b180d"
+    },
+    "data/derived/02_shortcut/dump2/subflows/fixed12/packet_ts.npy": {
+      "bytes": 4331744,
+      "sha256": "8b5bc9686836127a92a160b2dcac1b4e8bd6fb601cadf176151e900168533247"
+    },
+    "data/derived/02_shortcut/dump2/subflows/pktcap/combined.arrow": {
+      "bytes": 27745680,
+      "sha256": "b51dc024ea8ce632bc9abe6972144e4b49239466d4ba4b843141e64c58cad97a"
+    },
+    "data/derived/02_shortcut/dump2/subflows/pktcap/emb_ids.parquet": {
+      "bytes": 281345,
+      "sha256": "2adc7e3f3a3692afab149f1d310a30a003a6fc00bb6ceef2faa76732579d57bf"
+    },
+    "data/derived/02_shortcut/dump2/subflows/pktcap/emb_masked.npy": {
+      "bytes": 80253056,
+      "sha256": "3bf324579b2b99399b98f5f6068737720b417e343f3387e5048369242b18b003"
+    },
+    "data/derived/02_shortcut/dump2/subflows/pktcap/emb_original.npy": {
+      "bytes": 80253056,
+      "sha256": "bb6cf7a9b87875d15f543598f05933de9fb488d0b7f86a6c2cf8bd7680de8822"
+    },
+    "data/derived/02_shortcut/dump2/subflows/pktcap/packet_idx.npz": {
+      "bytes": 4643548,
+      "sha256": "be904a440154e4b9501a55666dfb97d255c2e845275b9fde094e572e178dbe07"
+    },
+    "data/derived/02_shortcut/subflows.parquet": {
+      "bytes": 9279671,
+      "sha256": "e297cd908a607f2ee597cd7a5b6818d00deb627a6a1f0d1786d8dd89f981a544"
+    }
+  },
+  "python": "3.10.21",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35"
+}

@@ -1,0 +1,18 @@
+{
+  "dump1": {
+    "extracted_files_identical_to_1b": 31,
+    "pktcap_rows": 57830,
+    "pktcap_equals_old_arrow": true,
+    "old_rows": 57830,
+    "fixed12_rows": 67113,
+    "pktcap_stdout_errors": []
+  },
+  "dump2": {
+    "extracted_files_identical_to_1b": 29,
+    "pktcap_rows": 39186,
+    "pktcap_equals_old_arrow": true,
+    "old_rows": 39186,
+    "fixed12_rows": 45121,
+    "pktcap_stdout_errors": []
+  }
+}

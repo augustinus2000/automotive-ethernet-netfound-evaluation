@@ -1,0 +1,841 @@
+variant,dump,split,cls,total,kept,keep_ratio
+YaTC: TCP/UDP flow (approx),dump1,train,Normal,97754,71338,0.7297706487714057
+YaTC: TCP/UDP flow (approx),dump1,train,C_D,0,0,
+YaTC: TCP/UDP flow (approx),dump1,train,C_R,0,0,
+YaTC: TCP/UDP flow (approx),dump1,train,P_I,0,0,
+YaTC: TCP/UDP flow (approx),dump1,train,F_I,0,0,
+YaTC: TCP/UDP flow (approx),dump1,train,M_F,0,0,
+YaTC: TCP/UDP flow (approx),dump1,train,ALL,97754,71338,0.7297706487714057
+YaTC: TCP/UDP flow (approx),dump1,val,Normal,19614,14422,0.7352911185887632
+YaTC: TCP/UDP flow (approx),dump1,val,C_D,0,0,
+YaTC: TCP/UDP flow (approx),dump1,val,C_R,0,0,
+YaTC: TCP/UDP flow (approx),dump1,val,P_I,0,0,
+YaTC: TCP/UDP flow (approx),dump1,val,F_I,0,0,
+YaTC: TCP/UDP flow (approx),dump1,val,M_F,0,0,
+YaTC: TCP/UDP flow (approx),dump1,val,ALL,19614,14422,0.7352911185887632
+YaTC: TCP/UDP flow (approx),dump1,test,Normal,819936,591807,0.7217721870975295
+YaTC: TCP/UDP flow (approx),dump1,test,C_D,85466,85466,1.0
+YaTC: TCP/UDP flow (approx),dump1,test,C_R,29847,29847,1.0
+YaTC: TCP/UDP flow (approx),dump1,test,P_I,63890,0,0.0
+YaTC: TCP/UDP flow (approx),dump1,test,F_I,35112,0,0.0
+YaTC: TCP/UDP flow (approx),dump1,test,M_F,33765,0,0.0
+YaTC: TCP/UDP flow (approx),dump1,test,ALL,1068016,707120,0.6620874593639047
+YaTC: TCP/UDP flow (approx),dump1,excluded,Normal,17608,12648,0.7183098591549296
+YaTC: TCP/UDP flow (approx),dump1,excluded,C_D,0,0,
+YaTC: TCP/UDP flow (approx),dump1,excluded,C_R,0,0,
+YaTC: TCP/UDP flow (approx),dump1,excluded,P_I,745,0,0.0
+YaTC: TCP/UDP flow (approx),dump1,excluded,F_I,0,0,
+YaTC: TCP/UDP flow (approx),dump1,excluded,M_F,0,0,
+YaTC: TCP/UDP flow (approx),dump1,excluded,ALL,18353,12648,0.6891516373344957
+YaTC: TCP/UDP flow (approx),dump1,all,Normal,954912,690215,0.7228048239000033
+YaTC: TCP/UDP flow (approx),dump1,all,C_D,85466,85466,1.0
+YaTC: TCP/UDP flow (approx),dump1,all,C_R,29847,29847,1.0
+YaTC: TCP/UDP flow (approx),dump1,all,P_I,64635,0,0.0
+YaTC: TCP/UDP flow (approx),dump1,all,F_I,35112,0,0.0
+YaTC: TCP/UDP flow (approx),dump1,all,M_F,33765,0,0.0
+YaTC: TCP/UDP flow (approx),dump1,all,ALL,1203737,805528,0.669189366115688
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,train,Normal,97754,71338,0.7297706487714057
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,train,C_D,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,train,C_R,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,train,P_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,train,F_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,train,M_F,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,train,ALL,97754,71338,0.7297706487714057
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,val,Normal,19614,14422,0.7352911185887632
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,val,C_D,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,val,C_R,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,val,P_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,val,F_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,val,M_F,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,val,ALL,19614,14422,0.7352911185887632
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,test,Normal,819936,591806,0.7217709674901456
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,test,C_D,85466,85466,1.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,test,C_R,29847,29847,1.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,test,P_I,63890,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,test,F_I,35112,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,test,M_F,33765,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,test,ALL,1068016,707119,0.6620865230483438
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,excluded,Normal,17608,12648,0.7183098591549296
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,excluded,C_D,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,excluded,C_R,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,excluded,P_I,745,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,excluded,F_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,excluded,M_F,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,excluded,ALL,18353,12648,0.6891516373344957
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,all,Normal,954912,690214,0.722803776683087
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,all,C_D,85466,85466,1.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,all,C_R,29847,29847,1.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,all,P_I,64635,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,all,F_I,35112,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,all,M_F,33765,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump1,all,ALL,1203737,805527,0.669188535369437
+YaTC: + first 5 packets,dump1,train,Normal,97754,9,9.206784377109889e-05
+YaTC: + first 5 packets,dump1,train,C_D,0,0,
+YaTC: + first 5 packets,dump1,train,C_R,0,0,
+YaTC: + first 5 packets,dump1,train,P_I,0,0,
+YaTC: + first 5 packets,dump1,train,F_I,0,0,
+YaTC: + first 5 packets,dump1,train,M_F,0,0,
+YaTC: + first 5 packets,dump1,train,ALL,97754,9,9.206784377109889e-05
+YaTC: + first 5 packets,dump1,val,Normal,19614,0,0.0
+YaTC: + first 5 packets,dump1,val,C_D,0,0,
+YaTC: + first 5 packets,dump1,val,C_R,0,0,
+YaTC: + first 5 packets,dump1,val,P_I,0,0,
+YaTC: + first 5 packets,dump1,val,F_I,0,0,
+YaTC: + first 5 packets,dump1,val,M_F,0,0,
+YaTC: + first 5 packets,dump1,val,ALL,19614,0,0.0
+YaTC: + first 5 packets,dump1,test,Normal,819936,1,1.2196073839909457e-06
+YaTC: + first 5 packets,dump1,test,C_D,85466,5,5.8502796433669526e-05
+YaTC: + first 5 packets,dump1,test,C_R,29847,0,0.0
+YaTC: + first 5 packets,dump1,test,P_I,63890,0,0.0
+YaTC: + first 5 packets,dump1,test,F_I,35112,0,0.0
+YaTC: + first 5 packets,dump1,test,M_F,33765,0,0.0
+YaTC: + first 5 packets,dump1,test,ALL,1068016,6,5.61789336489341e-06
+YaTC: + first 5 packets,dump1,excluded,Normal,17608,131,0.007439800090867787
+YaTC: + first 5 packets,dump1,excluded,C_D,0,0,
+YaTC: + first 5 packets,dump1,excluded,C_R,0,0,
+YaTC: + first 5 packets,dump1,excluded,P_I,745,0,0.0
+YaTC: + first 5 packets,dump1,excluded,F_I,0,0,
+YaTC: + first 5 packets,dump1,excluded,M_F,0,0,
+YaTC: + first 5 packets,dump1,excluded,ALL,18353,131,0.007137797635263989
+YaTC: + first 5 packets,dump1,all,Normal,954912,141,0.00014765758520156831
+YaTC: + first 5 packets,dump1,all,C_D,85466,5,5.8502796433669526e-05
+YaTC: + first 5 packets,dump1,all,C_R,29847,0,0.0
+YaTC: + first 5 packets,dump1,all,P_I,64635,0,0.0
+YaTC: + first 5 packets,dump1,all,F_I,35112,0,0.0
+YaTC: + first 5 packets,dump1,all,M_F,33765,0,0.0
+YaTC: + first 5 packets,dump1,all,ALL,1203737,146,0.00012128895265327892
+NetMamba: five-tuple flow (approx),dump1,train,Normal,97754,71338,0.7297706487714057
+NetMamba: five-tuple flow (approx),dump1,train,C_D,0,0,
+NetMamba: five-tuple flow (approx),dump1,train,C_R,0,0,
+NetMamba: five-tuple flow (approx),dump1,train,P_I,0,0,
+NetMamba: five-tuple flow (approx),dump1,train,F_I,0,0,
+NetMamba: five-tuple flow (approx),dump1,train,M_F,0,0,
+NetMamba: five-tuple flow (approx),dump1,train,ALL,97754,71338,0.7297706487714057
+NetMamba: five-tuple flow (approx),dump1,val,Normal,19614,14422,0.7352911185887632
+NetMamba: five-tuple flow (approx),dump1,val,C_D,0,0,
+NetMamba: five-tuple flow (approx),dump1,val,C_R,0,0,
+NetMamba: five-tuple flow (approx),dump1,val,P_I,0,0,
+NetMamba: five-tuple flow (approx),dump1,val,F_I,0,0,
+NetMamba: five-tuple flow (approx),dump1,val,M_F,0,0,
+NetMamba: five-tuple flow (approx),dump1,val,ALL,19614,14422,0.7352911185887632
+NetMamba: five-tuple flow (approx),dump1,test,Normal,819936,591807,0.7217721870975295
+NetMamba: five-tuple flow (approx),dump1,test,C_D,85466,85466,1.0
+NetMamba: five-tuple flow (approx),dump1,test,C_R,29847,29847,1.0
+NetMamba: five-tuple flow (approx),dump1,test,P_I,63890,0,0.0
+NetMamba: five-tuple flow (approx),dump1,test,F_I,35112,0,0.0
+NetMamba: five-tuple flow (approx),dump1,test,M_F,33765,0,0.0
+NetMamba: five-tuple flow (approx),dump1,test,ALL,1068016,707120,0.6620874593639047
+NetMamba: five-tuple flow (approx),dump1,excluded,Normal,17608,12648,0.7183098591549296
+NetMamba: five-tuple flow (approx),dump1,excluded,C_D,0,0,
+NetMamba: five-tuple flow (approx),dump1,excluded,C_R,0,0,
+NetMamba: five-tuple flow (approx),dump1,excluded,P_I,745,0,0.0
+NetMamba: five-tuple flow (approx),dump1,excluded,F_I,0,0,
+NetMamba: five-tuple flow (approx),dump1,excluded,M_F,0,0,
+NetMamba: five-tuple flow (approx),dump1,excluded,ALL,18353,12648,0.6891516373344957
+NetMamba: five-tuple flow (approx),dump1,all,Normal,954912,690215,0.7228048239000033
+NetMamba: five-tuple flow (approx),dump1,all,C_D,85466,85466,1.0
+NetMamba: five-tuple flow (approx),dump1,all,C_R,29847,29847,1.0
+NetMamba: five-tuple flow (approx),dump1,all,P_I,64635,0,0.0
+NetMamba: five-tuple flow (approx),dump1,all,F_I,35112,0,0.0
+NetMamba: five-tuple flow (approx),dump1,all,M_F,33765,0,0.0
+NetMamba: five-tuple flow (approx),dump1,all,ALL,1203737,805528,0.669189366115688
+NetMamba: + first 5 packets (IPv4 = covered),dump1,train,Normal,97754,9,9.206784377109889e-05
+NetMamba: + first 5 packets (IPv4 = covered),dump1,train,C_D,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,train,C_R,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,train,P_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,train,F_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,train,M_F,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,train,ALL,97754,9,9.206784377109889e-05
+NetMamba: + first 5 packets (IPv4 = covered),dump1,val,Normal,19614,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,val,C_D,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,val,C_R,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,val,P_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,val,F_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,val,M_F,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,val,ALL,19614,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,test,Normal,819936,1,1.2196073839909457e-06
+NetMamba: + first 5 packets (IPv4 = covered),dump1,test,C_D,85466,5,5.8502796433669526e-05
+NetMamba: + first 5 packets (IPv4 = covered),dump1,test,C_R,29847,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,test,P_I,63890,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,test,F_I,35112,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,test,M_F,33765,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,test,ALL,1068016,6,5.61789336489341e-06
+NetMamba: + first 5 packets (IPv4 = covered),dump1,excluded,Normal,17608,131,0.007439800090867787
+NetMamba: + first 5 packets (IPv4 = covered),dump1,excluded,C_D,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,excluded,C_R,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,excluded,P_I,745,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,excluded,F_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,excluded,M_F,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump1,excluded,ALL,18353,131,0.007137797635263989
+NetMamba: + first 5 packets (IPv4 = covered),dump1,all,Normal,954912,141,0.00014765758520156831
+NetMamba: + first 5 packets (IPv4 = covered),dump1,all,C_D,85466,5,5.8502796433669526e-05
+NetMamba: + first 5 packets (IPv4 = covered),dump1,all,C_R,29847,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,all,P_I,64635,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,all,F_I,35112,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,all,M_F,33765,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump1,all,ALL,1203737,146,0.00012128895265327892
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,train,Normal,97754,71338,0.7297706487714057
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,train,C_D,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,train,C_R,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,train,P_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,train,F_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,train,M_F,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,train,ALL,97754,71338,0.7297706487714057
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,val,Normal,19614,14422,0.7352911185887632
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,val,C_D,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,val,C_R,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,val,P_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,val,F_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,val,M_F,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,val,ALL,19614,14422,0.7352911185887632
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,test,Normal,819936,591806,0.7217709674901456
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,test,C_D,85466,85466,1.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,test,C_R,29847,29847,1.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,test,P_I,63890,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,test,F_I,35112,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,test,M_F,33765,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,test,ALL,1068016,707119,0.6620865230483438
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,excluded,Normal,17608,12648,0.7183098591549296
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,excluded,C_D,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,excluded,C_R,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,excluded,P_I,745,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,excluded,F_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,excluded,M_F,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,excluded,ALL,18353,12648,0.6891516373344957
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,all,Normal,954912,690214,0.722803776683087
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,all,C_D,85466,85466,1.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,all,C_R,29847,29847,1.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,all,P_I,64635,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,all,F_I,35112,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,all,M_F,33765,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump1,all,ALL,1203737,805527,0.669188535369437
+ET-BERT: cleaning filter (approx),dump1,train,Normal,97754,25594,0.2618204881641672
+ET-BERT: cleaning filter (approx),dump1,train,C_D,0,0,
+ET-BERT: cleaning filter (approx),dump1,train,C_R,0,0,
+ET-BERT: cleaning filter (approx),dump1,train,P_I,0,0,
+ET-BERT: cleaning filter (approx),dump1,train,F_I,0,0,
+ET-BERT: cleaning filter (approx),dump1,train,M_F,0,0,
+ET-BERT: cleaning filter (approx),dump1,train,ALL,97754,25594,0.2618204881641672
+ET-BERT: cleaning filter (approx),dump1,val,Normal,19614,5028,0.2563475068828388
+ET-BERT: cleaning filter (approx),dump1,val,C_D,0,0,
+ET-BERT: cleaning filter (approx),dump1,val,C_R,0,0,
+ET-BERT: cleaning filter (approx),dump1,val,P_I,0,0,
+ET-BERT: cleaning filter (approx),dump1,val,F_I,0,0,
+ET-BERT: cleaning filter (approx),dump1,val,M_F,0,0,
+ET-BERT: cleaning filter (approx),dump1,val,ALL,19614,5028,0.2563475068828388
+ET-BERT: cleaning filter (approx),dump1,test,Normal,819936,220956,0.26947956913710336
+ET-BERT: cleaning filter (approx),dump1,test,C_D,85466,0,0.0
+ET-BERT: cleaning filter (approx),dump1,test,C_R,29847,0,0.0
+ET-BERT: cleaning filter (approx),dump1,test,P_I,63890,0,0.0
+ET-BERT: cleaning filter (approx),dump1,test,F_I,35112,35112,1.0
+ET-BERT: cleaning filter (approx),dump1,test,M_F,33765,0,0.0
+ET-BERT: cleaning filter (approx),dump1,test,ALL,1068016,256068,0.23976045302692095
+ET-BERT: cleaning filter (approx),dump1,excluded,Normal,17608,4810,0.27317128577919125
+ET-BERT: cleaning filter (approx),dump1,excluded,C_D,0,0,
+ET-BERT: cleaning filter (approx),dump1,excluded,C_R,0,0,
+ET-BERT: cleaning filter (approx),dump1,excluded,P_I,745,0,0.0
+ET-BERT: cleaning filter (approx),dump1,excluded,F_I,0,0,
+ET-BERT: cleaning filter (approx),dump1,excluded,M_F,0,0,
+ET-BERT: cleaning filter (approx),dump1,excluded,ALL,18353,4810,0.2620824933253419
+ET-BERT: cleaning filter (approx),dump1,all,Normal,954912,256388,0.26849385074226734
+ET-BERT: cleaning filter (approx),dump1,all,C_D,85466,0,0.0
+ET-BERT: cleaning filter (approx),dump1,all,C_R,29847,0,0.0
+ET-BERT: cleaning filter (approx),dump1,all,P_I,64635,0,0.0
+ET-BERT: cleaning filter (approx),dump1,all,F_I,35112,35112,1.0
+ET-BERT: cleaning filter (approx),dump1,all,M_F,33765,0,0.0
+ET-BERT: cleaning filter (approx),dump1,all,ALL,1203737,291500,0.2421625321810329
+ET-BERT packet-level: cleaned packets,dump1,train,Normal,97754,25594,0.2618204881641672
+ET-BERT packet-level: cleaned packets,dump1,train,C_D,0,0,
+ET-BERT packet-level: cleaned packets,dump1,train,C_R,0,0,
+ET-BERT packet-level: cleaned packets,dump1,train,P_I,0,0,
+ET-BERT packet-level: cleaned packets,dump1,train,F_I,0,0,
+ET-BERT packet-level: cleaned packets,dump1,train,M_F,0,0,
+ET-BERT packet-level: cleaned packets,dump1,train,ALL,97754,25594,0.2618204881641672
+ET-BERT packet-level: cleaned packets,dump1,val,Normal,19614,5028,0.2563475068828388
+ET-BERT packet-level: cleaned packets,dump1,val,C_D,0,0,
+ET-BERT packet-level: cleaned packets,dump1,val,C_R,0,0,
+ET-BERT packet-level: cleaned packets,dump1,val,P_I,0,0,
+ET-BERT packet-level: cleaned packets,dump1,val,F_I,0,0,
+ET-BERT packet-level: cleaned packets,dump1,val,M_F,0,0,
+ET-BERT packet-level: cleaned packets,dump1,val,ALL,19614,5028,0.2563475068828388
+ET-BERT packet-level: cleaned packets,dump1,test,Normal,819936,220956,0.26947956913710336
+ET-BERT packet-level: cleaned packets,dump1,test,C_D,85466,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,test,C_R,29847,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,test,P_I,63890,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,test,F_I,35112,35112,1.0
+ET-BERT packet-level: cleaned packets,dump1,test,M_F,33765,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,test,ALL,1068016,256068,0.23976045302692095
+ET-BERT packet-level: cleaned packets,dump1,excluded,Normal,17608,4810,0.27317128577919125
+ET-BERT packet-level: cleaned packets,dump1,excluded,C_D,0,0,
+ET-BERT packet-level: cleaned packets,dump1,excluded,C_R,0,0,
+ET-BERT packet-level: cleaned packets,dump1,excluded,P_I,745,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,excluded,F_I,0,0,
+ET-BERT packet-level: cleaned packets,dump1,excluded,M_F,0,0,
+ET-BERT packet-level: cleaned packets,dump1,excluded,ALL,18353,4810,0.2620824933253419
+ET-BERT packet-level: cleaned packets,dump1,all,Normal,954912,256388,0.26849385074226734
+ET-BERT packet-level: cleaned packets,dump1,all,C_D,85466,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,all,C_R,29847,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,all,P_I,64635,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,all,F_I,35112,35112,1.0
+ET-BERT packet-level: cleaned packets,dump1,all,M_F,33765,0,0.0
+ET-BERT packet-level: cleaned packets,dump1,all,ALL,1203737,291500,0.2421625321810329
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,train,Normal,97754,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,train,C_D,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,train,C_R,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,train,P_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,train,F_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,train,M_F,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,train,ALL,97754,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,val,Normal,19614,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,val,C_D,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,val,C_R,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,val,P_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,val,F_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,val,M_F,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,val,ALL,19614,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,test,Normal,819936,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,test,C_D,85466,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,test,C_R,29847,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,test,P_I,63890,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,test,F_I,35112,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,test,M_F,33765,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,test,ALL,1068016,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,excluded,Normal,17608,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,excluded,C_D,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,excluded,C_R,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,excluded,P_I,745,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,excluded,F_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,excluded,M_F,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,excluded,ALL,18353,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,all,Normal,954912,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,all,C_D,85466,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,all,C_R,29847,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,all,P_I,64635,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,all,F_I,35112,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,all,M_F,33765,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump1,all,ALL,1203737,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,train,Normal,97754,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,train,C_D,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,train,C_R,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,train,P_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,train,F_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,train,M_F,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,train,ALL,97754,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,val,Normal,19614,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,val,C_D,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,val,C_R,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,val,P_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,val,F_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,val,M_F,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,val,ALL,19614,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,test,Normal,819936,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,test,C_D,85466,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,test,C_R,29847,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,test,P_I,63890,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,test,F_I,35112,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,test,M_F,33765,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,test,ALL,1068016,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,excluded,Normal,17608,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,excluded,C_D,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,excluded,C_R,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,excluded,P_I,745,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,excluded,F_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,excluded,M_F,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump1,excluded,ALL,18353,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,all,Normal,954912,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,all,C_D,85466,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,all,C_R,29847,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,all,P_I,64635,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,all,F_I,35112,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,all,M_F,33765,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump1,all,ALL,1203737,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,train,Normal,97754,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,train,C_D,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,train,C_R,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,train,P_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,train,F_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,train,M_F,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,train,ALL,97754,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,val,Normal,19614,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,val,C_D,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,val,C_R,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,val,P_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,val,F_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,val,M_F,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,val,ALL,19614,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,test,Normal,819936,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,test,C_D,85466,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,test,C_R,29847,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,test,P_I,63890,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,test,F_I,35112,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,test,M_F,33765,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,test,ALL,1068016,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,excluded,Normal,17608,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,excluded,C_D,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,excluded,C_R,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,excluded,P_I,745,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,excluded,F_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,excluded,M_F,0,0,
+ET-BERT flow-level: + first 5 packets,dump1,excluded,ALL,18353,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,all,Normal,954912,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,all,C_D,85466,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,all,C_R,29847,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,all,P_I,64635,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,all,F_I,35112,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,all,M_F,33765,0,0.0
+ET-BERT flow-level: + first 5 packets,dump1,all,ALL,1203737,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,train,Normal,97754,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,train,C_D,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,train,C_R,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,train,P_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,train,F_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,train,M_F,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,train,ALL,97754,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,val,Normal,19614,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,val,C_D,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,val,C_R,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,val,P_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,val,F_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,val,M_F,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,val,ALL,19614,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,test,Normal,819936,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,test,C_D,85466,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,test,C_R,29847,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,test,P_I,63890,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,test,F_I,35112,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,test,M_F,33765,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,test,ALL,1068016,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,excluded,Normal,17608,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,excluded,C_D,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,excluded,C_R,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,excluded,P_I,745,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,excluded,F_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,excluded,M_F,0,0,
+ET-BERT pre-training corpus: TCP only,dump1,excluded,ALL,18353,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,all,Normal,954912,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,all,C_D,85466,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,all,C_R,29847,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,all,P_I,64635,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,all,F_I,35112,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,all,M_F,33765,0,0.0
+ET-BERT pre-training corpus: TCP only,dump1,all,ALL,1203737,0,0.0
+YaTC: TCP/UDP flow (approx),dump2,train,Normal,130575,94487,0.7236224392111813
+YaTC: TCP/UDP flow (approx),dump2,train,C_D,0,0,
+YaTC: TCP/UDP flow (approx),dump2,train,C_R,0,0,
+YaTC: TCP/UDP flow (approx),dump2,train,P_I,0,0,
+YaTC: TCP/UDP flow (approx),dump2,train,F_I,0,0,
+YaTC: TCP/UDP flow (approx),dump2,train,M_F,0,0,
+YaTC: TCP/UDP flow (approx),dump2,train,ALL,130575,94487,0.7236224392111813
+YaTC: TCP/UDP flow (approx),dump2,val,Normal,19949,14386,0.7211389042057246
+YaTC: TCP/UDP flow (approx),dump2,val,C_D,0,0,
+YaTC: TCP/UDP flow (approx),dump2,val,C_R,0,0,
+YaTC: TCP/UDP flow (approx),dump2,val,P_I,0,0,
+YaTC: TCP/UDP flow (approx),dump2,val,F_I,0,0,
+YaTC: TCP/UDP flow (approx),dump2,val,M_F,0,0,
+YaTC: TCP/UDP flow (approx),dump2,val,ALL,19949,14386,0.7211389042057246
+YaTC: TCP/UDP flow (approx),dump2,test,Normal,496369,352721,0.710602394589509
+YaTC: TCP/UDP flow (approx),dump2,test,C_D,41203,41203,1.0
+YaTC: TCP/UDP flow (approx),dump2,test,C_R,29847,29847,1.0
+YaTC: TCP/UDP flow (approx),dump2,test,P_I,24405,0,0.0
+YaTC: TCP/UDP flow (approx),dump2,test,F_I,16962,0,0.0
+YaTC: TCP/UDP flow (approx),dump2,test,M_F,16809,0,0.0
+YaTC: TCP/UDP flow (approx),dump2,test,ALL,625595,423771,0.6773887259329119
+YaTC: TCP/UDP flow (approx),dump2,excluded,Normal,13884,8980,0.6467876692595794
+YaTC: TCP/UDP flow (approx),dump2,excluded,C_D,0,0,
+YaTC: TCP/UDP flow (approx),dump2,excluded,C_R,0,0,
+YaTC: TCP/UDP flow (approx),dump2,excluded,P_I,1608,0,0.0
+YaTC: TCP/UDP flow (approx),dump2,excluded,F_I,0,0,
+YaTC: TCP/UDP flow (approx),dump2,excluded,M_F,0,0,
+YaTC: TCP/UDP flow (approx),dump2,excluded,ALL,15492,8980,0.5796540149754712
+YaTC: TCP/UDP flow (approx),dump2,all,Normal,660777,470574,0.7121525113616243
+YaTC: TCP/UDP flow (approx),dump2,all,C_D,41203,41203,1.0
+YaTC: TCP/UDP flow (approx),dump2,all,C_R,29847,29847,1.0
+YaTC: TCP/UDP flow (approx),dump2,all,P_I,26013,0,0.0
+YaTC: TCP/UDP flow (approx),dump2,all,F_I,16962,0,0.0
+YaTC: TCP/UDP flow (approx),dump2,all,M_F,16809,0,0.0
+YaTC: TCP/UDP flow (approx),dump2,all,ALL,791611,541624,0.684204741975541
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,train,Normal,130575,94487,0.7236224392111813
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,train,C_D,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,train,C_R,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,train,P_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,train,F_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,train,M_F,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,train,ALL,130575,94487,0.7236224392111813
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,val,Normal,19949,14386,0.7211389042057246
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,val,C_D,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,val,C_R,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,val,P_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,val,F_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,val,M_F,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,val,ALL,19949,14386,0.7211389042057246
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,test,Normal,496369,352721,0.710602394589509
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,test,C_D,41203,41203,1.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,test,C_R,29847,29847,1.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,test,P_I,24405,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,test,F_I,16962,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,test,M_F,16809,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,test,ALL,625595,423771,0.6773887259329119
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,excluded,Normal,13884,8980,0.6467876692595794
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,excluded,C_D,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,excluded,C_R,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,excluded,P_I,1608,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,excluded,F_I,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,excluded,M_F,0,0,
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,excluded,ALL,15492,8980,0.5796540149754712
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,all,Normal,660777,470574,0.7121525113616243
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,all,C_D,41203,41203,1.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,all,C_R,29847,29847,1.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,all,P_I,26013,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,all,F_I,16962,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,all,M_F,16809,0,0.0
+YaTC: + IPv4 flow (read_MFR_bytes ok),dump2,all,ALL,791611,541624,0.684204741975541
+YaTC: + first 5 packets,dump2,train,Normal,130575,13,9.955964005360903e-05
+YaTC: + first 5 packets,dump2,train,C_D,0,0,
+YaTC: + first 5 packets,dump2,train,C_R,0,0,
+YaTC: + first 5 packets,dump2,train,P_I,0,0,
+YaTC: + first 5 packets,dump2,train,F_I,0,0,
+YaTC: + first 5 packets,dump2,train,M_F,0,0,
+YaTC: + first 5 packets,dump2,train,ALL,130575,13,9.955964005360903e-05
+YaTC: + first 5 packets,dump2,val,Normal,19949,0,0.0
+YaTC: + first 5 packets,dump2,val,C_D,0,0,
+YaTC: + first 5 packets,dump2,val,C_R,0,0,
+YaTC: + first 5 packets,dump2,val,P_I,0,0,
+YaTC: + first 5 packets,dump2,val,F_I,0,0,
+YaTC: + first 5 packets,dump2,val,M_F,0,0,
+YaTC: + first 5 packets,dump2,val,ALL,19949,0,0.0
+YaTC: + first 5 packets,dump2,test,Normal,496369,0,0.0
+YaTC: + first 5 packets,dump2,test,C_D,41203,5,0.00012135038710773487
+YaTC: + first 5 packets,dump2,test,C_R,29847,0,0.0
+YaTC: + first 5 packets,dump2,test,P_I,24405,0,0.0
+YaTC: + first 5 packets,dump2,test,F_I,16962,0,0.0
+YaTC: + first 5 packets,dump2,test,M_F,16809,0,0.0
+YaTC: + first 5 packets,dump2,test,ALL,625595,5,7.992391243536154e-06
+YaTC: + first 5 packets,dump2,excluded,Normal,13884,127,0.009147219821377124
+YaTC: + first 5 packets,dump2,excluded,C_D,0,0,
+YaTC: + first 5 packets,dump2,excluded,C_R,0,0,
+YaTC: + first 5 packets,dump2,excluded,P_I,1608,0,0.0
+YaTC: + first 5 packets,dump2,excluded,F_I,0,0,
+YaTC: + first 5 packets,dump2,excluded,M_F,0,0,
+YaTC: + first 5 packets,dump2,excluded,ALL,15492,127,0.008197779499096308
+YaTC: + first 5 packets,dump2,all,Normal,660777,140,0.00021187178125146609
+YaTC: + first 5 packets,dump2,all,C_D,41203,5,0.00012135038710773487
+YaTC: + first 5 packets,dump2,all,C_R,29847,0,0.0
+YaTC: + first 5 packets,dump2,all,P_I,26013,0,0.0
+YaTC: + first 5 packets,dump2,all,F_I,16962,0,0.0
+YaTC: + first 5 packets,dump2,all,M_F,16809,0,0.0
+YaTC: + first 5 packets,dump2,all,ALL,791611,145,0.000183170774534462
+NetMamba: five-tuple flow (approx),dump2,train,Normal,130575,94487,0.7236224392111813
+NetMamba: five-tuple flow (approx),dump2,train,C_D,0,0,
+NetMamba: five-tuple flow (approx),dump2,train,C_R,0,0,
+NetMamba: five-tuple flow (approx),dump2,train,P_I,0,0,
+NetMamba: five-tuple flow (approx),dump2,train,F_I,0,0,
+NetMamba: five-tuple flow (approx),dump2,train,M_F,0,0,
+NetMamba: five-tuple flow (approx),dump2,train,ALL,130575,94487,0.7236224392111813
+NetMamba: five-tuple flow (approx),dump2,val,Normal,19949,14386,0.7211389042057246
+NetMamba: five-tuple flow (approx),dump2,val,C_D,0,0,
+NetMamba: five-tuple flow (approx),dump2,val,C_R,0,0,
+NetMamba: five-tuple flow (approx),dump2,val,P_I,0,0,
+NetMamba: five-tuple flow (approx),dump2,val,F_I,0,0,
+NetMamba: five-tuple flow (approx),dump2,val,M_F,0,0,
+NetMamba: five-tuple flow (approx),dump2,val,ALL,19949,14386,0.7211389042057246
+NetMamba: five-tuple flow (approx),dump2,test,Normal,496369,352721,0.710602394589509
+NetMamba: five-tuple flow (approx),dump2,test,C_D,41203,41203,1.0
+NetMamba: five-tuple flow (approx),dump2,test,C_R,29847,29847,1.0
+NetMamba: five-tuple flow (approx),dump2,test,P_I,24405,0,0.0
+NetMamba: five-tuple flow (approx),dump2,test,F_I,16962,0,0.0
+NetMamba: five-tuple flow (approx),dump2,test,M_F,16809,0,0.0
+NetMamba: five-tuple flow (approx),dump2,test,ALL,625595,423771,0.6773887259329119
+NetMamba: five-tuple flow (approx),dump2,excluded,Normal,13884,8980,0.6467876692595794
+NetMamba: five-tuple flow (approx),dump2,excluded,C_D,0,0,
+NetMamba: five-tuple flow (approx),dump2,excluded,C_R,0,0,
+NetMamba: five-tuple flow (approx),dump2,excluded,P_I,1608,0,0.0
+NetMamba: five-tuple flow (approx),dump2,excluded,F_I,0,0,
+NetMamba: five-tuple flow (approx),dump2,excluded,M_F,0,0,
+NetMamba: five-tuple flow (approx),dump2,excluded,ALL,15492,8980,0.5796540149754712
+NetMamba: five-tuple flow (approx),dump2,all,Normal,660777,470574,0.7121525113616243
+NetMamba: five-tuple flow (approx),dump2,all,C_D,41203,41203,1.0
+NetMamba: five-tuple flow (approx),dump2,all,C_R,29847,29847,1.0
+NetMamba: five-tuple flow (approx),dump2,all,P_I,26013,0,0.0
+NetMamba: five-tuple flow (approx),dump2,all,F_I,16962,0,0.0
+NetMamba: five-tuple flow (approx),dump2,all,M_F,16809,0,0.0
+NetMamba: five-tuple flow (approx),dump2,all,ALL,791611,541624,0.684204741975541
+NetMamba: + first 5 packets (IPv4 = covered),dump2,train,Normal,130575,13,9.955964005360903e-05
+NetMamba: + first 5 packets (IPv4 = covered),dump2,train,C_D,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,train,C_R,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,train,P_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,train,F_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,train,M_F,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,train,ALL,130575,13,9.955964005360903e-05
+NetMamba: + first 5 packets (IPv4 = covered),dump2,val,Normal,19949,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,val,C_D,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,val,C_R,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,val,P_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,val,F_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,val,M_F,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,val,ALL,19949,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,test,Normal,496369,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,test,C_D,41203,5,0.00012135038710773487
+NetMamba: + first 5 packets (IPv4 = covered),dump2,test,C_R,29847,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,test,P_I,24405,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,test,F_I,16962,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,test,M_F,16809,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,test,ALL,625595,5,7.992391243536154e-06
+NetMamba: + first 5 packets (IPv4 = covered),dump2,excluded,Normal,13884,127,0.009147219821377124
+NetMamba: + first 5 packets (IPv4 = covered),dump2,excluded,C_D,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,excluded,C_R,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,excluded,P_I,1608,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,excluded,F_I,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,excluded,M_F,0,0,
+NetMamba: + first 5 packets (IPv4 = covered),dump2,excluded,ALL,15492,127,0.008197779499096308
+NetMamba: + first 5 packets (IPv4 = covered),dump2,all,Normal,660777,140,0.00021187178125146609
+NetMamba: + first 5 packets (IPv4 = covered),dump2,all,C_D,41203,5,0.00012135038710773487
+NetMamba: + first 5 packets (IPv4 = covered),dump2,all,C_R,29847,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,all,P_I,26013,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,all,F_I,16962,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,all,M_F,16809,0,0.0
+NetMamba: + first 5 packets (IPv4 = covered),dump2,all,ALL,791611,145,0.000183170774534462
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,train,Normal,130575,94487,0.7236224392111813
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,train,C_D,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,train,C_R,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,train,P_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,train,F_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,train,M_F,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,train,ALL,130575,94487,0.7236224392111813
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,val,Normal,19949,14386,0.7211389042057246
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,val,C_D,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,val,C_R,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,val,P_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,val,F_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,val,M_F,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,val,ALL,19949,14386,0.7211389042057246
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,test,Normal,496369,352721,0.710602394589509
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,test,C_D,41203,41203,1.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,test,C_R,29847,29847,1.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,test,P_I,24405,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,test,F_I,16962,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,test,M_F,16809,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,test,ALL,625595,423771,0.6773887259329119
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,excluded,Normal,13884,8980,0.6467876692595794
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,excluded,C_D,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,excluded,C_R,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,excluded,P_I,1608,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,excluded,F_I,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,excluded,M_F,0,0,
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,excluded,ALL,15492,8980,0.5796540149754712
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,all,Normal,660777,470574,0.7121525113616243
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,all,C_D,41203,41203,1.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,all,C_R,29847,29847,1.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,all,P_I,26013,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,all,F_I,16962,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,all,M_F,16809,0,0.0
+NetMamba augment [기본 설정 아님]: all packets (IPv4),dump2,all,ALL,791611,541624,0.684204741975541
+ET-BERT: cleaning filter (approx),dump2,train,Normal,130575,34952,0.2676775799349033
+ET-BERT: cleaning filter (approx),dump2,train,C_D,0,0,
+ET-BERT: cleaning filter (approx),dump2,train,C_R,0,0,
+ET-BERT: cleaning filter (approx),dump2,train,P_I,0,0,
+ET-BERT: cleaning filter (approx),dump2,train,F_I,0,0,
+ET-BERT: cleaning filter (approx),dump2,train,M_F,0,0,
+ET-BERT: cleaning filter (approx),dump2,train,ALL,130575,34952,0.2676775799349033
+ET-BERT: cleaning filter (approx),dump2,val,Normal,19949,5390,0.2701889819038548
+ET-BERT: cleaning filter (approx),dump2,val,C_D,0,0,
+ET-BERT: cleaning filter (approx),dump2,val,C_R,0,0,
+ET-BERT: cleaning filter (approx),dump2,val,P_I,0,0,
+ET-BERT: cleaning filter (approx),dump2,val,F_I,0,0,
+ET-BERT: cleaning filter (approx),dump2,val,M_F,0,0,
+ET-BERT: cleaning filter (approx),dump2,val,ALL,19949,5390,0.2701889819038548
+ET-BERT: cleaning filter (approx),dump2,test,Normal,496369,139109,0.28025319872917126
+ET-BERT: cleaning filter (approx),dump2,test,C_D,41203,0,0.0
+ET-BERT: cleaning filter (approx),dump2,test,C_R,29847,0,0.0
+ET-BERT: cleaning filter (approx),dump2,test,P_I,24405,0,0.0
+ET-BERT: cleaning filter (approx),dump2,test,F_I,16962,16962,1.0
+ET-BERT: cleaning filter (approx),dump2,test,M_F,16809,0,0.0
+ET-BERT: cleaning filter (approx),dump2,test,ALL,625595,156071,0.24947609875398621
+ET-BERT: cleaning filter (approx),dump2,excluded,Normal,13884,4770,0.3435609334485739
+ET-BERT: cleaning filter (approx),dump2,excluded,C_D,0,0,
+ET-BERT: cleaning filter (approx),dump2,excluded,C_R,0,0,
+ET-BERT: cleaning filter (approx),dump2,excluded,P_I,1608,0,0.0
+ET-BERT: cleaning filter (approx),dump2,excluded,F_I,0,0,
+ET-BERT: cleaning filter (approx),dump2,excluded,M_F,0,0,
+ET-BERT: cleaning filter (approx),dump2,excluded,ALL,15492,4770,0.30790085205267237
+ET-BERT: cleaning filter (approx),dump2,all,Normal,660777,184221,0.2787945100994738
+ET-BERT: cleaning filter (approx),dump2,all,C_D,41203,0,0.0
+ET-BERT: cleaning filter (approx),dump2,all,C_R,29847,0,0.0
+ET-BERT: cleaning filter (approx),dump2,all,P_I,26013,0,0.0
+ET-BERT: cleaning filter (approx),dump2,all,F_I,16962,16962,1.0
+ET-BERT: cleaning filter (approx),dump2,all,M_F,16809,0,0.0
+ET-BERT: cleaning filter (approx),dump2,all,ALL,791611,201183,0.25414376505632186
+ET-BERT packet-level: cleaned packets,dump2,train,Normal,130575,34952,0.2676775799349033
+ET-BERT packet-level: cleaned packets,dump2,train,C_D,0,0,
+ET-BERT packet-level: cleaned packets,dump2,train,C_R,0,0,
+ET-BERT packet-level: cleaned packets,dump2,train,P_I,0,0,
+ET-BERT packet-level: cleaned packets,dump2,train,F_I,0,0,
+ET-BERT packet-level: cleaned packets,dump2,train,M_F,0,0,
+ET-BERT packet-level: cleaned packets,dump2,train,ALL,130575,34952,0.2676775799349033
+ET-BERT packet-level: cleaned packets,dump2,val,Normal,19949,5390,0.2701889819038548
+ET-BERT packet-level: cleaned packets,dump2,val,C_D,0,0,
+ET-BERT packet-level: cleaned packets,dump2,val,C_R,0,0,
+ET-BERT packet-level: cleaned packets,dump2,val,P_I,0,0,
+ET-BERT packet-level: cleaned packets,dump2,val,F_I,0,0,
+ET-BERT packet-level: cleaned packets,dump2,val,M_F,0,0,
+ET-BERT packet-level: cleaned packets,dump2,val,ALL,19949,5390,0.2701889819038548
+ET-BERT packet-level: cleaned packets,dump2,test,Normal,496369,139109,0.28025319872917126
+ET-BERT packet-level: cleaned packets,dump2,test,C_D,41203,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,test,C_R,29847,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,test,P_I,24405,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,test,F_I,16962,16962,1.0
+ET-BERT packet-level: cleaned packets,dump2,test,M_F,16809,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,test,ALL,625595,156071,0.24947609875398621
+ET-BERT packet-level: cleaned packets,dump2,excluded,Normal,13884,4770,0.3435609334485739
+ET-BERT packet-level: cleaned packets,dump2,excluded,C_D,0,0,
+ET-BERT packet-level: cleaned packets,dump2,excluded,C_R,0,0,
+ET-BERT packet-level: cleaned packets,dump2,excluded,P_I,1608,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,excluded,F_I,0,0,
+ET-BERT packet-level: cleaned packets,dump2,excluded,M_F,0,0,
+ET-BERT packet-level: cleaned packets,dump2,excluded,ALL,15492,4770,0.30790085205267237
+ET-BERT packet-level: cleaned packets,dump2,all,Normal,660777,184221,0.2787945100994738
+ET-BERT packet-level: cleaned packets,dump2,all,C_D,41203,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,all,C_R,29847,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,all,P_I,26013,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,all,F_I,16962,16962,1.0
+ET-BERT packet-level: cleaned packets,dump2,all,M_F,16809,0,0.0
+ET-BERT packet-level: cleaned packets,dump2,all,ALL,791611,201183,0.25414376505632186
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,train,Normal,130575,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,train,C_D,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,train,C_R,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,train,P_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,train,F_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,train,M_F,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,train,ALL,130575,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,val,Normal,19949,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,val,C_D,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,val,C_R,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,val,P_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,val,F_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,val,M_F,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,val,ALL,19949,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,test,Normal,496369,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,test,C_D,41203,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,test,C_R,29847,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,test,P_I,24405,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,test,F_I,16962,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,test,M_F,16809,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,test,ALL,625595,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,excluded,Normal,13884,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,excluded,C_D,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,excluded,C_R,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,excluded,P_I,1608,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,excluded,F_I,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,excluded,M_F,0,0,
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,excluded,ALL,15492,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,all,Normal,660777,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,all,C_D,41203,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,all,C_R,29847,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,all,P_I,26013,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,all,F_I,16962,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,all,M_F,16809,0,0.0
+ET-BERT flow-level: + TCP/UDP flow (approx),dump2,all,ALL,791611,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,train,Normal,130575,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,train,C_D,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,train,C_R,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,train,P_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,train,F_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,train,M_F,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,train,ALL,130575,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,val,Normal,19949,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,val,C_D,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,val,C_R,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,val,P_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,val,F_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,val,M_F,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,val,ALL,19949,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,test,Normal,496369,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,test,C_D,41203,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,test,C_R,29847,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,test,P_I,24405,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,test,F_I,16962,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,test,M_F,16809,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,test,ALL,625595,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,excluded,Normal,13884,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,excluded,C_D,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,excluded,C_R,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,excluded,P_I,1608,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,excluded,F_I,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,excluded,M_F,0,0,
+ET-BERT flow-level: + flow >= 3 packets,dump2,excluded,ALL,15492,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,all,Normal,660777,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,all,C_D,41203,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,all,C_R,29847,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,all,P_I,26013,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,all,F_I,16962,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,all,M_F,16809,0,0.0
+ET-BERT flow-level: + flow >= 3 packets,dump2,all,ALL,791611,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,train,Normal,130575,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,train,C_D,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,train,C_R,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,train,P_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,train,F_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,train,M_F,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,train,ALL,130575,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,val,Normal,19949,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,val,C_D,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,val,C_R,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,val,P_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,val,F_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,val,M_F,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,val,ALL,19949,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,test,Normal,496369,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,test,C_D,41203,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,test,C_R,29847,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,test,P_I,24405,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,test,F_I,16962,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,test,M_F,16809,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,test,ALL,625595,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,excluded,Normal,13884,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,excluded,C_D,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,excluded,C_R,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,excluded,P_I,1608,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,excluded,F_I,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,excluded,M_F,0,0,
+ET-BERT flow-level: + first 5 packets,dump2,excluded,ALL,15492,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,all,Normal,660777,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,all,C_D,41203,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,all,C_R,29847,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,all,P_I,26013,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,all,F_I,16962,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,all,M_F,16809,0,0.0
+ET-BERT flow-level: + first 5 packets,dump2,all,ALL,791611,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,train,Normal,130575,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,train,C_D,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,train,C_R,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,train,P_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,train,F_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,train,M_F,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,train,ALL,130575,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,val,Normal,19949,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,val,C_D,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,val,C_R,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,val,P_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,val,F_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,val,M_F,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,val,ALL,19949,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,test,Normal,496369,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,test,C_D,41203,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,test,C_R,29847,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,test,P_I,24405,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,test,F_I,16962,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,test,M_F,16809,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,test,ALL,625595,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,excluded,Normal,13884,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,excluded,C_D,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,excluded,C_R,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,excluded,P_I,1608,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,excluded,F_I,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,excluded,M_F,0,0,
+ET-BERT pre-training corpus: TCP only,dump2,excluded,ALL,15492,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,all,Normal,660777,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,all,C_D,41203,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,all,C_R,29847,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,all,P_I,26013,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,all,F_I,16962,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,all,M_F,16809,0,0.0
+ET-BERT pre-training corpus: TCP only,dump2,all,ALL,791611,0,0.0

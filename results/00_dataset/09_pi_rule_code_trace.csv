@@ -1,0 +1,22 @@
+file,line,code,role
+Modularization/src/utils/data_utils.py,173,"df.loc[df['y_desc'] == 'P_I', 'ProtocolType'] = 'PTP'",P_I 특례: 라벨이 P_I인 패킷의 ProtocolType을 PTP로 설정
+Modularization/src/utils/data_utils_ver2.py,231,if ydesc == 'P_I' and proto == '':,ver2 P_I 특례(조건): 파싱 결과가 ''일 때만
+Modularization/src/utils/data_utils_ver2.py,232,proto = 'PTP',ver2 P_I 특례(대입)
+Modularization/src/utils/data_utils.py,119,"def _load_towids_dataset(cls, path_pcap, usec_unit, path_csv=None, **kwargs):",특례가 들어 있는 로더
+Modularization/src/utils/data_utils.py,112,self.df = df[df['ProtocolType'] != ''].copy(),ProtocolType이 ''인 패킷 제거(생성자)
+Modularization/src/utils/data_utils.py,340,dataset_train = PktDataset.towids_train(),모듈 import 시 dump1 로드
+Modularization/src/utils/data_utils.py,341,dataset_test = PktDataset.towids_test(),모듈 import 시 dump2 로드
+Modularization/src/utils/data_utils.py,357,"def do(dataset, purpose, time_start, time_end, trim_last_5sec):",구간 자르기(ProtocolType 열 유지)
+Modularization/src/utils/data_utils.py,236,"proto_seq = df['ProtocolType'].map(idx).values # [2, 0, 0, 1, 2]",FG1 전이 행렬 입력
+Modularization/src/utils/data_utils.py,299,protos = df['ProtocolType'].map(idx).values,FG3 시간 통계 입력
+Modularization/src/utils/data_utils.py,265,"def do_fg2_payload(self, window_size=2048, byte_start=0x22, byte_end=0x22 + 9) -> np.array:",FG2 (ProtocolType 미사용)
+Modularization/src/utils/data_utils.py,505,"_, dataset_sub = do(*arg)",process_split: 6개 구간 모두 자름
+Modularization/src/utils/data_utils.py,519,T = dataset.do_fg1_transition_matrix(),process_split: FG1 생성
+Modularization/src/utils/data_utils.py,539,S = dataset.do_fg3_statistics(),process_split: FG3 생성
+Modularization/src/utils/data_utils.py,570,"splits = {'train': [0, 3], 'valid': [1, 4], 'test': [2, 5]}","test = args[2](dump1 Test), args[5](dump2 Test)"
+Modularization/src/training/step5.2-threshold_determining.py,22,"_, _, test_loader = get_processed_dataloader()",test 특징 사용처
+Modularization/src/training/validate_test.py,71,"_, _, test_loader = get_processed_dataloader()",test 특징 사용처
+Modularization/src/training/validate_test.py,80,# Number of anomalous samples(test_labels : 1) in test set: 1107657,저장소에 기록된 test 이상 창 수
+Modularization/src/evaluation/eval_by_attack.py,63,T = dataset.do_fg1_transition_matrix(window_size=window_size),공격별 평가: FG1 직접 생성
+Modularization/src/evaluation/eval_by_attack.py,85,"S = dataset.do_fg3_statistics(window_size=window_size)  # (num_windows,3,3)",공격별 평가: FG3 직접 생성
+Modularization/src/evaluation/eval_by_attack.py,122,for split_idx in range(6):,공격별 평가: 6개 구간 모두

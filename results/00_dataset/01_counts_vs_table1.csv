@@ -1,0 +1,13 @@
+cls,label,split,printed_count,computed_count,printed_ratio,computed_ratio_same_split,computed_ratio_other_split
+Normal,Normal,train,"9547,912",954912,83.5,79.329,83.472
+Normal,Normal,test,"660,777",660777,79.3,83.472,79.329
+Frame injection,F_I,train,"35,112",35112,2.1,2.917,2.143
+Frame injection,F_I,test,"16,962",16962,2.9,2.143,2.917
+PTP sync,P_I,train,"64,635",64635,3.3,5.37,3.286
+PTP sync,P_I,test,"26,013",26013,5.4,3.286,5.37
+Switch(MAC flood),M_F,train,"33,765",33765,2.1,2.805,2.123
+Switch(MAC flood),M_F,test,"16,809",16809,2.8,2.123,2.805
+CAN DoS,C_D,train,"85,466",85466,5.2,7.1,5.205
+CAN DoS,C_D,test,"41,203",41203,7.1,5.205,7.1
+CAN replay,C_R,train,"29,847",29847,3.8,2.48,3.77
+CAN replay,C_R,test,"29,847",29847,2.5,3.77,2.48

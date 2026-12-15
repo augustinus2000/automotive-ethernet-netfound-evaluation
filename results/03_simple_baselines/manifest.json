@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-10-20T10:36:35",
+  "project_git_head_at_run": "0af674b796f2b57d5c42bee0ab5358e847a4f265",
+  "split_function_sha256": "ae51fae998813b394b9894d5bc5219189023443d7377d35ac791efb3b27373e2",
+  "derived_packets_parquet_sha256": "d65f1102c0c761e520f081c2d8469bfce342b373d8c6e45bcb641b975fd344c0",
+  "settings": {
+    "ALPHAS": [
+      0.001,
+      0.01
+    ],
+    "RATE_WINDOW_S": 0.1,
+    "SEQ_WINDOW_S": 1.0,
+    "XSPUR_WIN": 10,
+    "AERO_WIN": 2048
+  },
+  "python": "3.10.21",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35"
+}

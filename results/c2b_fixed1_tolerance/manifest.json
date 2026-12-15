@@ -1,0 +1,25 @@
+{
+  "code_sha256": {
+    "01_tolerance.py": "98c59d1d1c1e0bee5545be6798a416f80f5ec2f6cf8439b4fe9f2c7826812a87",
+    "02_report.py": "5cf2f0756b5e02965dfda14b7f35894c53659f0b2746fb694f0e0df74e514009",
+    "README.md": "023c7497ea4eee192a11b80e56ac02ac46a18be8236d0a59b07e2fc4a1a1f3c7",
+    "fc_common.py": "c458c20331226f80c422076dcbd2352b3c7b4aaee3346dd4686163907c2abcdf",
+    "run_all.sh": "b461ec81927f46ede988833aa3b0877719be9b9ca78bb7eabd97c42c208d7100"
+  },
+  "dependency_sha256": {
+    "repro/c2_cards_shortcut/04_embed.py": "2f752563985b815ff6aa1995bb5d1da2fca939faaf384cb6867627b7232f21b5",
+    "repro/c2_cards_shortcut/c2_common.py": "b27e16d4ba0a990bc54177a54078db2f590767323ac8fdb2ef9186fbea00e92d",
+    "src/modules/netFoundDataCollator.py": "fb83b3f1310775f6c69fb9bcfe657333f28af5fbaafd94dcbff9ad08a18e8cff",
+    "src/modules/netFoundTokenizer.py": "182e55abfbe8643d3896087d7748f9ae23195da79059d5429789abe4f0502411",
+    "src/modules/netFoundModels.py": "737c24871bf67226035d147c1830f36b35d4978f050a87172702ecdfbd99597c"
+  },
+  "outputs_sha256": {
+    "01_sample.csv": "1eb4f9306ccd5f31bdaa73a492c5edd2d19dc966482287359f52acdd57de2e90",
+    "01_tolerance.csv": "337c8aa05678f14581a624df0fdfa5edcbdbfab590380195555136f17856db88"
+  },
+  "python": "3.10.21",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "torch": "2.9.1+cu128",
+  "gpu": "NVIDIA A40"
+}

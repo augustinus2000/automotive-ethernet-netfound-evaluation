@@ -1,0 +1,11 @@
+scheme,set,traces,benign_traces,attack_traces,can_category_traces,v2_benign,v2_malicious,v1_benign,v1_malicious,duration_s,activities
+P1,train,10,10,0,0,3776769,0,3304625,0,3265.7,"{""diagnostic_tester"": 2, ""driving"": 2, ""ignition_off_or_bus_silence"": 4, ""ivi_activity"": 1, ""standstill_idle"": 1}"
+P1,val,2,2,0,0,413249,0,337670,0,247.3,"{""driving"": 1, ""ignition_off_or_bus_silence"": 1}"
+P1,test,10,5,5,0,2098710,156027,1930287,156027,726.3,"{""diagnostic_tester"": 2, ""driving"": 3, ""ivi_activity"": 1, ""standstill_idle"": 4}"
+P1+,train,40,10,0,30,14777903,0,13662662,0,7690.3,"{""diagnostic_tester"": 2, ""driving"": 25, ""ignition_off_or_bus_silence"": 4, ""ivi_activity"": 1, ""standstill_idle"": 8}"
+P1+,val,2,2,0,0,413249,0,337670,0,247.3,"{""driving"": 1, ""ignition_off_or_bus_silence"": 1}"
+P1+,test,10,5,5,0,2098710,156027,1930287,156027,726.3,"{""diagnostic_tester"": 2, ""driving"": 3, ""ivi_activity"": 1, ""standstill_idle"": 4}"
+eval,eval_a_xspur,10,5,5,0,2098710,156027,1930287,156027,726.3,"{""diagnostic_tester"": 2, ""driving"": 3, ""ivi_activity"": 1, ""standstill_idle"": 4}"
+eval,eval_b_session,5,0,5,0,1264579,156027,1166792,156027,478.4,"{""driving"": 1, ""standstill_idle"": 4}"
+eval,eval_other_fp,18,0,0,18,6318060,0,5991969,0,2085.1,"{""driving"": 13, ""standstill_idle"": 5}"
+eval,eval_attack_extra,6,0,6,0,1538019,344899,1397160,344899,613.1,"{""driving"": 1, ""standstill_idle"": 5}"

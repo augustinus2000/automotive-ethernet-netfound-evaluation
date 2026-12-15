@@ -1,0 +1,7 @@
+dump,split,packets,pi_packets,pi_wirelen,pi_proto_without_rule,pi_ver2_rule_fires,windows,windows_with_pi,windows_with_pi_ratio,abnormal_windows,windows_with_pi_ratio_of_abnormal
+dump1,train,97715,0,{},[],0,95668,0,0.0,0,
+dump1,val,19606,0,{},[],0,17559,0,0.0,0,
+dump1,test,1067666,63890,{60: 63890},['UDP'],0,1065619,193266,0.18136500944521447,725582,0.26635997034105036
+dump2,train,130520,0,{},[],0,128473,0,0.0,0,
+dump2,val,19943,0,{},[],0,17896,0,0.0,0,
+dump2,test,625377,24405,{60: 24405},['UDP'],0,623330,71545,0.11477868865608908,382075,0.18725381142445854

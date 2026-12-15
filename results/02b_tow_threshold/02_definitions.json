@@ -1,0 +1,9 @@
+{
+  "threshold_source": "repro/c3_cards_baselines/03_evaluate.py",
+  "threshold_def": "def threshold(val, alpha):\n    v = np.sort(val)[::-1]\n    k = int(np.floor(alpha * len(v)))\n    return v[k] if k < len(v) else -np.inf",
+  "alphas_source": "repro/c2_cards_shortcut/c2_common.py",
+  "alphas_def": "ALPHAS = (0.001, 0.01)",
+  "k": 10,
+  "pooling": "masked",
+  "memory": "split train & label Normal (step 2 04_score.py:159)"
+}

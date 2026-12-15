@@ -1,0 +1,69 @@
+% Default netFound tokenization versus pktcap (reproduction of the week-8 Fig. 2).
+% Compile from the repository root (create figures/regenerated first):
+%   pdflatex -output-directory=figures/regenerated figures/src/fig_tokenization.tex
+% Conceptual illustration: burst counts and attack positions are illustrative.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing,calc}
+
+\definecolor{benign}{HTML}{D9D9F5}   % benign burst used as model input
+\definecolor{attack}{HTML}{E8474C}   % burst with attack used as model input
+\definecolor{dattack}{HTML}{F7C6C8}  % discarded attack burst
+
+\tikzset{
+  every node/.style={font=\footnotesize},
+  burst/.style={draw=black!65, line width=0.4pt, minimum width=3.6mm, minimum height=5.4mm, inner sep=0pt, fill=#1},
+  brace/.style={decorate, decoration={brace, amplitude=1.6mm, raise=0.6mm}, thin},
+  blabel/.style={font=\scriptsize, above=2.4mm},
+  rowname/.style={anchor=east, align=right, font=\footnotesize\bfseries},
+}
+
+% \burstrow{y}{list of fill colours, one per burst}
+\newcommand{\burstrow}[2]{%
+  \foreach \c [count=\i] in {#2} {\node[burst=\c] at ({(\i-1)*4.0}, #1) {};}%
+}
+\begin{document}
+\begin{tikzpicture}[x=1mm, y=1mm]
+% x of burst i (1-based) is 4(i-1) mm; each burst is 3.6 mm wide
+\def\bx#1{(#1-1)*4.0}
+
+% ---------------- (a) default tokenization, attack in an existing flow ----------------
+\def\ya{0}
+\burstrow{\ya}{benign,benign,benign,benign,benign,benign,benign,benign,benign,benign,benign,benign,
+               white,white,dattack,dattack,dattack,dattack,dattack,white,white,white,white,white,white,white,white,white}
+\node[rowname] at (-4, \ya+1) {(a) Default tokenization};
+\node[anchor=east, font=\scriptsize] at (-4, \ya-2.4) {attack in an existing flow};
+\draw[brace] ({\bx{1}-1.8}, \ya+2.7) -- ({\bx{12}+1.8}, \ya+2.7) node[midway, blabel] {first 12 bursts used as model input};
+\draw[brace] ({\bx{13}-1.8}, \ya+2.7) -- ({\bx{28}+1.8}, \ya+2.7) node[midway, blabel] {remaining bursts discarded (incl.\ attack)};
+
+% ---------------- (b) pktcap subflows, same flow ----------------
+\def\yb{-17}
+\burstrow{\yb}{benign,benign,benign,benign,benign,benign,benign,benign,benign,benign,benign,benign,
+               benign,benign,attack,attack,attack,attack,attack,benign,benign,benign,benign,benign,benign,benign,benign,benign}
+\node[rowname] at (-4, \yb+1) {(b) pktcap subflows};
+\node[anchor=east, font=\scriptsize] at (-4, \yb-2.4) {same flow};
+\draw[brace] ({\bx{1}-1.8}, \yb+2.7) -- ({\bx{12}+1.8}, \yb+2.7) node[midway, blabel] {subflow 1};
+\draw[brace] ({\bx{13}-1.8}, \yb+2.7) -- ({\bx{24}+1.8}, \yb+2.7) node[midway, blabel] {subflow 2};
+\draw[brace] ({\bx{25}-1.8}, \yb+2.7) -- ({\bx{28}+1.8}, \yb+2.7) node[midway, blabel] {subflow 3};
+
+% ---------------- (c) default tokenization, attack creates a new flow ----------------
+\def\yc{-34}
+\burstrow{\yc}{attack,attack,attack,attack,attack,attack,attack,attack,attack,attack,attack,attack,dattack,dattack}
+\node[rowname] at (-4, \yc+1) {(c) Default tokenization};
+\node[anchor=east, font=\scriptsize] at (-4, \yc-2.4) {attack creates a new flow};
+\draw[brace] ({\bx{1}-1.8}, \yc+2.7) -- ({\bx{12}+1.8}, \yc+2.7) node[midway, blabel] {first 12 bursts = attack};
+
+% ---------------- legend ----------------
+\def\yl{-45}
+\node[burst=benign] (l1) at (-40, \yl) {};
+\node[anchor=west, font=\scriptsize] (t1) at ($(l1.east)+(1,0)$) {benign burst (model input)};
+\node[burst=attack, anchor=west] (l2) at ($(t1.east)+(5,0)$) {};
+\node[anchor=west, font=\scriptsize] (t2) at ($(l2.east)+(1,0)$) {burst with attack};
+\node[burst=white, anchor=west] (l3) at ($(t2.east)+(5,0)$) {};
+\node[anchor=west, font=\scriptsize] (t3) at ($(l3.east)+(1,0)$) {discarded burst};
+\node[burst=dattack, anchor=west] (l4) at ($(t3.east)+(5,0)$) {};
+\node[anchor=west, font=\scriptsize] (t4) at ($(l4.east)+(1,0)$) {discarded attack burst};
+\draw[-{Stealth[length=1.8mm]}, thick] ($(t4.east)+(5,0)$) -- ++(9,0) node[right, font=\scriptsize] {time};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,357 @@
+view,run,stem,stage,check,ok,detail
+V1,*,c00,0 input,sha256 == C1 manifest,True,
+V1,*,c00,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c01,0 input,sha256 == C1 manifest,True,
+V1,*,c01,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c02,0 input,sha256 == C1 manifest,True,
+V1,*,c02,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c03,0 input,sha256 == C1 manifest,True,
+V1,*,c03,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c04,0 input,sha256 == C1 manifest,True,
+V1,*,c04,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c05,0 input,sha256 == C1 manifest,True,
+V1,*,c05,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c06,0 input,sha256 == C1 manifest,True,
+V1,*,c06,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c07,0 input,sha256 == C1 manifest,True,
+V1,*,c07,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c08,0 input,sha256 == C1 manifest,True,
+V1,*,c08,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c09,0 input,sha256 == C1 manifest,True,
+V1,*,c09,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c10,0 input,sha256 == C1 manifest,True,
+V1,*,c10,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c11,0 input,sha256 == C1 manifest,True,
+V1,*,c11,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c12,0 input,sha256 == C1 manifest,True,
+V1,*,c12,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c13,0 input,sha256 == C1 manifest,True,
+V1,*,c13,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c14,0 input,sha256 == C1 manifest,True,
+V1,*,c14,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c15,0 input,sha256 == C1 manifest,True,
+V1,*,c15,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c16,0 input,sha256 == C1 manifest,True,
+V1,*,c16,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c17,0 input,sha256 == C1 manifest,True,
+V1,*,c17,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c18,0 input,sha256 == C1 manifest,True,
+V1,*,c18,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c19,0 input,sha256 == C1 manifest,True,
+V1,*,c19,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c20,0 input,sha256 == C1 manifest,True,
+V1,*,c20,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c21,0 input,sha256 == C1 manifest,True,
+V1,*,c21,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c22,0 input,sha256 == C1 manifest,True,
+V1,*,c22,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c23,0 input,sha256 == C1 manifest,True,
+V1,*,c23,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c24,0 input,sha256 == C1 manifest,True,
+V1,*,c24,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c25,0 input,sha256 == C1 manifest,True,
+V1,*,c25,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c26,0 input,sha256 == C1 manifest,True,
+V1,*,c26,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,*,c27,0 input,sha256 == C1 manifest,True,
+V1,*,c27,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V1,fix,c00,2 split,flow files map 1:1 to filtered records,True,"flow files 208, filtered 413,523, not written 0"
+V1,fix,c00,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 413,523, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c01,2 split,flow files map 1:1 to filtered records,True,"flow files 250, filtered 123,566, not written 0"
+V1,fix,c01,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 123,566, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c02,2 split,flow files map 1:1 to filtered records,True,"flow files 298, filtered 111,568, not written 0"
+V1,fix,c02,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 111,568, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c03,2 split,flow files map 1:1 to filtered records,True,"flow files 185, filtered 44,186, not written 0"
+V1,fix,c03,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 44,186, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c04,2 split,flow files map 1:1 to filtered records,True,"flow files 178, filtered 69,301, not written 0"
+V1,fix,c04,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 69,301, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c05,2 split,flow files map 1:1 to filtered records,True,"flow files 164, filtered 417,956, not written 0"
+V1,fix,c05,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 417,956, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c06,2 split,flow files map 1:1 to filtered records,True,"flow files 2,177, filtered 406,042, not written 0"
+V1,fix,c06,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 406,042, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c07,2 split,flow files map 1:1 to filtered records,True,"flow files 131,006, filtered 353,212, not written 0"
+V1,fix,c07,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 353,212, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c08,2 split,flow files map 1:1 to filtered records,True,"flow files 2,015, filtered 27,528, not written 0"
+V1,fix,c08,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 27,528, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c09,2 split,flow files map 1:1 to filtered records,True,"flow files 236, filtered 115,243, not written 0"
+V1,fix,c09,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 115,243, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c10,2 split,flow files map 1:1 to filtered records,True,"flow files 174, filtered 367,787, not written 0"
+V1,fix,c10,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 367,787, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c11,2 split,flow files map 1:1 to filtered records,True,"flow files 174, filtered 418,545, not written 0"
+V1,fix,c11,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 418,545, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c12,2 split,flow files map 1:1 to filtered records,True,"flow files 178, filtered 229,231, not written 0"
+V1,fix,c12,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 229,231, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c13,2 split,flow files map 1:1 to filtered records,True,"flow files 133, filtered 164,922, not written 0"
+V1,fix,c13,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 164,922, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c14,2 split,flow files map 1:1 to filtered records,True,"flow files 198, filtered 43,840, not written 0"
+V1,fix,c14,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 43,840, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c15,2 split,flow files map 1:1 to filtered records,True,"flow files 276, filtered 445,958, not written 0"
+V1,fix,c15,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 445,958, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c16,2 split,flow files map 1:1 to filtered records,True,"flow files 161, filtered 107,128, not written 0"
+V1,fix,c16,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 107,128, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c17,2 split,flow files map 1:1 to filtered records,True,"flow files 514, filtered 1,129,343, not written 0"
+V1,fix,c17,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 1,129,343, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c18,2 split,flow files map 1:1 to filtered records,True,"flow files 158, filtered 107,420, not written 0"
+V1,fix,c18,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 107,420, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c19,2 split,flow files map 1:1 to filtered records,True,"flow files 167, filtered 225,168, not written 0"
+V1,fix,c19,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 225,168, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c20,2 split,flow files map 1:1 to filtered records,True,"flow files 254, filtered 355,872, not written 0"
+V1,fix,c20,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 355,872, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c21,2 split,flow files map 1:1 to filtered records,True,"flow files 175, filtered 37,658, not written 0"
+V1,fix,c21,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 37,658, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c22,2 split,flow files map 1:1 to filtered records,True,"flow files 164, filtered 359,886, not written 0"
+V1,fix,c22,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 359,886, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c23,2 split,flow files map 1:1 to filtered records,True,"flow files 2,163, filtered 409,163, not written 0"
+V1,fix,c23,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 409,163, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c24,2 split,flow files map 1:1 to filtered records,True,"flow files 130,977, filtered 377,010, not written 0"
+V1,fix,c24,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 377,010, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c25,2 split,flow files map 1:1 to filtered records,True,"flow files 2,005, filtered 42,993, not written 0"
+V1,fix,c25,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 42,993, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c26,2 split,flow files map 1:1 to filtered records,True,"flow files 196,125, filtered 504,558, not written 0"
+V1,fix,c26,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 504,558, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V1,fix,c27,2 split,flow files map 1:1 to filtered records,True,"flow files 1,915, filtered 45,107, not written 0"
+V1,fix,c27,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 45,107, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,*,c00,0 input,sha256 == C1 manifest,True,
+V2,*,c00,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c01,0 input,sha256 == C1 manifest,True,
+V2,*,c01,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c02,0 input,sha256 == C1 manifest,True,
+V2,*,c02,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c03,0 input,sha256 == C1 manifest,True,
+V2,*,c03,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c04,0 input,sha256 == C1 manifest,True,
+V2,*,c04,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c05,0 input,sha256 == C1 manifest,True,
+V2,*,c05,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c06,0 input,sha256 == C1 manifest,True,
+V2,*,c06,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c07,0 input,sha256 == C1 manifest,True,
+V2,*,c07,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c08,0 input,sha256 == C1 manifest,True,
+V2,*,c08,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c09,0 input,sha256 == C1 manifest,True,
+V2,*,c09,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c10,0 input,sha256 == C1 manifest,True,
+V2,*,c10,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c11,0 input,sha256 == C1 manifest,True,
+V2,*,c11,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c12,0 input,sha256 == C1 manifest,True,
+V2,*,c12,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c13,0 input,sha256 == C1 manifest,True,
+V2,*,c13,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c14,0 input,sha256 == C1 manifest,True,
+V2,*,c14,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c15,0 input,sha256 == C1 manifest,True,
+V2,*,c15,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c16,0 input,sha256 == C1 manifest,True,
+V2,*,c16,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c17,0 input,sha256 == C1 manifest,True,
+V2,*,c17,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c18,0 input,sha256 == C1 manifest,True,
+V2,*,c18,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c19,0 input,sha256 == C1 manifest,True,
+V2,*,c19,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c20,0 input,sha256 == C1 manifest,True,
+V2,*,c20,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c21,0 input,sha256 == C1 manifest,True,
+V2,*,c21,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c22,0 input,sha256 == C1 manifest,True,
+V2,*,c22,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c23,0 input,sha256 == C1 manifest,True,
+V2,*,c23,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c24,0 input,sha256 == C1 manifest,True,
+V2,*,c24,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c25,0 input,sha256 == C1 manifest,True,
+V2,*,c25,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c26,0 input,sha256 == C1 manifest,True,
+V2,*,c26,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,*,c27,0 input,sha256 == C1 manifest,True,
+V2,*,c27,1 filter,byte-identical to C1 <view>/nf/filtered,True,
+V2,fix,c00,2 split,flow files map 1:1 to filtered records,True,"flow files 208, filtered 413,523, not written 0"
+V2,fix,c00,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 413,523, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c00,3 extract,byte-identical to C1 extracted files,True,files 208 / C1 208
+V2,fix,c01,2 split,flow files map 1:1 to filtered records,True,"flow files 250, filtered 123,566, not written 0"
+V2,fix,c01,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 123,566, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c01,3 extract,byte-identical to C1 extracted files,True,files 250 / C1 250
+V2,fix,c02,2 split,flow files map 1:1 to filtered records,True,"flow files 316, filtered 148,707, not written 0"
+V2,fix,c02,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 148,707, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c02,3 extract,byte-identical to C1 extracted files,True,files 316 / C1 316
+V2,fix,c03,2 split,flow files map 1:1 to filtered records,True,"flow files 185, filtered 44,186, not written 0"
+V2,fix,c03,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 44,186, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c03,3 extract,byte-identical to C1 extracted files,True,files 185 / C1 185
+V2,fix,c04,2 split,flow files map 1:1 to filtered records,True,"flow files 178, filtered 69,301, not written 0"
+V2,fix,c04,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 69,301, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c04,3 extract,byte-identical to C1 extracted files,True,files 178 / C1 178
+V2,fix,c05,2 split,flow files map 1:1 to filtered records,True,"flow files 164, filtered 448,484, not written 0"
+V2,fix,c05,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 448,484, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c05,3 extract,byte-identical to C1 extracted files,True,files 164 / C1 164
+V2,fix,c06,2 split,flow files map 1:1 to filtered records,True,"flow files 2,177, filtered 406,127, not written 0"
+V2,fix,c06,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 406,127, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c06,3 extract,byte-identical to C1 extracted files,True,"files 2,177 / C1 2,177"
+V2,fix,c07,2 split,flow files map 1:1 to filtered records,True,"flow files 131,006, filtered 353,619, not written 0"
+V2,fix,c07,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 353,619, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c07,3 extract,byte-identical to C1 extracted files,True,"files 131,006 / C1 131,006"
+V2,fix,c08,2 split,flow files map 1:1 to filtered records,True,"flow files 2,015, filtered 27,529, not written 0"
+V2,fix,c08,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 27,529, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c08,3 extract,byte-identical to C1 extracted files,True,"files 2,015 / C1 2,015"
+V2,fix,c09,2 split,flow files map 1:1 to filtered records,True,"flow files 253, filtered 115,411, not written 0"
+V2,fix,c09,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 115,411, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c09,3 extract,byte-identical to C1 extracted files,True,files 253 / C1 253
+V2,fix,c10,2 split,flow files map 1:1 to filtered records,True,"flow files 174, filtered 367,787, not written 0"
+V2,fix,c10,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 367,787, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c10,3 extract,byte-identical to C1 extracted files,True,files 174 / C1 174
+V2,fix,c11,2 split,flow files map 1:1 to filtered records,True,"flow files 174, filtered 418,546, not written 0"
+V2,fix,c11,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 418,546, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c11,3 extract,byte-identical to C1 extracted files,True,files 174 / C1 174
+V2,fix,c12,2 split,flow files map 1:1 to filtered records,True,"flow files 178, filtered 229,231, not written 0"
+V2,fix,c12,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 229,231, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c12,3 extract,byte-identical to C1 extracted files,True,files 178 / C1 178
+V2,fix,c13,2 split,flow files map 1:1 to filtered records,True,"flow files 153, filtered 234,270, not written 0"
+V2,fix,c13,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 234,270, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c13,3 extract,byte-identical to C1 extracted files,True,files 153 / C1 153
+V2,fix,c14,2 split,flow files map 1:1 to filtered records,True,"flow files 217, filtered 57,662, not written 0"
+V2,fix,c14,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 57,662, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c14,3 extract,byte-identical to C1 extracted files,True,files 217 / C1 217
+V2,fix,c15,2 split,flow files map 1:1 to filtered records,True,"flow files 276, filtered 445,959, not written 0"
+V2,fix,c15,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 445,959, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c15,3 extract,byte-identical to C1 extracted files,True,files 276 / C1 276
+V2,fix,c16,2 split,flow files map 1:1 to filtered records,True,"flow files 180, filtered 150,664, not written 0"
+V2,fix,c16,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 150,664, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c16,3 extract,byte-identical to C1 extracted files,True,files 180 / C1 180
+V2,fix,c17,2 split,flow files map 1:1 to filtered records,True,"flow files 519, filtered 1,198,821, not written 0"
+V2,fix,c17,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 1,198,821, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c17,3 extract,byte-identical to C1 extracted files,True,files 519 / C1 519
+V2,fix,c18,2 split,flow files map 1:1 to filtered records,True,"flow files 178, filtered 150,488, not written 0"
+V2,fix,c18,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 150,488, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c18,3 extract,byte-identical to C1 extracted files,True,files 178 / C1 178
+V2,fix,c19,2 split,flow files map 1:1 to filtered records,True,"flow files 167, filtered 225,168, not written 0"
+V2,fix,c19,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 225,168, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c19,3 extract,byte-identical to C1 extracted files,True,files 167 / C1 167
+V2,fix,c20,2 split,flow files map 1:1 to filtered records,True,"flow files 254, filtered 355,872, not written 0"
+V2,fix,c20,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 355,872, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c20,3 extract,byte-identical to C1 extracted files,True,files 254 / C1 254
+V2,fix,c21,2 split,flow files map 1:1 to filtered records,True,"flow files 175, filtered 37,658, not written 0"
+V2,fix,c21,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 37,658, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c21,3 extract,byte-identical to C1 extracted files,True,files 175 / C1 175
+V2,fix,c22,2 split,flow files map 1:1 to filtered records,True,"flow files 164, filtered 414,079, not written 0"
+V2,fix,c22,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 414,079, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c22,3 extract,byte-identical to C1 extracted files,True,files 164 / C1 164
+V2,fix,c23,2 split,flow files map 1:1 to filtered records,True,"flow files 2,163, filtered 409,163, not written 0"
+V2,fix,c23,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 409,163, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c23,3 extract,byte-identical to C1 extracted files,True,"files 2,163 / C1 2,163"
+V2,fix,c24,2 split,flow files map 1:1 to filtered records,True,"flow files 130,977, filtered 377,423, not written 0"
+V2,fix,c24,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 377,423, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c24,3 extract,byte-identical to C1 extracted files,True,"files 130,977 / C1 130,977"
+V2,fix,c25,2 split,flow files map 1:1 to filtered records,True,"flow files 2,005, filtered 42,994, not written 0"
+V2,fix,c25,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 42,994, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c25,3 extract,byte-identical to C1 extracted files,True,"files 2,005 / C1 2,005"
+V2,fix,c26,2 split,flow files map 1:1 to filtered records,True,"flow files 196,125, filtered 505,043, not written 0"
+V2,fix,c26,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 505,043, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c26,3 extract,byte-identical to C1 extracted files,True,"files 196,125 / C1 196,125"
+V2,fix,c27,2 split,flow files map 1:1 to filtered records,True,"flow files 1,933, filtered 45,486, not written 0"
+V2,fix,c27,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 45,486, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,fix,c27,3 extract,byte-identical to C1 extracted files,True,"files 1,933 / C1 1,933"
+V2,fix vs orig,c00,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c01,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c02,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c03,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c04,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c05,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c09,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c10,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c11,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c12,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c13,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c14,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c15,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c16,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c18,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c19,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c20,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c21,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c22,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,fix vs orig,c23,2 split,same packet partition into flows as PcapSplitter (traces where it wrote every packet),True,
+V2,orig,c00,2 split,flow files map 1:1 to filtered records,True,"flow files 208, filtered 413,523, not written 0"
+V2,orig,c00,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 413,523, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c00,3 extract,byte-identical to C1 extracted files,True,files 208 / C1 208
+V2,orig,c01,2 split,flow files map 1:1 to filtered records,True,"flow files 250, filtered 123,566, not written 0"
+V2,orig,c01,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 123,566, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c01,3 extract,byte-identical to C1 extracted files,True,files 250 / C1 250
+V2,orig,c02,2 split,flow files map 1:1 to filtered records,True,"flow files 316, filtered 148,707, not written 0"
+V2,orig,c02,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 148,707, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c02,3 extract,byte-identical to C1 extracted files,True,files 316 / C1 316
+V2,orig,c03,2 split,flow files map 1:1 to filtered records,True,"flow files 185, filtered 44,186, not written 0"
+V2,orig,c03,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 44,186, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c03,3 extract,byte-identical to C1 extracted files,True,files 185 / C1 185
+V2,orig,c04,2 split,flow files map 1:1 to filtered records,True,"flow files 178, filtered 69,301, not written 0"
+V2,orig,c04,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 69,301, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c04,3 extract,byte-identical to C1 extracted files,True,files 178 / C1 178
+V2,orig,c05,2 split,flow files map 1:1 to filtered records,True,"flow files 164, filtered 448,484, not written 0"
+V2,orig,c05,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 448,484, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c05,3 extract,byte-identical to C1 extracted files,True,files 164 / C1 164
+V2,orig,c06,2 split,flow files map 1:1 to filtered records,True,"flow files 2,177, filtered 406,127, not written 38"
+V2,orig,c06,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 406,089, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c06,3 extract,byte-identical to C1 extracted files,True,"files 2,177 / C1 2,177"
+V2,orig,c07,2 split,flow files map 1:1 to filtered records,True,"flow files 793, filtered 353,619, not written 314,433"
+V2,orig,c07,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 39,186, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c07,3 extract,byte-identical to C1 extracted files,True,files 793 / C1 793
+V2,orig,c08,2 split,flow files map 1:1 to filtered records,True,"flow files 487, filtered 27,529, not written 19,509"
+V2,orig,c08,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 8,020, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c08,3 extract,byte-identical to C1 extracted files,True,files 487 / C1 487
+V2,orig,c09,2 split,flow files map 1:1 to filtered records,True,"flow files 253, filtered 115,411, not written 0"
+V2,orig,c09,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 115,411, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c09,3 extract,byte-identical to C1 extracted files,True,files 253 / C1 253
+V2,orig,c10,2 split,flow files map 1:1 to filtered records,True,"flow files 174, filtered 367,787, not written 0"
+V2,orig,c10,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 367,787, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c10,3 extract,byte-identical to C1 extracted files,True,files 174 / C1 174
+V2,orig,c11,2 split,flow files map 1:1 to filtered records,True,"flow files 174, filtered 418,546, not written 0"
+V2,orig,c11,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 418,546, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c11,3 extract,byte-identical to C1 extracted files,True,files 174 / C1 174
+V2,orig,c12,2 split,flow files map 1:1 to filtered records,True,"flow files 178, filtered 229,231, not written 0"
+V2,orig,c12,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 229,231, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c12,3 extract,byte-identical to C1 extracted files,True,files 178 / C1 178
+V2,orig,c13,2 split,flow files map 1:1 to filtered records,True,"flow files 153, filtered 234,270, not written 0"
+V2,orig,c13,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 234,270, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c13,3 extract,byte-identical to C1 extracted files,True,files 153 / C1 153
+V2,orig,c14,2 split,flow files map 1:1 to filtered records,True,"flow files 217, filtered 57,662, not written 0"
+V2,orig,c14,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 57,662, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c14,3 extract,byte-identical to C1 extracted files,True,files 217 / C1 217
+V2,orig,c15,2 split,flow files map 1:1 to filtered records,True,"flow files 276, filtered 445,959, not written 0"
+V2,orig,c15,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 445,959, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c15,3 extract,byte-identical to C1 extracted files,True,files 276 / C1 276
+V2,orig,c16,2 split,flow files map 1:1 to filtered records,True,"flow files 180, filtered 150,664, not written 0"
+V2,orig,c16,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 150,664, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c16,3 extract,byte-identical to C1 extracted files,True,files 180 / C1 180
+V2,orig,c17,2 split,flow files map 1:1 to filtered records,True,"flow files 431, filtered 1,198,821, not written 76,842"
+V2,orig,c17,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 1,121,979, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c17,3 extract,byte-identical to C1 extracted files,True,files 431 / C1 431
+V2,orig,c18,2 split,flow files map 1:1 to filtered records,True,"flow files 178, filtered 150,488, not written 0"
+V2,orig,c18,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 150,488, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c18,3 extract,byte-identical to C1 extracted files,True,files 178 / C1 178
+V2,orig,c19,2 split,flow files map 1:1 to filtered records,True,"flow files 167, filtered 225,168, not written 0"
+V2,orig,c19,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 225,168, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c19,3 extract,byte-identical to C1 extracted files,True,files 167 / C1 167
+V2,orig,c20,2 split,flow files map 1:1 to filtered records,True,"flow files 254, filtered 355,872, not written 0"
+V2,orig,c20,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 355,872, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c20,3 extract,byte-identical to C1 extracted files,True,files 254 / C1 254
+V2,orig,c21,2 split,flow files map 1:1 to filtered records,True,"flow files 175, filtered 37,658, not written 0"
+V2,orig,c21,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 37,658, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c21,3 extract,byte-identical to C1 extracted files,True,files 175 / C1 175
+V2,orig,c22,2 split,flow files map 1:1 to filtered records,True,"flow files 164, filtered 414,079, not written 0"
+V2,orig,c22,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 414,079, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c22,3 extract,byte-identical to C1 extracted files,True,files 164 / C1 164
+V2,orig,c23,2 split,flow files map 1:1 to filtered records,True,"flow files 2,163, filtered 409,163, not written 0"
+V2,orig,c23,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 409,163, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c23,3 extract,byte-identical to C1 extracted files,True,"files 2,163 / C1 2,163"
+V2,orig,c24,2 split,flow files map 1:1 to filtered records,True,"flow files 614, filtered 377,423, not written 344,499"
+V2,orig,c24,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 32,924, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c24,3 extract,byte-identical to C1 extracted files,True,files 614 / C1 614
+V2,orig,c25,2 split,flow files map 1:1 to filtered records,True,"flow files 1,060, filtered 42,994, not written 18,658"
+V2,orig,c25,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 24,336, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c25,3 extract,byte-identical to C1 extracted files,True,"files 1,060 / C1 1,060"
+V2,orig,c26,2 split,flow files map 1:1 to filtered records,True,"flow files 3,570, filtered 505,043, not written 480,324"
+V2,orig,c26,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 24,719, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c26,3 extract,byte-identical to C1 extracted files,True,"files 3,570 / C1 3,570"
+V2,orig,c27,2 split,flow files map 1:1 to filtered records,True,"flow files 438, filtered 45,486, not written 11,734"
+V2,orig,c27,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes; <= 1 extracted file per flow file",True,"records 33,752, prefix errors 0, field mismatches 0, multi 0, orphan 0"
+V2,orig,c27,3 extract,byte-identical to C1 extracted files,True,files 438 / C1 438

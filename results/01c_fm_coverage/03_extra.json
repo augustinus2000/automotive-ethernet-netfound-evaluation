@@ -1,0 +1,24 @@
+{
+  "dump1": {
+    "zero_slots_netmamba": 1,
+    "etbert_cleaning_drop_reasons": {
+      "arp": 1350,
+      "icmp": 0,
+      "icmpv6": 1,
+      "dns_mdns": 2,
+      "dhcp": 68,
+      "frame_len_le_80": 912167
+    }
+  },
+  "dump2": {
+    "zero_slots_netmamba": 0,
+    "etbert_cleaning_drop_reasons": {
+      "arp": 967,
+      "icmp": 0,
+      "icmpv6": 0,
+      "dns_mdns": 0,
+      "dhcp": 50,
+      "frame_len_le_80": 590378
+    }
+  }
+}

@@ -1,0 +1,9 @@
+dump,test,check,ok,detail
+dump1,reference,pktcap tokenizer re-run on the original files equals step-2 combined.arrow,True,"rows 57,830, mismatched 0"
+dump1,internalIPs membership,no address changes INTERNAL_IPS membership under XOR 0x01010101,True,"records 805,528, distinct addresses 7, internal before 0, membership changed (fields) 0, (distinct) 0, files without IP records 0"
+dump1,T3 pktcap,"addresses ^ 0x01010101, ports ^ 0x5A5A -> identical model columns (pktcap)",True,"rows 57,830, mismatched 0"
+dump1,T3 fixed12,"addresses ^ 0x01010101, ports ^ 0x5A5A -> identical model columns (fixed12)",True,"rows 67,113, mismatched 0"
+dump2,reference,pktcap tokenizer re-run on the original files equals step-2 combined.arrow,True,"rows 39,186, mismatched 0"
+dump2,internalIPs membership,no address changes INTERNAL_IPS membership under XOR 0x01010101,True,"records 541,624, distinct addresses 4, internal before 0, membership changed (fields) 0, (distinct) 0, files without IP records 0"
+dump2,T3 pktcap,"addresses ^ 0x01010101, ports ^ 0x5A5A -> identical model columns (pktcap)",True,"rows 39,186, mismatched 0"
+dump2,T3 fixed12,"addresses ^ 0x01010101, ports ^ 0x5A5A -> identical model columns (fixed12)",True,"rows 45,121, mismatched 0"

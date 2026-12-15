@@ -1,0 +1,39 @@
+view,role,attack,flow_type,flows,malicious,packets,mal_first5,mal_nf_default,mal_nf_larger,mal_nf_fix_default,mal_nf_fix_larger,mal_etbert
+V1,attack_extra,Nmap sA,benign과 섞인 flow,302,302,604,302,156,156,0,0,0
+V1,attack_extra,Nmap sA,misc 파일(TCP/UDP 아님),1,23,699,0,0,0,0,0,0
+V1,attack_extra,Nmap sA,공격만 있는 flow(새 5-tuple),132065,132065,132065,132065,914,914,0,0,0
+V1,attack_extra,Nmap sS,misc 파일(TCP/UDP 아님),2,20,996,0,0,0,0,0,0
+V1,attack_extra,Nmap sS,공격만 있는 flow(새 5-tuple),199515,201526,201526,201526,7491,7491,0,0,0
+V1,attack_extra,ReplaceRTP,benign과 섞인 flow,1,10873,246833,1,9,11,0,0,1
+V1,attack_extra,ReplaceRTP,misc 파일(TCP/UDP 아님),1,48,352,0,0,0,0,0,0
+V1,attack_extra,ReplaceRTP,공격만 있는 flow(새 5-tuple),1,42,42,5,24,42,0,0,0
+V1,test,Nmap sA,misc 파일(TCP/UDP 아님),1,21,749,0,0,0,0,0,0
+V1,test,Nmap sA,공격만 있는 flow(새 5-tuple),130665,130665,130665,130665,484,484,0,0,0
+V1,test,Nmap sF,benign과 섞인 flow,293,293,586,293,38,38,0,0,0
+V1,test,Nmap sF,공격만 있는 flow(새 5-tuple),1416,1416,1416,1416,182,182,0,0,0
+V1,test,Nmap sS,misc 파일(TCP/UDP 아님),1,4,1227,0,0,0,0,0,0
+V1,test,Nmap sS,공격만 있는 flow(새 5-tuple),2002,2002,2002,2002,2002,2002,0,0,0
+V1,test,ReplaceRTP,benign과 섞인 flow,1,21568,304471,5,9,11,0,0,5
+V1,test,ReplaceRTP,misc 파일(TCP/UDP 아님),1,27,374,0,0,0,0,0,0
+V1,test,ReplaceRTP,공격만 있는 flow(새 5-tuple),1,26,26,5,26,26,0,0,0
+V1,test,RestAPI crash,공격만 있는 flow(새 5-tuple),2,5,5,5,5,5,0,0,4
+V2,attack_extra,Nmap sA,benign과 섞인 flow,711,711,1422,711,161,161,711,711,0
+V2,attack_extra,Nmap sA,misc 파일(TCP/UDP 아님),1,23,17839,0,0,0,0,0,0
+V2,attack_extra,Nmap sA,공격만 있는 flow(새 5-tuple),131656,131656,131656,131656,909,909,131656,131656,0
+V2,attack_extra,Nmap sS,benign과 섞인 flow,727,736,1523,736,48,48,736,736,13
+V2,attack_extra,Nmap sS,misc 파일(TCP/UDP 아님),2,20,25858,0,0,0,0,0,0
+V2,attack_extra,Nmap sS,공격만 있는 flow(새 5-tuple),198788,200790,200790,200790,7443,7443,200790,200790,0
+V2,attack_extra,ReplaceRTP,benign과 섞인 flow,1,10873,298207,1,1,1,1,1,1
+V2,attack_extra,ReplaceRTP,misc 파일(TCP/UDP 아님),1,48,9376,0,0,0,0,0,0
+V2,attack_extra,ReplaceRTP,공격만 있는 flow(새 5-tuple),1,42,42,5,24,42,24,42,0
+V2,test,Nmap sA,benign과 섞인 flow,407,407,814,407,2,2,407,407,0
+V2,test,Nmap sA,misc 파일(TCP/UDP 아님),1,21,16190,0,0,0,0,0,0
+V2,test,Nmap sA,공격만 있는 flow(새 5-tuple),130258,130258,130258,130258,482,482,130258,130258,0
+V2,test,Nmap sF,benign과 섞인 flow,293,293,586,293,38,38,293,293,0
+V2,test,Nmap sF,공격만 있는 flow(새 5-tuple),1416,1416,1416,1416,182,182,1416,1416,0
+V2,test,Nmap sS,misc 파일(TCP/UDP 아님),1,4,32822,0,0,0,0,0,0
+V2,test,Nmap sS,공격만 있는 flow(새 5-tuple),2002,2002,2002,2002,2002,2002,2002,2002,0
+V2,test,ReplaceRTP,benign과 섞인 flow,1,21568,333294,4,5,6,5,6,4
+V2,test,ReplaceRTP,misc 파일(TCP/UDP 아님),1,27,9125,0,0,0,0,0,0
+V2,test,ReplaceRTP,공격만 있는 flow(새 5-tuple),1,26,26,5,26,26,26,26,0
+V2,test,RestAPI crash,benign과 섞인 flow,2,5,10,4,5,5,5,5,3

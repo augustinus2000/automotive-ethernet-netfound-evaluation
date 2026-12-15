@@ -1,0 +1,63 @@
+dump,file,misc,packets,yatc_status,netmamba_status,netmamba_first5_only,netmamba_zero_packet_slots,netmamba_ip_zeroed,netmamba_aug_windows,yatc_first5_only,yatc_zero_packet_slots,netmamba_aug_expected
+dump1,tow_training-0001.pcap,True,398209,exception: IndexError: Layer ['IP'] not found,ok,True,5,True,skipped (> 3000 packets),,,
+dump1,tow_training-connection-udp_0-0-0-0_68-255-255-255-255_67.pcap,False,68,ok,ok,True,0,True,64,True,0.0,64.0
+dump1,tow_training-connection-udp_192-168-10-2_34691-192-168-10-3_60027.pcap,False,3689,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_36758-192-168-10-3_60020.pcap,False,36874,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_36980-192-168-10-3_60009.pcap,False,18432,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_38163-192-168-10-3_60024.pcap,False,369,ok,ok,True,0,True,365,True,0.0,365.0
+dump1,tow_training-connection-udp_192-168-10-2_40487-192-168-10-3_60025.pcap,False,369,ok,ok,True,0,True,365,True,0.0,365.0
+dump1,tow_training-connection-udp_192-168-10-2_41480-192-168-10-3_60000.pcap,False,85466,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_42238-192-168-10-3_60022.pcap,False,18440,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_42387-192-168-10-3_60023.pcap,False,36907,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_45633-192-168-10-3_60015.pcap,False,36898,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_46226-192-168-10-3_60010.pcap,False,36900,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_47443-192-168-10-3_60011.pcap,False,36905,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_47727-192-168-10-3_60026.pcap,False,7376,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_48944-192-168-10-3_60007.pcap,False,36873,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_49177-192-168-10-3_60001.pcap,False,36875,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_50044-192-168-10-3_60019.pcap,False,36880,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_50889-192-168-10-3_60004.pcap,False,36875,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_51000-192-168-10-3_60006.pcap,False,36876,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_51504-192-168-10-3_60014.pcap,False,36903,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_52314-192-168-10-3_60013.pcap,False,36914,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_52444-192-168-10-3_60002.pcap,False,3691,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_54871-192-168-10-3_60021.pcap,False,18431,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_57206-192-168-10-3_60017.pcap,False,36881,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_59889-192-168-10-3_60016.pcap,False,36884,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_59969-192-168-10-3_60012.pcap,False,36854,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_60774-192-168-10-3_60018.pcap,False,18439,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_60836-192-168-10-3_60003.pcap,False,3691,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_60836-192-168-10-3_60008.pcap,False,36900,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-2_60959-192-168-10-3_60005.pcap,False,36866,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump1,tow_training-connection-udp_192-168-10-3_5353-224-0-0-251_5353.pcap,False,1,ok,ok,True,4,True,1,True,4.0,1.0
+dump1,tow_training-connection-udp_fe80--dea6-32ff-fe5e-4847_5353-ff02--fb_5353.pcap,False,1,exception: IndexError: Layer ['IP'] not found,ok,True,5,True,1,,,1.0
+dump2,tow_test-0001.pcap,True,249987,exception: IndexError: Layer ['IP'] not found,ok,True,5,True,skipped (> 3000 packets),,,
+dump2,tow_test-connection-udp_0-0-0-0_68-255-255-255-255_67.pcap,False,50,ok,ok,True,0,True,46,True,0.0,46.0
+dump2,tow_test-connection-udp_192-168-10-2_33621-192-168-10-3_60013.pcap,False,25657,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_34707-192-168-10-3_60002.pcap,False,2564,ok,ok,True,0,True,2560,True,0.0,2560.0
+dump2,tow_test-connection-udp_192-168-10-2_34769-192-168-10-3_60006.pcap,False,25617,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_35078-192-168-10-3_60022.pcap,False,12815,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_36212-192-168-10-3_60007.pcap,False,25623,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_36609-192-168-10-3_60010.pcap,False,25650,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_37454-192-168-10-3_60001.pcap,False,25629,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_38533-192-168-10-3_60005.pcap,False,25617,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_38601-192-168-10-3_60027.pcap,False,2565,ok,ok,True,0,True,2561,True,0.0,2561.0
+dump2,tow_test-connection-udp_192-168-10-2_40477-192-168-10-3_60011.pcap,False,25641,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_40616-192-168-10-3_60017.pcap,False,25623,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_41081-192-168-10-3_60018.pcap,False,12819,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_42755-192-168-10-3_60012.pcap,False,25612,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_42999-192-168-10-3_60020.pcap,False,25624,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_44488-192-168-10-3_60019.pcap,False,25616,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_45851-192-168-10-3_60023.pcap,False,25650,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_46243-192-168-10-3_60015.pcap,False,25648,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_49043-192-168-10-3_60009.pcap,False,12810,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_49067-192-168-10-3_60016.pcap,False,25651,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_51243-192-168-10-3_60004.pcap,False,25624,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_53404-192-168-10-3_60014.pcap,False,25646,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_53808-192-168-10-3_60003.pcap,False,2564,ok,ok,True,0,True,2560,True,0.0,2560.0
+dump2,tow_test-connection-udp_192-168-10-2_56382-192-168-10-3_60026.pcap,False,5129,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_56922-192-168-10-3_60000.pcap,False,41203,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_57746-192-168-10-3_60021.pcap,False,12812,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_58743-192-168-10-3_60025.pcap,False,257,ok,ok,True,0,True,253,True,0.0,253.0
+dump2,tow_test-connection-udp_192-168-10-2_59213-192-168-10-3_60008.pcap,False,25651,ok,ok,True,0,True,skipped (> 3000 packets),True,0.0,
+dump2,tow_test-connection-udp_192-168-10-2_60479-192-168-10-3_60024.pcap,False,257,ok,ok,True,0,True,253,True,0.0,253.0

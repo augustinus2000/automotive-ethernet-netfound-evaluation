@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+# outputs of figures/src/make_figures.py
+figures/regenerated/
+# never commit datasets, checkpoints, or derived data
+data/
+checkpoints/
+*.pcap
+*.pcapng
+*.arrow
+*.pkl
+*.npy
+*.safetensors

@@ -1,0 +1,13 @@
+dump,method,cls,stage1_packets,in_subflows,dropped
+dump1,pktcap,Normal,690215,690162,53
+dump1,pktcap,C_D,85466,85466,0
+dump1,pktcap,C_R,29847,29826,21
+dump1,fixed12,Normal,690215,690045,170
+dump1,fixed12,C_D,85466,85464,2
+dump1,fixed12,C_R,29847,29847,0
+dump2,pktcap,Normal,470574,470247,327
+dump2,pktcap,C_D,41203,41203,0
+dump2,pktcap,C_R,29847,29743,104
+dump2,fixed12,Normal,470574,470409,165
+dump2,fixed12,C_D,41203,41196,7
+dump2,fixed12,C_R,29847,29847,0

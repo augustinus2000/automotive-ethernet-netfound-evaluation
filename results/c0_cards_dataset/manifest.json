@@ -1,0 +1,46 @@
+{
+  "inputs": [
+    {
+      "file": "nested_zips/train_Ethernet.zip",
+      "size": 2428171511,
+      "sha256": "38f5a43627a650d39652aa3748d30134d71879eed2b40a6be9c117d38cdfa790"
+    },
+    {
+      "file": "nested_zips/test_Ethernet.zip",
+      "size": 1842038010,
+      "sha256": "e5d74e4503f71774220babb789f45150f22c7c698a7dd5998c8b683aa6735119"
+    }
+  ],
+  "split_function_sha256": "a067226a2d20550e279f5af86b697b7bf39c6f9a1d4c41e105856ec0b88807a8",
+  "code_sha256": {
+    "01_extract.py": "b642cfa1c3305b6cd57bbf0262ea19980456ed47fb5492250debb0f1e5ec3516",
+    "02_packets.py": "e73e783580006aa2f0d9671b3c20e88af3b5483eee7d56bbc3e6fc50c5d5d99c",
+    "03_checks.py": "f053b9f9cc4711d770be8d7ed4f176468ad920b534e1af3c54d69438ddaa4e4a",
+    "04_report.py": "b5a4012d9adcdbbb11da270dc6fdbd2a1f0961bf1d4212c7b02f867e6c6b3a54",
+    "cards_common.py": "1e2397ff146237a6275b241533ecf9146cc2c7948405866e70c7c6034695a9ea",
+    "pcapng.py": "91960569bfb18977f2536cc435d963c19961b3d5e057427acff68661495fb11c",
+    "run_all.sh": "a4cd756d2c8ea19a58d389d83ec99ba21f5737d61a639386d003045fb7b9e515",
+    "splits.py": "a067226a2d20550e279f5af86b697b7bf39c6f9a1d4c41e105856ec0b88807a8",
+    "test_c0.py": "9f0275e2d65271812d2fbe3e1b5cb3c9300095caf4cf7eb19cc0770838366f58"
+  },
+  "settings": {
+    "OFF_TIMELINE_NS": 86400000000000,
+    "PAIR_WIN_NS": 10000000,
+    "PAIR_WIN_DIAG_NS": 50000000,
+    "LINK_OF_IFACE": {
+      "8": 2,
+      "11": 5,
+      "12": 6
+    },
+    "N_VAL": 2
+  },
+  "val_traces": [
+    "train/benign/Benign-SlowDriving-University-NA-Indicators",
+    "train/benign/Benign-Standstill-University-NA-IgnitionOff_LockUnlock"
+  ],
+  "extracted_traces": 28,
+  "packet_tables": 76,
+  "python": "3.10.21",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3"
+}

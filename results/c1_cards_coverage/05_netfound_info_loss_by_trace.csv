@@ -1,0 +1,95 @@
+view,run,stem,role,attack,eval_a,eval_b,flows_extracted,dir_lost_flows,dir_lost_packets,dir_lost_malicious,dir_lost_malicious_tokenized,dir_lost_tcp_flows,exthdr_dropped_flows,exthdr_dropped_packets,cut_flows,cut_packets,split_not_written,split_not_written_malicious,lost_at_extract_malicious,gt2ip_flows_dropped_at_tokenize,icmpv6_dropped_at_filter,icmpv6_dropped_at_filter_malicious
+V2,nf,c00,test,,True,False,208,128,30524,0,0,102,0,0,0,0,0,0,0,0,339,0
+V2,nf_fixsplit,c00,test,,True,False,208,128,30524,0,0,102,0,0,0,0,0,0,0,0,339,0
+V1,nf,c00,test,,True,False,208,128,30524,0,0,102,0,0,0,0,0,0,0,0,339,0
+V0,nf,c00,test,,True,False,208,128,61048,0,0,102,0,0,0,0,0,0,0,0,678,0
+V2,nf,c01,test,,True,False,250,172,39185,0,0,145,0,0,0,0,0,0,0,0,324,0
+V2,nf_fixsplit,c01,test,,True,False,250,172,39185,0,0,145,0,0,0,0,0,0,0,0,324,0
+V1,nf,c01,test,,True,False,250,172,39185,0,0,145,0,0,0,0,0,0,0,0,324,0
+V0,nf,c01,test,,True,False,250,172,78370,0,0,145,0,0,0,0,0,0,0,0,648,0
+V2,nf,c02,test,,True,False,316,238,52682,0,0,213,0,0,0,0,0,0,0,0,385,0
+V2,nf_fixsplit,c02,test,,True,False,316,238,52682,0,0,213,0,0,0,0,0,0,0,0,385,0
+V1,nf,c02,test,,True,False,298,233,31272,0,0,213,0,0,0,0,0,0,0,0,365,0
+V0,nf,c02,test,,True,False,316,238,75265,0,0,213,0,0,0,0,0,0,0,0,736,0
+V2,nf,c03,test,,True,False,185,105,11988,0,0,80,0,0,0,0,0,0,0,0,114,0
+V2,nf_fixsplit,c03,test,,True,False,185,105,11988,0,0,80,0,0,0,0,0,0,0,0,114,0
+V1,nf,c03,test,,True,False,185,105,11988,0,0,80,0,0,0,0,0,0,0,0,114,0
+V0,nf,c03,test,,True,False,185,105,23976,0,0,80,0,0,0,0,0,0,0,0,228,0
+V2,nf,c04,test,,True,False,178,99,17955,0,0,74,0,0,0,0,0,0,0,0,193,0
+V2,nf_fixsplit,c04,test,,True,False,178,99,17955,0,0,74,0,0,0,0,0,0,0,0,193,0
+V1,nf,c04,test,,True,False,178,99,17955,0,0,74,0,0,0,0,0,0,0,0,193,0
+V0,nf,c04,test,,True,False,178,99,35910,0,0,74,0,0,0,0,0,0,0,0,386,0
+V2,nf,c05,test,ReplaceRTP,True,True,164,86,24978,26,26,60,0,0,0,0,0,0,0,0,372,11
+V2,nf_fixsplit,c05,test,ReplaceRTP,True,True,164,86,24978,26,26,60,0,0,0,0,0,0,0,0,372,11
+V1,nf,c05,test,ReplaceRTP,True,True,164,86,24978,26,26,60,0,0,0,0,0,0,0,0,358,11
+V0,nf,c05,test,ReplaceRTP,True,True,164,86,49930,26,26,60,0,0,0,0,0,0,0,0,709,11
+V2,nf,c06,test,Nmap sS,True,True,2177,2101,90447,2002,2002,2077,0,0,0,0,38,0,0,0,1228,4
+V2,nf_fixsplit,c06,test,Nmap sS,True,True,2177,2101,90485,2002,2002,2077,0,0,0,0,0,0,0,0,1228,4
+V1,nf,c06,test,Nmap sS,True,True,2177,2101,90401,2002,2002,2077,0,0,0,0,0,0,0,0,1227,4
+V0,nf,c06,test,Nmap sS,True,True,2177,2101,178832,2002,2002,2077,0,0,0,0,52,0,0,0,2451,4
+V2,nf,c07,test,Nmap sA,True,True,793,713,12439,484,484,687,0,0,0,0,314433,130181,0,0,703,3
+V2,nf_fixsplit,c07,test,Nmap sA,True,True,131006,130926,197376,130665,130665,130899,0,0,0,0,0,0,0,0,703,3
+V1,nf,c07,test,Nmap sA,True,True,793,713,12437,484,484,687,0,0,0,0,314028,130181,0,0,702,3
+V0,nf,c07,test,Nmap sA,True,True,793,713,24392,484,484,687,0,0,0,0,498253,130181,0,0,1390,3
+V2,nf,c08,test,Nmap sF,True,True,487,408,2566,220,220,391,0,0,0,0,19509,1489,0,0,60,0
+V2,nf_fixsplit,c08,test,Nmap sF,True,True,2015,1936,9639,1709,1709,1911,0,0,0,0,0,0,0,0,60,0
+V1,nf,c08,test,Nmap sF,True,True,487,408,2566,220,220,391,0,0,0,0,19508,1489,0,0,60,0
+V0,nf,c08,test,Nmap sF,True,True,487,408,4912,220,220,391,0,0,0,0,37525,1489,0,0,120,0
+V2,nf,c09,test,RestAPI crash,True,True,253,171,25965,5,5,145,0,0,0,0,0,0,0,0,383,0
+V2,nf_fixsplit,c09,test,RestAPI crash,True,True,253,171,25965,5,5,145,0,0,0,0,0,0,0,0,383,0
+V1,nf,c09,test,RestAPI crash,True,True,236,154,25797,5,5,129,0,0,0,0,0,0,0,0,383,0
+V0,nf,c09,test,RestAPI crash,True,True,253,171,51753,5,5,145,0,0,0,0,0,0,0,0,766,0
+V2,nf,c10,train,,False,False,174,95,115621,0,0,66,0,0,0,0,0,0,0,0,1032,0
+V2,nf_fixsplit,c10,train,,False,False,174,95,115621,0,0,66,0,0,0,0,0,0,0,0,1032,0
+V1,nf,c10,train,,False,False,174,95,115621,0,0,66,0,0,0,0,0,0,0,0,1032,0
+V2,nf,c11,train,,False,False,174,93,38273,0,0,65,0,0,0,0,0,0,0,0,336,0
+V2,nf_fixsplit,c11,train,,False,False,174,93,38273,0,0,65,0,0,0,0,0,0,0,0,336,0
+V1,nf,c11,train,,False,False,174,93,38273,0,0,65,0,0,0,0,0,0,0,0,336,0
+V2,nf,c12,val,,False,False,178,100,60386,0,0,72,0,0,0,0,0,0,0,0,655,0
+V2,nf_fixsplit,c12,val,,False,False,178,100,60386,0,0,72,0,0,0,0,0,0,0,0,655,0
+V1,nf,c12,val,,False,False,178,100,60386,0,0,72,0,0,0,0,0,0,0,0,655,0
+V2,nf,c13,train,,False,False,153,92,103541,0,0,67,0,0,0,0,0,0,0,0,102,0
+V2,nf_fixsplit,c13,train,,False,False,153,92,103541,0,0,67,0,0,0,0,0,0,0,0,102,0
+V1,nf,c13,train,,False,False,133,85,61494,0,0,67,0,0,0,0,0,0,0,0,57,0
+V2,nf,c14,train,,False,False,217,124,16257,0,0,89,0,0,0,0,0,0,0,0,202,0
+V2,nf_fixsplit,c14,train,,False,False,217,124,16257,0,0,89,0,0,0,0,0,0,0,0,202,0
+V1,nf,c14,train,,False,False,198,119,10652,0,0,89,0,0,0,0,0,0,0,0,170,0
+V2,nf,c15,train,,False,False,276,197,124448,0,0,169,0,0,0,0,0,0,0,0,1271,0
+V2,nf_fixsplit,c15,train,,False,False,276,197,124448,0,0,169,0,0,0,0,0,0,0,0,1271,0
+V1,nf,c15,train,,False,False,276,197,124448,0,0,169,0,0,0,0,0,0,0,0,1271,0
+V2,nf,c16,train,,False,False,180,96,60212,0,0,69,0,0,0,0,0,0,0,0,139,0
+V2,nf_fixsplit,c16,train,,False,False,180,96,60212,0,0,69,0,0,0,0,0,0,0,0,139,0
+V1,nf,c16,train,,False,False,161,90,35784,0,0,69,0,0,0,0,0,0,0,0,101,0
+V2,nf,c17,train,,False,False,431,332,417275,0,0,297,0,0,0,0,76842,0,0,0,2100,0
+V2,nf_fixsplit,c17,train,,False,False,519,416,447314,0,0,379,0,0,0,0,0,0,0,0,2100,0
+V1,nf,c17,train,,False,False,426,327,414937,0,0,292,0,0,0,0,74324,0,0,0,1674,0
+V2,nf,c18,val,,False,False,178,94,62733,0,0,68,0,0,0,0,0,0,0,0,211,0
+V2,nf_fixsplit,c18,val,,False,False,178,94,62733,0,0,68,0,0,0,0,0,0,0,0,211,0
+V1,nf,c18,val,,False,False,158,87,38084,0,0,68,0,0,0,0,0,0,0,0,169,0
+V2,nf,c19,train,,False,False,167,89,57314,0,0,63,0,0,0,0,0,0,0,0,709,0
+V2,nf_fixsplit,c19,train,,False,False,167,89,57314,0,0,63,0,0,0,0,0,0,0,0,709,0
+V1,nf,c19,train,,False,False,167,89,57314,0,0,63,0,0,0,0,0,0,0,0,709,0
+V2,nf,c20,train,,False,False,254,175,92642,0,0,148,0,0,0,0,0,0,0,0,993,0
+V2,nf_fixsplit,c20,train,,False,False,254,175,92642,0,0,148,0,0,0,0,0,0,0,0,993,0
+V1,nf,c20,train,,False,False,254,175,92642,0,0,148,0,0,0,0,0,0,0,0,993,0
+V2,nf,c21,train,,False,False,175,96,9782,0,0,70,0,0,0,0,0,0,0,0,118,0
+V2,nf_fixsplit,c21,train,,False,False,175,96,9782,0,0,70,0,0,0,0,0,0,0,0,118,0
+V1,nf,c21,train,,False,False,175,96,9782,0,0,70,0,0,0,0,0,0,0,0,118,0
+V2,nf,c22,attack_extra,ReplaceRTP,False,False,164,86,25984,42,24,60,0,0,0,0,0,0,0,0,342,16
+V2,nf_fixsplit,c22,attack_extra,ReplaceRTP,False,False,164,86,25984,42,24,60,0,0,0,0,0,0,0,0,342,16
+V1,nf,c22,attack_extra,ReplaceRTP,False,False,164,86,25983,42,24,60,0,0,0,0,0,0,0,0,320,16
+V2,nf,c23,attack_extra,Nmap sS,False,False,2163,2087,91641,4004,4004,2063,0,0,0,0,0,0,0,0,1189,0
+V2,nf_fixsplit,c23,attack_extra,Nmap sS,False,False,2163,2087,91641,4004,4004,2063,0,0,0,0,0,0,0,0,1189,0
+V1,nf,c23,attack_extra,Nmap sS,False,False,2163,2087,91641,4004,4004,2063,0,0,0,0,0,0,0,0,1189,0
+V2,nf,c24,attack_extra,Nmap sA,False,False,614,535,9930,315,315,517,0,0,0,0,344499,130352,0,0,674,5
+V2,nf_fixsplit,c24,attack_extra,Nmap sA,False,False,130977,130898,203268,130667,130667,130872,0,0,0,0,0,0,0,0,674,5
+V1,nf,c24,attack_extra,Nmap sA,False,False,614,535,9925,315,315,517,0,0,0,0,344091,130352,0,0,673,5
+V2,nf,c25,attack_extra,Nmap sA,False,False,1060,981,7819,755,755,956,0,0,0,0,18658,945,0,0,106,0
+V2,nf_fixsplit,c25,attack_extra,Nmap sA,False,False,2005,1926,14026,1700,1700,1901,0,0,0,0,0,0,0,0,106,0
+V1,nf,c25,attack_extra,Nmap sA,False,False,1060,981,7819,755,755,956,0,0,0,0,18658,945,0,0,106,0
+V2,nf,c26,attack_extra,Nmap sS,False,False,3570,3491,9629,3272,3272,3474,0,0,0,0,480324,192541,0,0,847,2
+V2,nf_fixsplit,c26,attack_extra,Nmap sS,False,False,196125,196046,287431,195813,195813,196019,0,0,0,0,0,0,0,0,847,2
+V1,nf,c26,attack_extra,Nmap sS,False,False,3570,3491,9614,3272,3272,3474,0,0,0,0,479854,192541,0,0,846,2
+V2,nf,c27,attack_extra,Nmap sS,False,False,438,360,8183,215,215,348,0,0,0,0,11734,1494,0,0,124,0
+V2,nf_fixsplit,c27,attack_extra,Nmap sS,False,False,1933,1854,12525,1709,1709,1835,0,0,0,0,0,0,0,0,124,0
+V1,nf,c27,attack_extra,Nmap sS,False,False,422,344,8113,215,215,332,0,0,0,0,11425,1494,0,0,124,0

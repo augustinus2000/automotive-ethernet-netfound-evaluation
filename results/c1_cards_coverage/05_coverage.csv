@@ -1,0 +1,942 @@
+view,group,cls,model,rule,total,kept,keep_ratio
+V2,(a) eval_a_xspur,benign,netFound,0 input,2098710,2098710,1.0
+V2,(a) eval_a_xspur,benign,netFound,1 filter,2098710,1994478,0.9503352059122032
+V2,(a) eval_a_xspur,benign,netFound,2 split,2098710,1792168,0.8539378951832316
+V2,(a) eval_a_xspur,benign,netFound,3 extract,2098710,1792168,0.8539378951832316
+V2,(a) eval_a_xspur,benign,netFound,4 tokenize/default,2098710,51485,0.024531736161737448
+V2,(a) eval_a_xspur,benign,netFound,4 tokenize/larger,2098710,173891,0.08285613543557709
+V2,(a) eval_a_xspur,benign,netFound 분할 보정 [원본 동작 아님],0 input,2098710,2098710,1.0
+V2,(a) eval_a_xspur,benign,netFound 분할 보정 [원본 동작 아님],1 filter,2098710,1994478,0.9503352059122032
+V2,(a) eval_a_xspur,benign,netFound 분할 보정 [원본 동작 아님],2 split,2098710,1994478,0.9503352059122032
+V2,(a) eval_a_xspur,benign,netFound 분할 보정 [원본 동작 아님],3 extract,2098710,1994478,0.9503352059122032
+V2,(a) eval_a_xspur,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,2098710,58560,0.027902854610689424
+V2,(a) eval_a_xspur,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,2098710,200449,0.09551057554402466
+V2,(a) eval_a_xspur,benign,YaTC,TCP/UDP connection flow (approx),2098710,1994478,0.9503352059122032
+V2,(a) eval_a_xspur,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,2098710,12,5.7177980759609475e-06
+V2,(a) eval_a_xspur,benign,YaTC,원본: + 앞 5패킷,2098710,5,2.382415864983728e-06
+V2,(a) eval_a_xspur,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,2098710,12133,0.005781170337969515
+V2,(a) eval_a_xspur,benign,NetMamba,five-tuple flow (approx),2098710,1994478,0.9503352059122032
+V2,(a) eval_a_xspur,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),2098710,5,2.382415864983728e-06
+V2,(a) eval_a_xspur,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,2098710,12133,0.005781170337969515
+V2,(a) eval_a_xspur,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,2098710,12,5.7177980759609475e-06
+V2,(a) eval_a_xspur,benign,ET-BERT,cleaning filter (approx),2098710,2024053,0.9644271957535819
+V2,(a) eval_a_xspur,benign,ET-BERT,packet-level: cleaned packets,2098710,2024053,0.9644271957535819
+V2,(a) eval_a_xspur,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),2098710,1987666,0.9470894025377494
+V2,(a) eval_a_xspur,benign,ET-BERT,flow-level: + flow >= 3 packets,2098710,1987336,0.9469321630906604
+V2,(a) eval_a_xspur,benign,ET-BERT,flow-level: + 앞 5패킷,2098710,10665,0.005081693040010292
+V2,(a) eval_a_xspur,benign,ET-BERT,pre-training corpus: TCP only,2098710,145004,0.0690919660172201
+V2,(a) eval_a_xspur,benign,front,connection flow 앞 5패킷,2098710,12133,0.005781170337969515
+V2,(a) eval_a_xspur,benign,front,connection flow 앞 12패킷,2098710,26269,0.01251673647145151
+V2,(a) eval_a_xspur,benign,front,connection flow 앞 72패킷,2098710,118108,0.056276474596299635
+V2,(a) eval_a_xspur,benign,front,connection flow 앞 512패킷,2098710,387037,0.18441661782714144
+V2,(a) eval_a_xspur,benign,front,connection flow 전체,2098710,1994478,0.9503352059122032
+V2,(a) eval_a_xspur,malicious,netFound,0 input,156027,156027,1.0
+V2,(a) eval_a_xspur,malicious,netFound,1 filter,156027,155975,0.9996667243489908
+V2,(a) eval_a_xspur,malicious,netFound,2 split,156027,24305,0.15577432111108974
+V2,(a) eval_a_xspur,malicious,netFound,3 extract,156027,24305,0.15577432111108974
+V2,(a) eval_a_xspur,malicious,netFound,4 tokenize/default,156027,2742,0.0175738814435963
+V2,(a) eval_a_xspur,malicious,netFound,4 tokenize/larger,156027,2743,0.01758029059073109
+V2,(a) eval_a_xspur,malicious,netFound 분할 보정 [원본 동작 아님],0 input,156027,156027,1.0
+V2,(a) eval_a_xspur,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,156027,155975,0.9996667243489908
+V2,(a) eval_a_xspur,malicious,netFound 분할 보정 [원본 동작 아님],2 split,156027,155975,0.9996667243489908
+V2,(a) eval_a_xspur,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,156027,155975,0.9996667243489908
+V2,(a) eval_a_xspur,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,156027,134412,0.8614662846814974
+V2,(a) eval_a_xspur,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,156027,134413,0.8614726938286322
+V2,(a) eval_a_xspur,malicious,YaTC,TCP/UDP connection flow (approx),156027,155975,0.9996667243489908
+V2,(a) eval_a_xspur,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,156027,0,0.0
+V2,(a) eval_a_xspur,malicious,YaTC,원본: + 앞 5패킷,156027,0,0.0
+V2,(a) eval_a_xspur,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,156027,134389,0.8613188742973973
+V2,(a) eval_a_xspur,malicious,NetMamba,five-tuple flow (approx),156027,155975,0.9996667243489908
+V2,(a) eval_a_xspur,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),156027,0,0.0
+V2,(a) eval_a_xspur,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,156027,134389,0.8613188742973973
+V2,(a) eval_a_xspur,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,156027,0,0.0
+V2,(a) eval_a_xspur,malicious,ET-BERT,cleaning filter (approx),156027,23575,0.1510956437026925
+V2,(a) eval_a_xspur,malicious,ET-BERT,packet-level: cleaned packets,156027,23575,0.1510956437026925
+V2,(a) eval_a_xspur,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),156027,23575,0.1510956437026925
+V2,(a) eval_a_xspur,malicious,ET-BERT,flow-level: + flow >= 3 packets,156027,21572,0.13825812199170656
+V2,(a) eval_a_xspur,malicious,ET-BERT,flow-level: + 앞 5패킷,156027,7,4.486402994353541e-05
+V2,(a) eval_a_xspur,malicious,ET-BERT,pre-training corpus: TCP only,156027,2007,0.012863158299525081
+V2,(a) eval_a_xspur,malicious,front,connection flow 앞 5패킷,156027,134389,0.8613188742973973
+V2,(a) eval_a_xspur,malicious,front,connection flow 앞 12패킷,156027,134399,0.8613829657687452
+V2,(a) eval_a_xspur,malicious,front,connection flow 앞 72패킷,156027,134413,0.8614726938286322
+V2,(a) eval_a_xspur,malicious,front,connection flow 앞 512패킷,156027,134413,0.8614726938286322
+V2,(a) eval_a_xspur,malicious,front,connection flow 전체,156027,155975,0.9996667243489908
+V1,(a) eval_a_xspur,benign,netFound,0 input,1930287,1930287,1.0
+V1,(a) eval_a_xspur,benign,netFound,1 filter,1930287,1926150,0.9978567953884577
+V1,(a) eval_a_xspur,benign,netFound,2 split,1930287,1724284,0.8932785642756751
+V1,(a) eval_a_xspur,benign,netFound,3 extract,1930287,1724284,0.8932785642756751
+V1,(a) eval_a_xspur,benign,netFound,4 tokenize/default,1930287,48502,0.025126833470877647
+V1,(a) eval_a_xspur,benign,netFound,4 tokenize/larger,1930287,166560,0.086287686753317
+V1,(a) eval_a_xspur,benign,YaTC,TCP/UDP connection flow (approx),1930287,1926150,0.9978567953884577
+V1,(a) eval_a_xspur,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,1930287,12,6.216692129201512e-06
+V1,(a) eval_a_xspur,benign,YaTC,원본: + 앞 5패킷,1930287,5,2.590288387167297e-06
+V1,(a) eval_a_xspur,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1930287,11535,0.005975795309194954
+V1,(a) eval_a_xspur,benign,NetMamba,five-tuple flow (approx),1930287,1926150,0.9978567953884577
+V1,(a) eval_a_xspur,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),1930287,5,2.590288387167297e-06
+V1,(a) eval_a_xspur,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1930287,11535,0.005975795309194954
+V1,(a) eval_a_xspur,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,1930287,12,6.216692129201512e-06
+V1,(a) eval_a_xspur,benign,ET-BERT,cleaning filter (approx),1930287,1920039,0.9946909449216619
+V1,(a) eval_a_xspur,benign,ET-BERT,packet-level: cleaned packets,1930287,1920039,0.9946909449216619
+V1,(a) eval_a_xspur,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),1930287,1919967,0.9946536447688867
+V1,(a) eval_a_xspur,benign,ET-BERT,flow-level: + flow >= 3 packets,1930287,1919652,0.9944904566004952
+V1,(a) eval_a_xspur,benign,ET-BERT,flow-level: + 앞 5패킷,1930287,10525,0.00545255705498716
+V1,(a) eval_a_xspur,benign,ET-BERT,pre-training corpus: TCP only,1930287,133329,0.06907211207452571
+V1,(a) eval_a_xspur,benign,front,connection flow 앞 5패킷,1930287,11535,0.005975795309194954
+V1,(a) eval_a_xspur,benign,front,connection flow 앞 12패킷,1930287,25477,0.013198555447972245
+V1,(a) eval_a_xspur,benign,front,connection flow 앞 72패킷,1930287,113594,0.058848243810376386
+V1,(a) eval_a_xspur,benign,front,connection flow 앞 512패킷,1930287,374840,0.1941887398091579
+V1,(a) eval_a_xspur,benign,front,connection flow 전체,1930287,1926150,0.9978567953884577
+V1,(a) eval_a_xspur,malicious,netFound,0 input,156027,156027,1.0
+V1,(a) eval_a_xspur,malicious,netFound,1 filter,156027,155975,0.9996667243489908
+V1,(a) eval_a_xspur,malicious,netFound,2 split,156027,24305,0.15577432111108974
+V1,(a) eval_a_xspur,malicious,netFound,3 extract,156027,24305,0.15577432111108974
+V1,(a) eval_a_xspur,malicious,netFound,4 tokenize/default,156027,2746,0.017599518032135462
+V1,(a) eval_a_xspur,malicious,netFound,4 tokenize/larger,156027,2748,0.017612336326405045
+V1,(a) eval_a_xspur,malicious,YaTC,TCP/UDP connection flow (approx),156027,155975,0.9996667243489908
+V1,(a) eval_a_xspur,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,156027,0,0.0
+V1,(a) eval_a_xspur,malicious,YaTC,원본: + 앞 5패킷,156027,0,0.0
+V1,(a) eval_a_xspur,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,156027,134391,0.8613316925916669
+V1,(a) eval_a_xspur,malicious,NetMamba,five-tuple flow (approx),156027,155975,0.9996667243489908
+V1,(a) eval_a_xspur,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),156027,0,0.0
+V1,(a) eval_a_xspur,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,156027,134391,0.8613316925916669
+V1,(a) eval_a_xspur,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,156027,0,0.0
+V1,(a) eval_a_xspur,malicious,ET-BERT,cleaning filter (approx),156027,23575,0.1510956437026925
+V1,(a) eval_a_xspur,malicious,ET-BERT,packet-level: cleaned packets,156027,23575,0.1510956437026925
+V1,(a) eval_a_xspur,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),156027,23575,0.1510956437026925
+V1,(a) eval_a_xspur,malicious,ET-BERT,flow-level: + flow >= 3 packets,156027,21572,0.13825812199170656
+V1,(a) eval_a_xspur,malicious,ET-BERT,flow-level: + 앞 5패킷,156027,9,5.768232421311696e-05
+V1,(a) eval_a_xspur,malicious,ET-BERT,pre-training corpus: TCP only,156027,2007,0.012863158299525081
+V1,(a) eval_a_xspur,malicious,front,connection flow 앞 5패킷,156027,134391,0.8613316925916669
+V1,(a) eval_a_xspur,malicious,front,connection flow 앞 12패킷,156027,134399,0.8613829657687452
+V1,(a) eval_a_xspur,malicious,front,connection flow 앞 72패킷,156027,134413,0.8614726938286322
+V1,(a) eval_a_xspur,malicious,front,connection flow 앞 512패킷,156027,134413,0.8614726938286322
+V1,(a) eval_a_xspur,malicious,front,connection flow 전체,156027,155975,0.9996667243489908
+V0,(a) eval_a_xspur,benign,netFound,0 input,4016763,4016763,1.0
+V0,(a) eval_a_xspur,benign,netFound,1 filter,4016763,3908447,0.9730340077320967
+V0,(a) eval_a_xspur,benign,netFound,2 split,4016763,3504287,0.8724156740141253
+V0,(a) eval_a_xspur,benign,netFound,3 extract,4016763,3504287,0.8724156740141253
+V0,(a) eval_a_xspur,benign,netFound,4 tokenize/default,4016763,82300,0.020489135156841465
+V0,(a) eval_a_xspur,malicious,netFound,0 input,156027,156027,1.0
+V0,(a) eval_a_xspur,malicious,netFound,1 filter,156027,155975,0.9996667243489908
+V0,(a) eval_a_xspur,malicious,netFound,2 split,156027,24305,0.15577432111108974
+V0,(a) eval_a_xspur,malicious,netFound,3 extract,156027,24305,0.15577432111108974
+V0,(a) eval_a_xspur,malicious,netFound,4 tokenize/default,156027,2742,0.0175738814435963
+V2,(b) eval_b_session,benign,netFound,0 input,1264579,1264579,1.0
+V2,(b) eval_b_session,benign,netFound,1 filter,1264579,1195195,0.9451327279671733
+V2,(b) eval_b_session,benign,netFound,2 split,1264579,992885,0.7851506311586702
+V2,(b) eval_b_session,benign,netFound,3 extract,1264579,992885,0.7851506311586702
+V2,(b) eval_b_session,benign,netFound,4 tokenize/default,1264579,23658,0.01870820249268729
+V2,(b) eval_b_session,benign,netFound,4 tokenize/larger,1264579,78500,0.06207599525217483
+V2,(b) eval_b_session,benign,netFound 분할 보정 [원본 동작 아님],0 input,1264579,1264579,1.0
+V2,(b) eval_b_session,benign,netFound 분할 보정 [원본 동작 아님],1 filter,1264579,1195195,0.9451327279671733
+V2,(b) eval_b_session,benign,netFound 분할 보정 [원본 동작 아님],2 split,1264579,1195195,0.9451327279671733
+V2,(b) eval_b_session,benign,netFound 분할 보정 [원본 동작 아님],3 extract,1264579,1195195,0.9451327279671733
+V2,(b) eval_b_session,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,1264579,30733,0.024302949835478843
+V2,(b) eval_b_session,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,1264579,105058,0.08307745107264948
+V2,(b) eval_b_session,benign,YaTC,TCP/UDP connection flow (approx),1264579,1195195,0.9451327279671733
+V2,(b) eval_b_session,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,1264579,12,9.48932411498214e-06
+V2,(b) eval_b_session,benign,YaTC,원본: + 앞 5패킷,1264579,5,3.9538850479092255e-06
+V2,(b) eval_b_session,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1264579,6666,0.005271319545872579
+V2,(b) eval_b_session,benign,NetMamba,five-tuple flow (approx),1264579,1195195,0.9451327279671733
+V2,(b) eval_b_session,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),1264579,5,3.9538850479092255e-06
+V2,(b) eval_b_session,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1264579,6666,0.005271319545872579
+V2,(b) eval_b_session,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,1264579,12,9.48932411498214e-06
+V2,(b) eval_b_session,benign,ET-BERT,cleaning filter (approx),1264579,1214651,0.9605180854655977
+V2,(b) eval_b_session,benign,ET-BERT,packet-level: cleaned packets,1264579,1214651,0.9605180854655977
+V2,(b) eval_b_session,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),1264579,1190685,0.9415663236539591
+V2,(b) eval_b_session,benign,ET-BERT,flow-level: + flow >= 3 packets,1264579,1190620,0.9415149231483363
+V2,(b) eval_b_session,benign,ET-BERT,flow-level: + 앞 5패킷,1264579,5794,0.0045817619935172105
+V2,(b) eval_b_session,benign,ET-BERT,pre-training corpus: TCP only,1264579,83563,0.06607969925168772
+V2,(b) eval_b_session,benign,front,connection flow 앞 5패킷,1264579,6666,0.005271319545872579
+V2,(b) eval_b_session,benign,front,connection flow 앞 12패킷,1264579,14098,0.01114837428108485
+V2,(b) eval_b_session,benign,front,connection flow 앞 72패킷,1264579,62841,0.049693218059132724
+V2,(b) eval_b_session,benign,front,connection flow 앞 512패킷,1264579,214693,0.16977428851815504
+V2,(b) eval_b_session,benign,front,connection flow 전체,1264579,1195195,0.9451327279671733
+V2,(b) eval_b_session,malicious,netFound,0 input,156027,156027,1.0
+V2,(b) eval_b_session,malicious,netFound,1 filter,156027,155975,0.9996667243489908
+V2,(b) eval_b_session,malicious,netFound,2 split,156027,24305,0.15577432111108974
+V2,(b) eval_b_session,malicious,netFound,3 extract,156027,24305,0.15577432111108974
+V2,(b) eval_b_session,malicious,netFound,4 tokenize/default,156027,2742,0.0175738814435963
+V2,(b) eval_b_session,malicious,netFound,4 tokenize/larger,156027,2743,0.01758029059073109
+V2,(b) eval_b_session,malicious,netFound 분할 보정 [원본 동작 아님],0 input,156027,156027,1.0
+V2,(b) eval_b_session,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,156027,155975,0.9996667243489908
+V2,(b) eval_b_session,malicious,netFound 분할 보정 [원본 동작 아님],2 split,156027,155975,0.9996667243489908
+V2,(b) eval_b_session,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,156027,155975,0.9996667243489908
+V2,(b) eval_b_session,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,156027,134412,0.8614662846814974
+V2,(b) eval_b_session,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,156027,134413,0.8614726938286322
+V2,(b) eval_b_session,malicious,YaTC,TCP/UDP connection flow (approx),156027,155975,0.9996667243489908
+V2,(b) eval_b_session,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,156027,0,0.0
+V2,(b) eval_b_session,malicious,YaTC,원본: + 앞 5패킷,156027,0,0.0
+V2,(b) eval_b_session,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,156027,134389,0.8613188742973973
+V2,(b) eval_b_session,malicious,NetMamba,five-tuple flow (approx),156027,155975,0.9996667243489908
+V2,(b) eval_b_session,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),156027,0,0.0
+V2,(b) eval_b_session,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,156027,134389,0.8613188742973973
+V2,(b) eval_b_session,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,156027,0,0.0
+V2,(b) eval_b_session,malicious,ET-BERT,cleaning filter (approx),156027,23575,0.1510956437026925
+V2,(b) eval_b_session,malicious,ET-BERT,packet-level: cleaned packets,156027,23575,0.1510956437026925
+V2,(b) eval_b_session,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),156027,23575,0.1510956437026925
+V2,(b) eval_b_session,malicious,ET-BERT,flow-level: + flow >= 3 packets,156027,21572,0.13825812199170656
+V2,(b) eval_b_session,malicious,ET-BERT,flow-level: + 앞 5패킷,156027,7,4.486402994353541e-05
+V2,(b) eval_b_session,malicious,ET-BERT,pre-training corpus: TCP only,156027,2007,0.012863158299525081
+V2,(b) eval_b_session,malicious,front,connection flow 앞 5패킷,156027,134389,0.8613188742973973
+V2,(b) eval_b_session,malicious,front,connection flow 앞 12패킷,156027,134399,0.8613829657687452
+V2,(b) eval_b_session,malicious,front,connection flow 앞 72패킷,156027,134413,0.8614726938286322
+V2,(b) eval_b_session,malicious,front,connection flow 앞 512패킷,156027,134413,0.8614726938286322
+V2,(b) eval_b_session,malicious,front,connection flow 전체,156027,155975,0.9996667243489908
+V2,(a)(b) ReplaceRTP,malicious,netFound,0 input,21621,21621,1.0
+V2,(a)(b) ReplaceRTP,malicious,netFound,1 filter,21621,21594,0.9987512140974053
+V2,(a)(b) ReplaceRTP,malicious,netFound,2 split,21621,21594,0.9987512140974053
+V2,(a)(b) ReplaceRTP,malicious,netFound,3 extract,21621,21594,0.9987512140974053
+V2,(a)(b) ReplaceRTP,malicious,netFound,4 tokenize/default,21621,31,0.001433791221497618
+V2,(a)(b) ReplaceRTP,malicious,netFound,4 tokenize/larger,21621,32,0.0014800425512233478
+V2,(a)(b) ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],0 input,21621,21621,1.0
+V2,(a)(b) ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,21621,21594,0.9987512140974053
+V2,(a)(b) ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],2 split,21621,21594,0.9987512140974053
+V2,(a)(b) ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,21621,21594,0.9987512140974053
+V2,(a)(b) ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,21621,31,0.001433791221497618
+V2,(a)(b) ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,21621,32,0.0014800425512233478
+V2,(a)(b) ReplaceRTP,malicious,YaTC,TCP/UDP connection flow (approx),21621,21594,0.9987512140974053
+V2,(a)(b) ReplaceRTP,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,21621,0,0.0
+V2,(a)(b) ReplaceRTP,malicious,YaTC,원본: + 앞 5패킷,21621,0,0.0
+V2,(a)(b) ReplaceRTP,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,21621,9,0.00041626196753156655
+V2,(a)(b) ReplaceRTP,malicious,NetMamba,five-tuple flow (approx),21621,21594,0.9987512140974053
+V2,(a)(b) ReplaceRTP,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),21621,0,0.0
+V2,(a)(b) ReplaceRTP,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,21621,9,0.00041626196753156655
+V2,(a)(b) ReplaceRTP,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,21621,0,0.0
+V2,(a)(b) ReplaceRTP,malicious,ET-BERT,cleaning filter (approx),21621,21568,0.9975486795245363
+V2,(a)(b) ReplaceRTP,malicious,ET-BERT,packet-level: cleaned packets,21621,21568,0.9975486795245363
+V2,(a)(b) ReplaceRTP,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),21621,21568,0.9975486795245363
+V2,(a)(b) ReplaceRTP,malicious,ET-BERT,flow-level: + flow >= 3 packets,21621,21568,0.9975486795245363
+V2,(a)(b) ReplaceRTP,malicious,ET-BERT,flow-level: + 앞 5패킷,21621,4,0.00018500531890291847
+V2,(a)(b) ReplaceRTP,malicious,ET-BERT,pre-training corpus: TCP only,21621,0,0.0
+V2,(a)(b) ReplaceRTP,malicious,front,connection flow 앞 5패킷,21621,9,0.00041626196753156655
+V2,(a)(b) ReplaceRTP,malicious,front,connection flow 앞 12패킷,21621,18,0.0008325239350631331
+V2,(a)(b) ReplaceRTP,malicious,front,connection flow 앞 72패킷,21621,32,0.0014800425512233478
+V2,(a)(b) ReplaceRTP,malicious,front,connection flow 앞 512패킷,21621,32,0.0014800425512233478
+V2,(a)(b) ReplaceRTP,malicious,front,connection flow 전체,21621,21594,0.9987512140974053
+V1,(b) eval_b_session,benign,netFound,0 input,1166792,1166792,1.0
+V1,(b) eval_b_session,benign,netFound,1 filter,1166792,1164006,0.9976122565118719
+V1,(b) eval_b_session,benign,netFound,2 split,1166792,962140,0.824602842666045
+V1,(b) eval_b_session,benign,netFound,3 extract,1166792,962140,0.824602842666045
+V1,(b) eval_b_session,benign,netFound,4 tokenize/default,1166792,23553,0.020186117148557756
+V1,(b) eval_b_session,benign,netFound,4 tokenize/larger,1166792,78234,0.0670505111450884
+V1,(b) eval_b_session,benign,YaTC,TCP/UDP connection flow (approx),1166792,1164006,0.9976122565118719
+V1,(b) eval_b_session,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,1166792,12,1.0284609424816077e-05
+V1,(b) eval_b_session,benign,YaTC,원본: + 앞 5패킷,1166792,5,4.285253927006699e-06
+V1,(b) eval_b_session,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1166792,6202,0.0053154289710591095
+V1,(b) eval_b_session,benign,NetMamba,five-tuple flow (approx),1166792,1164006,0.9976122565118719
+V1,(b) eval_b_session,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),1166792,5,4.285253927006699e-06
+V1,(b) eval_b_session,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1166792,6202,0.0053154289710591095
+V1,(b) eval_b_session,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,1166792,12,1.0284609424816077e-05
+V1,(b) eval_b_session,benign,ET-BERT,cleaning filter (approx),1166792,1159961,0.9941454860849235
+V1,(b) eval_b_session,benign,ET-BERT,packet-level: cleaned packets,1166792,1159961,0.9941454860849235
+V1,(b) eval_b_session,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),1166792,1159905,0.9940974912409409
+V1,(b) eval_b_session,benign,ET-BERT,flow-level: + flow >= 3 packets,1166792,1159858,0.9940572098540271
+V1,(b) eval_b_session,benign,ET-BERT,flow-level: + 앞 5패킷,1166792,5756,0.004933184320770111
+V1,(b) eval_b_session,benign,ET-BERT,pre-training corpus: TCP only,1166792,83426,0.07150031882289216
+V1,(b) eval_b_session,benign,front,connection flow 앞 5패킷,1166792,6202,0.0053154289710591095
+V1,(b) eval_b_session,benign,front,connection flow 앞 12패킷,1166792,13610,0.011664461189312234
+V1,(b) eval_b_session,benign,front,connection flow 앞 72패킷,1166792,62218,0.053323985766100555
+V1,(b) eval_b_session,benign,front,connection flow 앞 512패킷,1166792,214021,0.18342686614238013
+V1,(b) eval_b_session,benign,front,connection flow 전체,1166792,1164006,0.9976122565118719
+V1,(b) eval_b_session,malicious,netFound,0 input,156027,156027,1.0
+V1,(b) eval_b_session,malicious,netFound,1 filter,156027,155975,0.9996667243489908
+V1,(b) eval_b_session,malicious,netFound,2 split,156027,24305,0.15577432111108974
+V1,(b) eval_b_session,malicious,netFound,3 extract,156027,24305,0.15577432111108974
+V1,(b) eval_b_session,malicious,netFound,4 tokenize/default,156027,2746,0.017599518032135462
+V1,(b) eval_b_session,malicious,netFound,4 tokenize/larger,156027,2748,0.017612336326405045
+V1,(b) eval_b_session,malicious,YaTC,TCP/UDP connection flow (approx),156027,155975,0.9996667243489908
+V1,(b) eval_b_session,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,156027,0,0.0
+V1,(b) eval_b_session,malicious,YaTC,원본: + 앞 5패킷,156027,0,0.0
+V1,(b) eval_b_session,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,156027,134391,0.8613316925916669
+V1,(b) eval_b_session,malicious,NetMamba,five-tuple flow (approx),156027,155975,0.9996667243489908
+V1,(b) eval_b_session,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),156027,0,0.0
+V1,(b) eval_b_session,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,156027,134391,0.8613316925916669
+V1,(b) eval_b_session,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,156027,0,0.0
+V1,(b) eval_b_session,malicious,ET-BERT,cleaning filter (approx),156027,23575,0.1510956437026925
+V1,(b) eval_b_session,malicious,ET-BERT,packet-level: cleaned packets,156027,23575,0.1510956437026925
+V1,(b) eval_b_session,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),156027,23575,0.1510956437026925
+V1,(b) eval_b_session,malicious,ET-BERT,flow-level: + flow >= 3 packets,156027,21572,0.13825812199170656
+V1,(b) eval_b_session,malicious,ET-BERT,flow-level: + 앞 5패킷,156027,9,5.768232421311696e-05
+V1,(b) eval_b_session,malicious,ET-BERT,pre-training corpus: TCP only,156027,2007,0.012863158299525081
+V1,(b) eval_b_session,malicious,front,connection flow 앞 5패킷,156027,134391,0.8613316925916669
+V1,(b) eval_b_session,malicious,front,connection flow 앞 12패킷,156027,134399,0.8613829657687452
+V1,(b) eval_b_session,malicious,front,connection flow 앞 72패킷,156027,134413,0.8614726938286322
+V1,(b) eval_b_session,malicious,front,connection flow 앞 512패킷,156027,134413,0.8614726938286322
+V1,(b) eval_b_session,malicious,front,connection flow 전체,156027,155975,0.9996667243489908
+V1,(a)(b) ReplaceRTP,malicious,netFound,0 input,21621,21621,1.0
+V1,(a)(b) ReplaceRTP,malicious,netFound,1 filter,21621,21594,0.9987512140974053
+V1,(a)(b) ReplaceRTP,malicious,netFound,2 split,21621,21594,0.9987512140974053
+V1,(a)(b) ReplaceRTP,malicious,netFound,3 extract,21621,21594,0.9987512140974053
+V1,(a)(b) ReplaceRTP,malicious,netFound,4 tokenize/default,21621,35,0.0016187965404005364
+V1,(a)(b) ReplaceRTP,malicious,netFound,4 tokenize/larger,21621,37,0.0017112991998519957
+V1,(a)(b) ReplaceRTP,malicious,YaTC,TCP/UDP connection flow (approx),21621,21594,0.9987512140974053
+V1,(a)(b) ReplaceRTP,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,21621,0,0.0
+V1,(a)(b) ReplaceRTP,malicious,YaTC,원본: + 앞 5패킷,21621,0,0.0
+V1,(a)(b) ReplaceRTP,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,21621,10,0.00046251329725729615
+V1,(a)(b) ReplaceRTP,malicious,NetMamba,five-tuple flow (approx),21621,21594,0.9987512140974053
+V1,(a)(b) ReplaceRTP,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),21621,0,0.0
+V1,(a)(b) ReplaceRTP,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,21621,10,0.00046251329725729615
+V1,(a)(b) ReplaceRTP,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,21621,0,0.0
+V1,(a)(b) ReplaceRTP,malicious,ET-BERT,cleaning filter (approx),21621,21568,0.9975486795245363
+V1,(a)(b) ReplaceRTP,malicious,ET-BERT,packet-level: cleaned packets,21621,21568,0.9975486795245363
+V1,(a)(b) ReplaceRTP,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),21621,21568,0.9975486795245363
+V1,(a)(b) ReplaceRTP,malicious,ET-BERT,flow-level: + flow >= 3 packets,21621,21568,0.9975486795245363
+V1,(a)(b) ReplaceRTP,malicious,ET-BERT,flow-level: + 앞 5패킷,21621,5,0.00023125664862864808
+V1,(a)(b) ReplaceRTP,malicious,ET-BERT,pre-training corpus: TCP only,21621,0,0.0
+V1,(a)(b) ReplaceRTP,malicious,front,connection flow 앞 5패킷,21621,10,0.00046251329725729615
+V1,(a)(b) ReplaceRTP,malicious,front,connection flow 앞 12패킷,21621,18,0.0008325239350631331
+V1,(a)(b) ReplaceRTP,malicious,front,connection flow 앞 72패킷,21621,32,0.0014800425512233478
+V1,(a)(b) ReplaceRTP,malicious,front,connection flow 앞 512패킷,21621,32,0.0014800425512233478
+V1,(a)(b) ReplaceRTP,malicious,front,connection flow 전체,21621,21594,0.9987512140974053
+V0,(b) eval_b_session,benign,netFound,0 input,2429877,2429877,1.0
+V0,(b) eval_b_session,benign,netFound,1 filter,2429877,2357742,0.9703133121553066
+V0,(b) eval_b_session,benign,netFound,2 split,2429877,1953582,0.8039839053581724
+V0,(b) eval_b_session,benign,netFound,3 extract,2429877,1953582,0.8039839053581724
+V0,(b) eval_b_session,benign,netFound,4 tokenize/default,2429877,39447,0.016234155062169815
+V0,(b) eval_b_session,malicious,netFound,0 input,156027,156027,1.0
+V0,(b) eval_b_session,malicious,netFound,1 filter,156027,155975,0.9996667243489908
+V0,(b) eval_b_session,malicious,netFound,2 split,156027,24305,0.15577432111108974
+V0,(b) eval_b_session,malicious,netFound,3 extract,156027,24305,0.15577432111108974
+V0,(b) eval_b_session,malicious,netFound,4 tokenize/default,156027,2742,0.0175738814435963
+V0,(a)(b) ReplaceRTP,malicious,netFound,0 input,21621,21621,1.0
+V0,(a)(b) ReplaceRTP,malicious,netFound,1 filter,21621,21594,0.9987512140974053
+V0,(a)(b) ReplaceRTP,malicious,netFound,2 split,21621,21594,0.9987512140974053
+V0,(a)(b) ReplaceRTP,malicious,netFound,3 extract,21621,21594,0.9987512140974053
+V0,(a)(b) ReplaceRTP,malicious,netFound,4 tokenize/default,21621,31,0.001433791221497618
+V2,(a)(b) Nmap sS,malicious,netFound,0 input,2006,2006,1.0
+V2,(a)(b) Nmap sS,malicious,netFound,1 filter,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound,2 split,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound,3 extract,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound,4 tokenize/default,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound,4 tokenize/larger,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],0 input,2006,2006,1.0
+V2,(a)(b) Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],2 split,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,YaTC,TCP/UDP connection flow (approx),2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,2006,0,0.0
+V2,(a)(b) Nmap sS,malicious,YaTC,원본: + 앞 5패킷,2006,0,0.0
+V2,(a)(b) Nmap sS,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,NetMamba,five-tuple flow (approx),2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),2006,0,0.0
+V2,(a)(b) Nmap sS,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,2006,0,0.0
+V2,(a)(b) Nmap sS,malicious,ET-BERT,cleaning filter (approx),2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,ET-BERT,packet-level: cleaned packets,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,ET-BERT,flow-level: + flow >= 3 packets,2006,0,0.0
+V2,(a)(b) Nmap sS,malicious,ET-BERT,flow-level: + 앞 5패킷,2006,0,0.0
+V2,(a)(b) Nmap sS,malicious,ET-BERT,pre-training corpus: TCP only,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,front,connection flow 앞 5패킷,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,front,connection flow 앞 12패킷,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,front,connection flow 앞 72패킷,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,front,connection flow 앞 512패킷,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sS,malicious,front,connection flow 전체,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,netFound,0 input,2006,2006,1.0
+V1,(a)(b) Nmap sS,malicious,netFound,1 filter,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,netFound,2 split,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,netFound,3 extract,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,netFound,4 tokenize/default,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,netFound,4 tokenize/larger,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,YaTC,TCP/UDP connection flow (approx),2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,2006,0,0.0
+V1,(a)(b) Nmap sS,malicious,YaTC,원본: + 앞 5패킷,2006,0,0.0
+V1,(a)(b) Nmap sS,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,NetMamba,five-tuple flow (approx),2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),2006,0,0.0
+V1,(a)(b) Nmap sS,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,2006,0,0.0
+V1,(a)(b) Nmap sS,malicious,ET-BERT,cleaning filter (approx),2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,ET-BERT,packet-level: cleaned packets,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,ET-BERT,flow-level: + flow >= 3 packets,2006,0,0.0
+V1,(a)(b) Nmap sS,malicious,ET-BERT,flow-level: + 앞 5패킷,2006,0,0.0
+V1,(a)(b) Nmap sS,malicious,ET-BERT,pre-training corpus: TCP only,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,front,connection flow 앞 5패킷,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,front,connection flow 앞 12패킷,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,front,connection flow 앞 72패킷,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,front,connection flow 앞 512패킷,2006,2002,0.9980059820538385
+V1,(a)(b) Nmap sS,malicious,front,connection flow 전체,2006,2002,0.9980059820538385
+V0,(a)(b) Nmap sS,malicious,netFound,0 input,2006,2006,1.0
+V0,(a)(b) Nmap sS,malicious,netFound,1 filter,2006,2002,0.9980059820538385
+V0,(a)(b) Nmap sS,malicious,netFound,2 split,2006,2002,0.9980059820538385
+V0,(a)(b) Nmap sS,malicious,netFound,3 extract,2006,2002,0.9980059820538385
+V0,(a)(b) Nmap sS,malicious,netFound,4 tokenize/default,2006,2002,0.9980059820538385
+V2,(a)(b) Nmap sA,malicious,netFound,0 input,130686,130686,1.0
+V2,(a)(b) Nmap sA,malicious,netFound,1 filter,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,netFound,2 split,130686,484,0.0037035336608358966
+V2,(a)(b) Nmap sA,malicious,netFound,3 extract,130686,484,0.0037035336608358966
+V2,(a)(b) Nmap sA,malicious,netFound,4 tokenize/default,130686,484,0.0037035336608358966
+V2,(a)(b) Nmap sA,malicious,netFound,4 tokenize/larger,130686,484,0.0037035336608358966
+V2,(a)(b) Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],0 input,130686,130686,1.0
+V2,(a)(b) Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],2 split,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,YaTC,TCP/UDP connection flow (approx),130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,YaTC,원본: + 앞 5패킷,130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,NetMamba,five-tuple flow (approx),130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,ET-BERT,cleaning filter (approx),130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,ET-BERT,packet-level: cleaned packets,130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,ET-BERT,flow-level: + flow >= 3 packets,130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,ET-BERT,flow-level: + 앞 5패킷,130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,ET-BERT,pre-training corpus: TCP only,130686,0,0.0
+V2,(a)(b) Nmap sA,malicious,front,connection flow 앞 5패킷,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,front,connection flow 앞 12패킷,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,front,connection flow 앞 72패킷,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,front,connection flow 앞 512패킷,130686,130665,0.9998393094899224
+V2,(a)(b) Nmap sA,malicious,front,connection flow 전체,130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,netFound,0 input,130686,130686,1.0
+V1,(a)(b) Nmap sA,malicious,netFound,1 filter,130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,netFound,2 split,130686,484,0.0037035336608358966
+V1,(a)(b) Nmap sA,malicious,netFound,3 extract,130686,484,0.0037035336608358966
+V1,(a)(b) Nmap sA,malicious,netFound,4 tokenize/default,130686,484,0.0037035336608358966
+V1,(a)(b) Nmap sA,malicious,netFound,4 tokenize/larger,130686,484,0.0037035336608358966
+V1,(a)(b) Nmap sA,malicious,YaTC,TCP/UDP connection flow (approx),130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,YaTC,원본: + 앞 5패킷,130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,NetMamba,five-tuple flow (approx),130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,ET-BERT,cleaning filter (approx),130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,ET-BERT,packet-level: cleaned packets,130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,ET-BERT,flow-level: + flow >= 3 packets,130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,ET-BERT,flow-level: + 앞 5패킷,130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,ET-BERT,pre-training corpus: TCP only,130686,0,0.0
+V1,(a)(b) Nmap sA,malicious,front,connection flow 앞 5패킷,130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,front,connection flow 앞 12패킷,130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,front,connection flow 앞 72패킷,130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,front,connection flow 앞 512패킷,130686,130665,0.9998393094899224
+V1,(a)(b) Nmap sA,malicious,front,connection flow 전체,130686,130665,0.9998393094899224
+V0,(a)(b) Nmap sA,malicious,netFound,0 input,130686,130686,1.0
+V0,(a)(b) Nmap sA,malicious,netFound,1 filter,130686,130665,0.9998393094899224
+V0,(a)(b) Nmap sA,malicious,netFound,2 split,130686,484,0.0037035336608358966
+V0,(a)(b) Nmap sA,malicious,netFound,3 extract,130686,484,0.0037035336608358966
+V0,(a)(b) Nmap sA,malicious,netFound,4 tokenize/default,130686,484,0.0037035336608358966
+V2,(a)(b) Nmap sF,malicious,netFound,0 input,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,netFound,1 filter,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,netFound,2 split,1709,220,0.12873025160912815
+V2,(a)(b) Nmap sF,malicious,netFound,3 extract,1709,220,0.12873025160912815
+V2,(a)(b) Nmap sF,malicious,netFound,4 tokenize/default,1709,220,0.12873025160912815
+V2,(a)(b) Nmap sF,malicious,netFound,4 tokenize/larger,1709,220,0.12873025160912815
+V2,(a)(b) Nmap sF,malicious,netFound 분할 보정 [원본 동작 아님],0 input,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,netFound 분할 보정 [원본 동작 아님],2 split,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,YaTC,TCP/UDP connection flow (approx),1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,YaTC,원본: + 앞 5패킷,1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,NetMamba,five-tuple flow (approx),1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,ET-BERT,cleaning filter (approx),1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,ET-BERT,packet-level: cleaned packets,1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,ET-BERT,flow-level: + flow >= 3 packets,1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,ET-BERT,flow-level: + 앞 5패킷,1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,ET-BERT,pre-training corpus: TCP only,1709,0,0.0
+V2,(a)(b) Nmap sF,malicious,front,connection flow 앞 5패킷,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,front,connection flow 앞 12패킷,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,front,connection flow 앞 72패킷,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,front,connection flow 앞 512패킷,1709,1709,1.0
+V2,(a)(b) Nmap sF,malicious,front,connection flow 전체,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,netFound,0 input,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,netFound,1 filter,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,netFound,2 split,1709,220,0.12873025160912815
+V1,(a)(b) Nmap sF,malicious,netFound,3 extract,1709,220,0.12873025160912815
+V1,(a)(b) Nmap sF,malicious,netFound,4 tokenize/default,1709,220,0.12873025160912815
+V1,(a)(b) Nmap sF,malicious,netFound,4 tokenize/larger,1709,220,0.12873025160912815
+V1,(a)(b) Nmap sF,malicious,YaTC,TCP/UDP connection flow (approx),1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,YaTC,원본: + 앞 5패킷,1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,NetMamba,five-tuple flow (approx),1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,ET-BERT,cleaning filter (approx),1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,ET-BERT,packet-level: cleaned packets,1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,ET-BERT,flow-level: + flow >= 3 packets,1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,ET-BERT,flow-level: + 앞 5패킷,1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,ET-BERT,pre-training corpus: TCP only,1709,0,0.0
+V1,(a)(b) Nmap sF,malicious,front,connection flow 앞 5패킷,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,front,connection flow 앞 12패킷,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,front,connection flow 앞 72패킷,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,front,connection flow 앞 512패킷,1709,1709,1.0
+V1,(a)(b) Nmap sF,malicious,front,connection flow 전체,1709,1709,1.0
+V0,(a)(b) Nmap sF,malicious,netFound,0 input,1709,1709,1.0
+V0,(a)(b) Nmap sF,malicious,netFound,1 filter,1709,1709,1.0
+V0,(a)(b) Nmap sF,malicious,netFound,2 split,1709,220,0.12873025160912815
+V0,(a)(b) Nmap sF,malicious,netFound,3 extract,1709,220,0.12873025160912815
+V0,(a)(b) Nmap sF,malicious,netFound,4 tokenize/default,1709,220,0.12873025160912815
+V2,(a)(b) RestAPI crash,malicious,netFound,0 input,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound,1 filter,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound,2 split,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound,3 extract,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound,4 tokenize/default,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound,4 tokenize/larger,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound 분할 보정 [원본 동작 아님],0 input,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound 분할 보정 [원본 동작 아님],2 split,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,YaTC,TCP/UDP connection flow (approx),5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,5,0,0.0
+V2,(a)(b) RestAPI crash,malicious,YaTC,원본: + 앞 5패킷,5,0,0.0
+V2,(a)(b) RestAPI crash,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,5,4,0.8
+V2,(a)(b) RestAPI crash,malicious,NetMamba,five-tuple flow (approx),5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),5,0,0.0
+V2,(a)(b) RestAPI crash,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,5,4,0.8
+V2,(a)(b) RestAPI crash,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,5,0,0.0
+V2,(a)(b) RestAPI crash,malicious,ET-BERT,cleaning filter (approx),5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,ET-BERT,packet-level: cleaned packets,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,ET-BERT,flow-level: + flow >= 3 packets,5,4,0.8
+V2,(a)(b) RestAPI crash,malicious,ET-BERT,flow-level: + 앞 5패킷,5,3,0.6
+V2,(a)(b) RestAPI crash,malicious,ET-BERT,pre-training corpus: TCP only,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,front,connection flow 앞 5패킷,5,4,0.8
+V2,(a)(b) RestAPI crash,malicious,front,connection flow 앞 12패킷,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,front,connection flow 앞 72패킷,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,front,connection flow 앞 512패킷,5,5,1.0
+V2,(a)(b) RestAPI crash,malicious,front,connection flow 전체,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,netFound,0 input,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,netFound,1 filter,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,netFound,2 split,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,netFound,3 extract,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,netFound,4 tokenize/default,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,netFound,4 tokenize/larger,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,YaTC,TCP/UDP connection flow (approx),5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,5,0,0.0
+V1,(a)(b) RestAPI crash,malicious,YaTC,원본: + 앞 5패킷,5,0,0.0
+V1,(a)(b) RestAPI crash,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,NetMamba,five-tuple flow (approx),5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),5,0,0.0
+V1,(a)(b) RestAPI crash,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,5,0,0.0
+V1,(a)(b) RestAPI crash,malicious,ET-BERT,cleaning filter (approx),5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,ET-BERT,packet-level: cleaned packets,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,ET-BERT,flow-level: + flow >= 3 packets,5,4,0.8
+V1,(a)(b) RestAPI crash,malicious,ET-BERT,flow-level: + 앞 5패킷,5,4,0.8
+V1,(a)(b) RestAPI crash,malicious,ET-BERT,pre-training corpus: TCP only,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,front,connection flow 앞 5패킷,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,front,connection flow 앞 12패킷,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,front,connection flow 앞 72패킷,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,front,connection flow 앞 512패킷,5,5,1.0
+V1,(a)(b) RestAPI crash,malicious,front,connection flow 전체,5,5,1.0
+V0,(a)(b) RestAPI crash,malicious,netFound,0 input,5,5,1.0
+V0,(a)(b) RestAPI crash,malicious,netFound,1 filter,5,5,1.0
+V0,(a)(b) RestAPI crash,malicious,netFound,2 split,5,5,1.0
+V0,(a)(b) RestAPI crash,malicious,netFound,3 extract,5,5,1.0
+V0,(a)(b) RestAPI crash,malicious,netFound,4 tokenize/default,5,5,1.0
+V2,train,benign,netFound,0 input,3776769,3776769,1.0
+V2,train,benign,netFound,1 filter,3776769,3492407,0.9247076005972301
+V2,train,benign,netFound,2 split,3776769,3415565,0.9043616382150986
+V2,train,benign,netFound,3 extract,3776769,3415565,0.9043616382150986
+V2,train,benign,netFound,4 tokenize/default,3776769,53637,0.01420182171586348
+V2,train,benign,netFound,4 tokenize/larger,3776769,225952,0.05982679904436835
+V2,train,benign,netFound 분할 보정 [원본 동작 아님],0 input,3776769,3776769,1.0
+V2,train,benign,netFound 분할 보정 [원본 동작 아님],1 filter,3776769,3492407,0.9247076005972301
+V2,train,benign,netFound 분할 보정 [원본 동작 아님],2 split,3776769,3492407,0.9247076005972301
+V2,train,benign,netFound 분할 보정 [원본 동작 아님],3 extract,3776769,3492407,0.9247076005972301
+V2,train,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,3776769,56268,0.014898448912284548
+V2,train,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,3776769,236547,0.06263210696762232
+V2,train,benign,YaTC,TCP/UDP connection flow (approx),3776769,3492407,0.9247076005972301
+V2,train,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,3776769,0,0.0
+V2,train,benign,YaTC,원본: + 앞 5패킷,3776769,0,0.0
+V2,train,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,3776769,11134,0.0029480225028324474
+V2,train,benign,NetMamba,five-tuple flow (approx),3776769,3492407,0.9247076005972301
+V2,train,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),3776769,0,0.0
+V2,train,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,3776769,11134,0.0029480225028324474
+V2,train,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,3776769,0,0.0
+V2,train,benign,ET-BERT,cleaning filter (approx),3776769,3577071,0.947124645431055
+V2,train,benign,ET-BERT,packet-level: cleaned packets,3776769,3577071,0.947124645431055
+V2,train,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),3776769,3475151,0.9201386158380351
+V2,train,benign,ET-BERT,flow-level: + flow >= 3 packets,3776769,3474986,0.9200949277014294
+V2,train,benign,ET-BERT,flow-level: + 앞 5패킷,3776769,10487,0.0027767120520211853
+V2,train,benign,ET-BERT,pre-training corpus: TCP only,3776769,350722,0.09286297361580759
+V2,train,benign,front,connection flow 앞 5패킷,3776769,11134,0.0029480225028324474
+V2,train,benign,front,connection flow 앞 12패킷,3776769,25355,0.006713410325068862
+V2,train,benign,front,connection flow 앞 72패킷,3776769,120996,0.03203690773780446
+V2,train,benign,front,connection flow 앞 512패킷,3776769,543007,0.14377553935652407
+V2,train,benign,front,connection flow 전체,3776769,3492407,0.9247076005972301
+V1,train,benign,netFound,0 input,3304625,3304625,1.0
+V1,train,benign,netFound,1 filter,3304625,3296221,0.9974568975299769
+V1,train,benign,netFound,2 split,3304625,3221897,0.97496599462874
+V1,train,benign,netFound,3 extract,3304625,3221897,0.97496599462874
+V1,train,benign,netFound,4 tokenize/default,3304625,49710,0.015042553996293074
+V1,train,benign,netFound,4 tokenize/larger,3304625,208823,0.06319113363846125
+V1,train,benign,YaTC,TCP/UDP connection flow (approx),3304625,3296221,0.9974568975299769
+V1,train,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,3304625,0,0.0
+V1,train,benign,YaTC,원본: + 앞 5패킷,3304625,0,0.0
+V1,train,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,3304625,10717,0.0032430306010515567
+V1,train,benign,NetMamba,five-tuple flow (approx),3304625,3296221,0.9974568975299769
+V1,train,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),3304625,0,0.0
+V1,train,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,3304625,10717,0.0032430306010515567
+V1,train,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,3304625,0,0.0
+V1,train,benign,ET-BERT,cleaning filter (approx),3304625,3283381,0.9935714339751106
+V1,train,benign,ET-BERT,packet-level: cleaned packets,3304625,3283381,0.9935714339751106
+V1,train,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),3304625,3281515,0.9930067708136324
+V1,train,benign,ET-BERT,flow-level: + flow >= 3 packets,3304625,3281293,0.9929395922381511
+V1,train,benign,ET-BERT,flow-level: + 앞 5패킷,3304625,10064,0.0030454287551537618
+V1,train,benign,ET-BERT,pre-training corpus: TCP only,3304625,335471,0.10151560313197412
+V1,train,benign,front,connection flow 앞 5패킷,3304625,10717,0.0032430306010515567
+V1,train,benign,front,connection flow 앞 12패킷,3304625,24376,0.007376328630328706
+V1,train,benign,front,connection flow 앞 72패킷,3304625,115640,0.03499338048946552
+V1,train,benign,front,connection flow 앞 512패킷,3304625,510650,0.15452585391685894
+V1,train,benign,front,connection flow 전체,3304625,3296221,0.9974568975299769
+V2,val,benign,netFound,0 input,413249,413249,1.0
+V2,val,benign,netFound,1 filter,413249,379719,0.9188624775861527
+V2,val,benign,netFound,2 split,413249,379719,0.9188624775861527
+V2,val,benign,netFound,3 extract,413249,379719,0.9188624775861527
+V2,val,benign,netFound,4 tokenize/default,413249,9852,0.023840348071017717
+V2,val,benign,netFound,4 tokenize/larger,413249,46359,0.11218175966548014
+V2,val,benign,netFound 분할 보정 [원본 동작 아님],0 input,413249,413249,1.0
+V2,val,benign,netFound 분할 보정 [원본 동작 아님],1 filter,413249,379719,0.9188624775861527
+V2,val,benign,netFound 분할 보정 [원본 동작 아님],2 split,413249,379719,0.9188624775861527
+V2,val,benign,netFound 분할 보정 [원본 동작 아님],3 extract,413249,379719,0.9188624775861527
+V2,val,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,413249,9852,0.023840348071017717
+V2,val,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,413249,46359,0.11218175966548014
+V2,val,benign,YaTC,TCP/UDP connection flow (approx),413249,379719,0.9188624775861527
+V2,val,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,413249,0,0.0
+V2,val,benign,YaTC,원본: + 앞 5패킷,413249,0,0.0
+V2,val,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,413249,1750,0.004234734990284308
+V2,val,benign,NetMamba,five-tuple flow (approx),413249,379719,0.9188624775861527
+V2,val,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),413249,0,0.0
+V2,val,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,413249,1750,0.004234734990284308
+V2,val,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,413249,0,0.0
+V2,val,benign,ET-BERT,cleaning filter (approx),413249,390652,0.9453186819568832
+V2,val,benign,ET-BERT,packet-level: cleaned packets,413249,390652,0.9453186819568832
+V2,val,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),413249,378088,0.9149157045752077
+V2,val,benign,ET-BERT,flow-level: + flow >= 3 packets,413249,378083,0.9149036053323782
+V2,val,benign,ET-BERT,flow-level: + 앞 5패킷,413249,1681,0.004067765439238812
+V2,val,benign,ET-BERT,pre-training corpus: TCP only,413249,40608,0.09826521056312296
+V2,val,benign,front,connection flow 앞 5패킷,413249,1750,0.004234734990284308
+V2,val,benign,front,connection flow 앞 12패킷,413249,4044,0.009785867600405567
+V2,val,benign,front,connection flow 앞 72패킷,413249,22456,0.05434011939532824
+V2,val,benign,front,connection flow 앞 512패킷,413249,103500,0.25045432656824335
+V2,val,benign,front,connection flow 전체,413249,379719,0.9188624775861527
+V1,val,benign,netFound,0 input,337670,337670,1.0
+V1,val,benign,netFound,1 filter,337670,336651,0.996982260787159
+V1,val,benign,netFound,2 split,337670,336651,0.996982260787159
+V1,val,benign,netFound,3 extract,337670,336651,0.996982260787159
+V1,val,benign,netFound,4 tokenize/default,337670,8599,0.025465691355465395
+V1,val,benign,netFound,4 tokenize/larger,337670,40224,0.11912221991885569
+V1,val,benign,YaTC,TCP/UDP connection flow (approx),337670,336651,0.996982260787159
+V1,val,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,337670,0,0.0
+V1,val,benign,YaTC,원본: + 앞 5패킷,337670,0,0.0
+V1,val,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,337670,1640,0.004856812864631149
+V1,val,benign,NetMamba,five-tuple flow (approx),337670,336651,0.996982260787159
+V1,val,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),337670,0,0.0
+V1,val,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,337670,1640,0.004856812864631149
+V1,val,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,337670,0,0.0
+V1,val,benign,ET-BERT,cleaning filter (approx),337670,335633,0.993967483045577
+V1,val,benign,ET-BERT,packet-level: cleaned packets,337670,335633,0.993967483045577
+V1,val,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),337670,335441,0.9933988805638642
+V1,val,benign,ET-BERT,flow-level: + flow >= 3 packets,337670,335435,0.9933811117363106
+V1,val,benign,ET-BERT,flow-level: + 앞 5패킷,337670,1584,0.004690970474131548
+V1,val,benign,ET-BERT,pre-training corpus: TCP only,337670,35470,0.1050433855539432
+V1,val,benign,front,connection flow 앞 5패킷,337670,1640,0.004856812864631149
+V1,val,benign,front,connection flow 앞 12패킷,337670,3795,0.011238783427606836
+V1,val,benign,front,connection flow 앞 72패킷,337670,20740,0.0614209139100305
+V1,val,benign,front,connection flow 앞 512패킷,337670,91295,0.27036751858323216
+V1,val,benign,front,connection flow 전체,337670,336651,0.996982260787159
+V2,eval_attack_extra,benign,netFound,0 input,1538019,1538019,1.0
+V2,eval_attack_extra,benign,netFound,1 filter,1538019,1449380,0.9423680721759614
+V2,eval_attack_extra,benign,netFound,2 split,1538019,919497,0.5978450201200375
+V2,eval_attack_extra,benign,netFound,3 extract,1538019,919497,0.5978450201200375
+V2,eval_attack_extra,benign,netFound,4 tokenize/default,1538019,28242,0.018362581996711355
+V2,eval_attack_extra,benign,netFound,4 tokenize/larger,1538019,82506,0.053644330791752244
+V2,eval_attack_extra,benign,netFound 분할 보정 [원본 동작 아님],0 input,1538019,1538019,1.0
+V2,eval_attack_extra,benign,netFound 분할 보정 [원본 동작 아님],1 filter,1538019,1449380,0.9423680721759614
+V2,eval_attack_extra,benign,netFound 분할 보정 [원본 동작 아님],2 split,1538019,1449380,0.9423680721759614
+V2,eval_attack_extra,benign,netFound 분할 보정 [원본 동작 아님],3 extract,1538019,1449380,0.9423680721759614
+V2,eval_attack_extra,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,1538019,40848,0.026558839650225388
+V2,eval_attack_extra,benign,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,1538019,139756,0.09086753804731931
+V2,eval_attack_extra,benign,YaTC,TCP/UDP connection flow (approx),1538019,1449380,0.9423680721759614
+V2,eval_attack_extra,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,1538019,0,0.0
+V2,eval_attack_extra,benign,YaTC,원본: + 앞 5패킷,1538019,0,0.0
+V2,eval_attack_extra,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1538019,8752,0.0056904368541611
+V2,eval_attack_extra,benign,NetMamba,five-tuple flow (approx),1538019,1449380,0.9423680721759614
+V2,eval_attack_extra,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),1538019,0,0.0
+V2,eval_attack_extra,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1538019,8752,0.0056904368541611
+V2,eval_attack_extra,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,1538019,0,0.0
+V2,eval_attack_extra,benign,ET-BERT,cleaning filter (approx),1538019,1473609,0.9581214536361384
+V2,eval_attack_extra,benign,ET-BERT,packet-level: cleaned packets,1538019,1473609,0.9581214536361384
+V2,eval_attack_extra,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),1538019,1442933,0.9381763164174175
+V2,eval_attack_extra,benign,ET-BERT,flow-level: + flow >= 3 packets,1538019,1442876,0.9381392557569185
+V2,eval_attack_extra,benign,ET-BERT,flow-level: + 앞 5패킷,1538019,7168,0.004660540604504886
+V2,eval_attack_extra,benign,ET-BERT,pre-training corpus: TCP only,1538019,121481,0.07898537014172127
+V2,eval_attack_extra,benign,front,connection flow 앞 5패킷,1538019,8752,0.0056904368541611
+V2,eval_attack_extra,benign,front,connection flow 앞 12패킷,1538019,18617,0.012104531868592
+V2,eval_attack_extra,benign,front,connection flow 앞 72패킷,1538019,83216,0.05410596358042391
+V2,eval_attack_extra,benign,front,connection flow 앞 512패킷,1538019,282594,0.1837389525096894
+V2,eval_attack_extra,benign,front,connection flow 전체,1538019,1449380,0.9423680721759614
+V2,eval_attack_extra,malicious,netFound,0 input,344899,344899,1.0
+V2,eval_attack_extra,malicious,netFound,1 filter,344899,344808,0.9997361546423735
+V2,eval_attack_extra,malicious,netFound,2 split,344899,19476,0.056468705331125926
+V2,eval_attack_extra,malicious,netFound,3 extract,344899,19476,0.056468705331125926
+V2,eval_attack_extra,malicious,netFound,4 tokenize/default,344899,8586,0.024894244401984348
+V2,eval_attack_extra,malicious,netFound,4 tokenize/larger,344899,8604,0.024946433593602765
+V2,eval_attack_extra,malicious,netFound 분할 보정 [원본 동작 아님],0 input,344899,344899,1.0
+V2,eval_attack_extra,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,344899,344808,0.9997361546423735
+V2,eval_attack_extra,malicious,netFound 분할 보정 [원본 동작 아님],2 split,344899,344808,0.9997361546423735
+V2,eval_attack_extra,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,344899,344808,0.9997361546423735
+V2,eval_attack_extra,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,344899,333918,0.968161693713232
+V2,eval_attack_extra,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,344899,333936,0.9682138829048504
+V2,eval_attack_extra,malicious,YaTC,TCP/UDP connection flow (approx),344899,344808,0.9997361546423735
+V2,eval_attack_extra,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,344899,0,0.0
+V2,eval_attack_extra,malicious,YaTC,원본: + 앞 5패킷,344899,0,0.0
+V2,eval_attack_extra,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,344899,333899,0.9681066051220792
+V2,eval_attack_extra,malicious,NetMamba,five-tuple flow (approx),344899,344808,0.9997361546423735
+V2,eval_attack_extra,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),344899,0,0.0
+V2,eval_attack_extra,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,344899,333899,0.9681066051220792
+V2,eval_attack_extra,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,344899,0,0.0
+V2,eval_attack_extra,malicious,ET-BERT,cleaning filter (approx),344899,212360,0.6157164851159325
+V2,eval_attack_extra,malicious,ET-BERT,packet-level: cleaned packets,344899,212360,0.6157164851159325
+V2,eval_attack_extra,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),344899,212360,0.6157164851159325
+V2,eval_attack_extra,malicious,ET-BERT,flow-level: + flow >= 3 packets,344899,10886,0.03156286333100415
+V2,eval_attack_extra,malicious,ET-BERT,flow-level: + 앞 5패킷,344899,14,4.0591593480990085e-05
+V2,eval_attack_extra,malicious,ET-BERT,pre-training corpus: TCP only,344899,201487,0.584191313978875
+V2,eval_attack_extra,malicious,front,connection flow 앞 5패킷,344899,333899,0.9681066051220792
+V2,eval_attack_extra,malicious,front,connection flow 앞 12패킷,344899,333906,0.9681269009188197
+V2,eval_attack_extra,malicious,front,connection flow 앞 72패킷,344899,333936,0.9682138829048504
+V2,eval_attack_extra,malicious,front,connection flow 앞 512패킷,344899,333936,0.9682138829048504
+V2,eval_attack_extra,malicious,front,connection flow 전체,344899,344808,0.9997361546423735
+V2,extra ReplaceRTP,malicious,netFound,0 input,10963,10963,1.0
+V2,extra ReplaceRTP,malicious,netFound,1 filter,10963,10915,0.9956216364133905
+V2,extra ReplaceRTP,malicious,netFound,2 split,10963,10915,0.9956216364133905
+V2,extra ReplaceRTP,malicious,netFound,3 extract,10963,10915,0.9956216364133905
+V2,extra ReplaceRTP,malicious,netFound,4 tokenize/default,10963,25,0.002280397701359117
+V2,extra ReplaceRTP,malicious,netFound,4 tokenize/larger,10963,43,0.003922284046337681
+V2,extra ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],0 input,10963,10963,1.0
+V2,extra ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,10963,10915,0.9956216364133905
+V2,extra ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],2 split,10963,10915,0.9956216364133905
+V2,extra ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,10963,10915,0.9956216364133905
+V2,extra ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,10963,25,0.002280397701359117
+V2,extra ReplaceRTP,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,10963,43,0.003922284046337681
+V2,extra ReplaceRTP,malicious,YaTC,TCP/UDP connection flow (approx),10963,10915,0.9956216364133905
+V2,extra ReplaceRTP,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,10963,0,0.0
+V2,extra ReplaceRTP,malicious,YaTC,원본: + 앞 5패킷,10963,0,0.0
+V2,extra ReplaceRTP,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,10963,6,0.0005472954483261881
+V2,extra ReplaceRTP,malicious,NetMamba,five-tuple flow (approx),10963,10915,0.9956216364133905
+V2,extra ReplaceRTP,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),10963,0,0.0
+V2,extra ReplaceRTP,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,10963,6,0.0005472954483261881
+V2,extra ReplaceRTP,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,10963,0,0.0
+V2,extra ReplaceRTP,malicious,ET-BERT,cleaning filter (approx),10963,10873,0.9917905682751071
+V2,extra ReplaceRTP,malicious,ET-BERT,packet-level: cleaned packets,10963,10873,0.9917905682751071
+V2,extra ReplaceRTP,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),10963,10873,0.9917905682751071
+V2,extra ReplaceRTP,malicious,ET-BERT,flow-level: + flow >= 3 packets,10963,10873,0.9917905682751071
+V2,extra ReplaceRTP,malicious,ET-BERT,flow-level: + 앞 5패킷,10963,1,9.121590805436468e-05
+V2,extra ReplaceRTP,malicious,ET-BERT,pre-training corpus: TCP only,10963,0,0.0
+V2,extra ReplaceRTP,malicious,front,connection flow 앞 5패킷,10963,6,0.0005472954483261881
+V2,extra ReplaceRTP,malicious,front,connection flow 앞 12패킷,10963,13,0.0011858068047067409
+V2,extra ReplaceRTP,malicious,front,connection flow 앞 72패킷,10963,43,0.003922284046337681
+V2,extra ReplaceRTP,malicious,front,connection flow 앞 512패킷,10963,43,0.003922284046337681
+V2,extra ReplaceRTP,malicious,front,connection flow 전체,10963,10915,0.9956216364133905
+V1,eval_attack_extra,benign,netFound,0 input,1397160,1397160,1.0
+V1,eval_attack_extra,benign,netFound,1 filter,1397160,1393909,0.9976731369349251
+V1,eval_attack_extra,benign,netFound,2 split,1397160,865213,0.6192655100346417
+V1,eval_attack_extra,benign,netFound,3 extract,1397160,865213,0.6192655100346417
+V1,eval_attack_extra,benign,netFound,4 tokenize/default,1397160,28172,0.02016376077185147
+V1,eval_attack_extra,benign,netFound,4 tokenize/larger,1397160,82400,0.058976781470983994
+V1,eval_attack_extra,benign,YaTC,TCP/UDP connection flow (approx),1397160,1393909,0.9976731369349251
+V1,eval_attack_extra,benign,YaTC,원본: read_MFR_bytes 예외 없는 flow,1397160,0,0.0
+V1,eval_attack_extra,benign,YaTC,원본: + 앞 5패킷,1397160,0,0.0
+V1,eval_attack_extra,benign,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1397160,7532,0.0053909358985370325
+V1,eval_attack_extra,benign,NetMamba,five-tuple flow (approx),1397160,1393909,0.9976731369349251
+V1,eval_attack_extra,benign,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),1397160,0,0.0
+V1,eval_attack_extra,benign,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,1397160,7532,0.0053909358985370325
+V1,eval_attack_extra,benign,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,1397160,0,0.0
+V1,eval_attack_extra,benign,ET-BERT,cleaning filter (approx),1397160,1388593,0.9938682756448796
+V1,eval_attack_extra,benign,ET-BERT,packet-level: cleaned packets,1397160,1388593,0.9938682756448796
+V1,eval_attack_extra,benign,ET-BERT,flow-level: + TCP/UDP flow (approx),1397160,1388577,0.9938568238426523
+V1,eval_attack_extra,benign,ET-BERT,flow-level: + flow >= 3 packets,1397160,1388552,0.9938389304016719
+V1,eval_attack_extra,benign,ET-BERT,flow-level: + 앞 5패킷,1397160,7095,0.005078158550201838
+V1,eval_attack_extra,benign,ET-BERT,pre-training corpus: TCP only,1397160,121356,0.08685905694408658
+V1,eval_attack_extra,benign,front,connection flow 앞 5패킷,1397160,7532,0.0053909358985370325
+V1,eval_attack_extra,benign,front,connection flow 앞 12패킷,1397160,17363,0.012427352629620086
+V1,eval_attack_extra,benign,front,connection flow 앞 72패킷,1397160,81942,0.05864897363222537
+V1,eval_attack_extra,benign,front,connection flow 앞 512패킷,1397160,281200,0.201265424146125
+V1,eval_attack_extra,benign,front,connection flow 전체,1397160,1393909,0.9976731369349251
+V1,eval_attack_extra,malicious,netFound,0 input,344899,344899,1.0
+V1,eval_attack_extra,malicious,netFound,1 filter,344899,344808,0.9997361546423735
+V1,eval_attack_extra,malicious,netFound,2 split,344899,19476,0.056468705331125926
+V1,eval_attack_extra,malicious,netFound,3 extract,344899,19476,0.056468705331125926
+V1,eval_attack_extra,malicious,netFound,4 tokenize/default,344899,8594,0.024917439598259202
+V1,eval_attack_extra,malicious,netFound,4 tokenize/larger,344899,8614,0.02497542758894633
+V1,eval_attack_extra,malicious,YaTC,TCP/UDP connection flow (approx),344899,344808,0.9997361546423735
+V1,eval_attack_extra,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,344899,0,0.0
+V1,eval_attack_extra,malicious,YaTC,원본: + 앞 5패킷,344899,0,0.0
+V1,eval_attack_extra,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,344899,333899,0.9681066051220792
+V1,eval_attack_extra,malicious,NetMamba,five-tuple flow (approx),344899,344808,0.9997361546423735
+V1,eval_attack_extra,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),344899,0,0.0
+V1,eval_attack_extra,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,344899,333899,0.9681066051220792
+V1,eval_attack_extra,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,344899,0,0.0
+V1,eval_attack_extra,malicious,ET-BERT,cleaning filter (approx),344899,212360,0.6157164851159325
+V1,eval_attack_extra,malicious,ET-BERT,packet-level: cleaned packets,344899,212360,0.6157164851159325
+V1,eval_attack_extra,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),344899,212360,0.6157164851159325
+V1,eval_attack_extra,malicious,ET-BERT,flow-level: + flow >= 3 packets,344899,10873,0.031525171137057516
+V1,eval_attack_extra,malicious,ET-BERT,flow-level: + 앞 5패킷,344899,1,2.8993995343564348e-06
+V1,eval_attack_extra,malicious,ET-BERT,pre-training corpus: TCP only,344899,201487,0.584191313978875
+V1,eval_attack_extra,malicious,front,connection flow 앞 5패킷,344899,333899,0.9681066051220792
+V1,eval_attack_extra,malicious,front,connection flow 앞 12패킷,344899,333906,0.9681269009188197
+V1,eval_attack_extra,malicious,front,connection flow 앞 72패킷,344899,333936,0.9682138829048504
+V1,eval_attack_extra,malicious,front,connection flow 앞 512패킷,344899,333936,0.9682138829048504
+V1,eval_attack_extra,malicious,front,connection flow 전체,344899,344808,0.9997361546423735
+V1,extra ReplaceRTP,malicious,netFound,0 input,10963,10963,1.0
+V1,extra ReplaceRTP,malicious,netFound,1 filter,10963,10915,0.9956216364133905
+V1,extra ReplaceRTP,malicious,netFound,2 split,10963,10915,0.9956216364133905
+V1,extra ReplaceRTP,malicious,netFound,3 extract,10963,10915,0.9956216364133905
+V1,extra ReplaceRTP,malicious,netFound,4 tokenize/default,10963,33,0.0030101249657940345
+V1,extra ReplaceRTP,malicious,netFound,4 tokenize/larger,10963,53,0.004834443126881328
+V1,extra ReplaceRTP,malicious,YaTC,TCP/UDP connection flow (approx),10963,10915,0.9956216364133905
+V1,extra ReplaceRTP,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,10963,0,0.0
+V1,extra ReplaceRTP,malicious,YaTC,원본: + 앞 5패킷,10963,0,0.0
+V1,extra ReplaceRTP,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,10963,6,0.0005472954483261881
+V1,extra ReplaceRTP,malicious,NetMamba,five-tuple flow (approx),10963,10915,0.9956216364133905
+V1,extra ReplaceRTP,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),10963,0,0.0
+V1,extra ReplaceRTP,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,10963,6,0.0005472954483261881
+V1,extra ReplaceRTP,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,10963,0,0.0
+V1,extra ReplaceRTP,malicious,ET-BERT,cleaning filter (approx),10963,10873,0.9917905682751071
+V1,extra ReplaceRTP,malicious,ET-BERT,packet-level: cleaned packets,10963,10873,0.9917905682751071
+V1,extra ReplaceRTP,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),10963,10873,0.9917905682751071
+V1,extra ReplaceRTP,malicious,ET-BERT,flow-level: + flow >= 3 packets,10963,10873,0.9917905682751071
+V1,extra ReplaceRTP,malicious,ET-BERT,flow-level: + 앞 5패킷,10963,1,9.121590805436468e-05
+V1,extra ReplaceRTP,malicious,ET-BERT,pre-training corpus: TCP only,10963,0,0.0
+V1,extra ReplaceRTP,malicious,front,connection flow 앞 5패킷,10963,6,0.0005472954483261881
+V1,extra ReplaceRTP,malicious,front,connection flow 앞 12패킷,10963,13,0.0011858068047067409
+V1,extra ReplaceRTP,malicious,front,connection flow 앞 72패킷,10963,43,0.003922284046337681
+V1,extra ReplaceRTP,malicious,front,connection flow 앞 512패킷,10963,43,0.003922284046337681
+V1,extra ReplaceRTP,malicious,front,connection flow 전체,10963,10915,0.9956216364133905
+V2,extra Nmap sS,malicious,netFound,0 input,201546,201546,1.0
+V2,extra Nmap sS,malicious,netFound,1 filter,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,netFound,2 split,201546,7491,0.03716769372748653
+V2,extra Nmap sS,malicious,netFound,3 extract,201546,7491,0.03716769372748653
+V2,extra Nmap sS,malicious,netFound,4 tokenize/default,201546,7491,0.03716769372748653
+V2,extra Nmap sS,malicious,netFound,4 tokenize/larger,201546,7491,0.03716769372748653
+V2,extra Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],0 input,201546,201546,1.0
+V2,extra Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],2 split,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,YaTC,TCP/UDP connection flow (approx),201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,201546,0,0.0
+V2,extra Nmap sS,malicious,YaTC,원본: + 앞 5패킷,201546,0,0.0
+V2,extra Nmap sS,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,NetMamba,five-tuple flow (approx),201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),201546,0,0.0
+V2,extra Nmap sS,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,201546,0,0.0
+V2,extra Nmap sS,malicious,ET-BERT,cleaning filter (approx),201546,201487,0.9997072628581068
+V2,extra Nmap sS,malicious,ET-BERT,packet-level: cleaned packets,201546,201487,0.9997072628581068
+V2,extra Nmap sS,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),201546,201487,0.9997072628581068
+V2,extra Nmap sS,malicious,ET-BERT,flow-level: + flow >= 3 packets,201546,13,6.45014041459518e-05
+V2,extra Nmap sS,malicious,ET-BERT,flow-level: + 앞 5패킷,201546,13,6.45014041459518e-05
+V2,extra Nmap sS,malicious,ET-BERT,pre-training corpus: TCP only,201546,201487,0.9997072628581068
+V2,extra Nmap sS,malicious,front,connection flow 앞 5패킷,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,front,connection flow 앞 12패킷,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,front,connection flow 앞 72패킷,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,front,connection flow 앞 512패킷,201546,201526,0.9999007670705446
+V2,extra Nmap sS,malicious,front,connection flow 전체,201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,netFound,0 input,201546,201546,1.0
+V1,extra Nmap sS,malicious,netFound,1 filter,201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,netFound,2 split,201546,7491,0.03716769372748653
+V1,extra Nmap sS,malicious,netFound,3 extract,201546,7491,0.03716769372748653
+V1,extra Nmap sS,malicious,netFound,4 tokenize/default,201546,7491,0.03716769372748653
+V1,extra Nmap sS,malicious,netFound,4 tokenize/larger,201546,7491,0.03716769372748653
+V1,extra Nmap sS,malicious,YaTC,TCP/UDP connection flow (approx),201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,201546,0,0.0
+V1,extra Nmap sS,malicious,YaTC,원본: + 앞 5패킷,201546,0,0.0
+V1,extra Nmap sS,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,NetMamba,five-tuple flow (approx),201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),201546,0,0.0
+V1,extra Nmap sS,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,201546,0,0.0
+V1,extra Nmap sS,malicious,ET-BERT,cleaning filter (approx),201546,201487,0.9997072628581068
+V1,extra Nmap sS,malicious,ET-BERT,packet-level: cleaned packets,201546,201487,0.9997072628581068
+V1,extra Nmap sS,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),201546,201487,0.9997072628581068
+V1,extra Nmap sS,malicious,ET-BERT,flow-level: + flow >= 3 packets,201546,0,0.0
+V1,extra Nmap sS,malicious,ET-BERT,flow-level: + 앞 5패킷,201546,0,0.0
+V1,extra Nmap sS,malicious,ET-BERT,pre-training corpus: TCP only,201546,201487,0.9997072628581068
+V1,extra Nmap sS,malicious,front,connection flow 앞 5패킷,201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,front,connection flow 앞 12패킷,201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,front,connection flow 앞 72패킷,201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,front,connection flow 앞 512패킷,201546,201526,0.9999007670705446
+V1,extra Nmap sS,malicious,front,connection flow 전체,201546,201526,0.9999007670705446
+V2,extra Nmap sA,malicious,netFound,0 input,132390,132390,1.0
+V2,extra Nmap sA,malicious,netFound,1 filter,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,netFound,2 split,132390,1070,0.008082181433643025
+V2,extra Nmap sA,malicious,netFound,3 extract,132390,1070,0.008082181433643025
+V2,extra Nmap sA,malicious,netFound,4 tokenize/default,132390,1070,0.008082181433643025
+V2,extra Nmap sA,malicious,netFound,4 tokenize/larger,132390,1070,0.008082181433643025
+V2,extra Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],0 input,132390,132390,1.0
+V2,extra Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],1 filter,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],2 split,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],3 extract,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/default,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,netFound 분할 보정 [원본 동작 아님],4 tokenize/larger,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,YaTC,TCP/UDP connection flow (approx),132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,132390,0,0.0
+V2,extra Nmap sA,malicious,YaTC,원본: + 앞 5패킷,132390,0,0.0
+V2,extra Nmap sA,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,NetMamba,five-tuple flow (approx),132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),132390,0,0.0
+V2,extra Nmap sA,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,132390,0,0.0
+V2,extra Nmap sA,malicious,ET-BERT,cleaning filter (approx),132390,0,0.0
+V2,extra Nmap sA,malicious,ET-BERT,packet-level: cleaned packets,132390,0,0.0
+V2,extra Nmap sA,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),132390,0,0.0
+V2,extra Nmap sA,malicious,ET-BERT,flow-level: + flow >= 3 packets,132390,0,0.0
+V2,extra Nmap sA,malicious,ET-BERT,flow-level: + 앞 5패킷,132390,0,0.0
+V2,extra Nmap sA,malicious,ET-BERT,pre-training corpus: TCP only,132390,0,0.0
+V2,extra Nmap sA,malicious,front,connection flow 앞 5패킷,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,front,connection flow 앞 12패킷,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,front,connection flow 앞 72패킷,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,front,connection flow 앞 512패킷,132390,132367,0.9998262708663797
+V2,extra Nmap sA,malicious,front,connection flow 전체,132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,netFound,0 input,132390,132390,1.0
+V1,extra Nmap sA,malicious,netFound,1 filter,132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,netFound,2 split,132390,1070,0.008082181433643025
+V1,extra Nmap sA,malicious,netFound,3 extract,132390,1070,0.008082181433643025
+V1,extra Nmap sA,malicious,netFound,4 tokenize/default,132390,1070,0.008082181433643025
+V1,extra Nmap sA,malicious,netFound,4 tokenize/larger,132390,1070,0.008082181433643025
+V1,extra Nmap sA,malicious,YaTC,TCP/UDP connection flow (approx),132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,YaTC,원본: read_MFR_bytes 예외 없는 flow,132390,0,0.0
+V1,extra Nmap sA,malicious,YaTC,원본: + 앞 5패킷,132390,0,0.0
+V1,extra Nmap sA,malicious,YaTC,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,NetMamba,five-tuple flow (approx),132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,NetMamba,원본: 앞 5패킷 중 0 아닌 슬롯(IPv4),132390,0,0.0
+V1,extra Nmap sA,malicious,NetMamba,IPv6 처리 가정 상한 [원본 동작 아님]: 앞 5패킷,132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,NetMamba,augment [기본 설정 아님]: 모든 IPv4 패킷,132390,0,0.0
+V1,extra Nmap sA,malicious,ET-BERT,cleaning filter (approx),132390,0,0.0
+V1,extra Nmap sA,malicious,ET-BERT,packet-level: cleaned packets,132390,0,0.0
+V1,extra Nmap sA,malicious,ET-BERT,flow-level: + TCP/UDP flow (approx),132390,0,0.0
+V1,extra Nmap sA,malicious,ET-BERT,flow-level: + flow >= 3 packets,132390,0,0.0
+V1,extra Nmap sA,malicious,ET-BERT,flow-level: + 앞 5패킷,132390,0,0.0
+V1,extra Nmap sA,malicious,ET-BERT,pre-training corpus: TCP only,132390,0,0.0
+V1,extra Nmap sA,malicious,front,connection flow 앞 5패킷,132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,front,connection flow 앞 12패킷,132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,front,connection flow 앞 72패킷,132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,front,connection flow 앞 512패킷,132390,132367,0.9998262708663797
+V1,extra Nmap sA,malicious,front,connection flow 전체,132390,132367,0.9998262708663797

@@ -1,0 +1,90 @@
+item,check,paper,observed,verdict,rule,source
+1 패킷 수,Normal train 패킷 수,"9547,912","954,912 (인쇄값에서 숫자 하나를 지우면 계산값과 같음 → 오타로 판단)",불일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,Normal test 패킷 수,"660,777","660,777",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,Frame injection train 패킷 수,"35,112","35,112",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,Frame injection test 패킷 수,"16,962","16,962",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,PTP sync train 패킷 수,"64,635","64,635",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,PTP sync test 패킷 수,"26,013","26,013",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,Switch(MAC flood) train 패킷 수,"33,765","33,765",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,Switch(MAC flood) test 패킷 수,"16,809","16,809",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,CAN DoS train 패킷 수,"85,466","85,466",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,CAN DoS test 패킷 수,"41,203","41,203",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,CAN replay train 패킷 수,"29,847","29,847",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,CAN replay test 패킷 수,"29,847","29,847",일치,정수 값이 정확히 같으면 일치,01_counts_vs_table1.csv
+1 패킷 수,train 비율 열(같은 split 기준),train 열 6개,6개 중 0개 일치,불일치,인쇄 비율과 같은 split 계산 비율(소수 첫째 자리 반올림)이 ±0.05%p 이내,01_counts_vs_table1.csv
+1 패킷 수,test 비율 열(같은 split 기준),test 열 6개,6개 중 0개 일치,불일치,인쇄 비율과 같은 split 계산 비율(소수 첫째 자리 반올림)이 ±0.05%p 이내,01_counts_vs_table1.csv
+1 패킷 수,비율 열 train/test 뒤바뀜 여부,train↔test 교차 비교,12개 중 12개가 반대 split의 계산 비율과 일치,일치,모든 인쇄 비율이 반대 split 계산 비율과 ±0.05%p 이내이면 '뒤바뀜' 가설 일치,01_counts_vs_table1.csv
+2 프로토콜,dump1 CAN/UDP 비율,약 68% (AERO),66.92%,일치,IPv4/UDP 패킷 / 전체 패킷이 기준값 ±2%p 이내,02_protocol_shares.csv
+2 프로토콜,dump2 CAN/UDP 비율,약 68% (AERO),68.42%,일치,IPv4/UDP 패킷 / 전체 패킷이 기준값 ±2%p 이내,02_protocol_shares.csv
+2 프로토콜,dump1+dump2 합산 CAN/UDP 비율,약 68% (AERO),67.51%,일치,"합산 기준, ±2%p 이내",02_protocol_shares.csv
+3 패킷 크기,dump1 AVTP 길이,434,"100.00% 범위 내, 상위 길이 {434: 287012, 242: 1}",일치,"해당 그룹 패킷의 ≥99%가 기준 길이(wire length, FCS 제외) 범위",03_size_distribution.csv
+3 패킷 크기,dump2 AVTP 길이,434,"100.00% 범위 내, 상위 길이 {434: 197961}",일치,"해당 그룹 패킷의 ≥99%가 기준 길이(wire length, FCS 제외) 범위",03_size_distribution.csv
+3 패킷 크기,dump1 gPTP 길이,60–90,"100.00% 범위 내, 상위 길이 {60: 69048, 90: 4413, 68: 553}",일치,"해당 그룹 패킷의 ≥99%가 기준 길이(wire length, FCS 제외) 범위",03_size_distribution.csv
+3 패킷 크기,dump2 gPTP 길이,60–90,"100.00% 범위 내, 상위 길이 {60: 29183, 90: 3170, 68: 397}",일치,"해당 그룹 패킷의 ≥99%가 기준 길이(wire length, FCS 제외) 범위",03_size_distribution.csv
+3 패킷 크기,dump1 CAN_UDP 길이,60,"100.00% 범위 내, 상위 길이 {60: 805458}",일치,"해당 그룹 패킷의 ≥99%가 기준 길이(wire length, FCS 제외) 범위",03_size_distribution.csv
+3 패킷 크기,dump2 CAN_UDP 길이,60,"100.00% 범위 내, 상위 길이 {60: 541574}",일치,"해당 그룹 패킷의 ≥99%가 기준 길이(wire length, FCS 제외) 범위",03_size_distribution.csv
+4 공격 특성,dump1 F_I: AVTP 페이로드에 MPEG-TS 헤더,MPEG-TS 헤더(0x47 0x40) 존재,"F_I sync 0x47 100.00%, '47 40' 3.03% / 정상 AVTP sync 100.00%, '47 40' 10.18%",일치,F_I 프레임 ≥99%의 두 TS 위치에 0x47 존재 (정상과의 차이는 별도 행),04_fi_vs_normal_avtp.csv
+4 공격 특성,dump1 F_I vs 정상 AVTP 분포 차이,(논문 비교값 없음),고유 PDU 비율 F_I 0.0019 vs 정상 1.0000; 정상과 동일 PDU 0.00%; PUSI 3.03% vs 10.18%; seq 연속 93.83% vs 99.14%; IAT 중앙값 109us vs 125us,확인 불가,관찰 항목. 헤더 위치·스트림 ID·MAC 등 정적 필드는 같고 위 분포가 다름,04_fi_vs_normal_avtp.csv
+4 공격 특성,dump2 F_I: AVTP 페이로드에 MPEG-TS 헤더,MPEG-TS 헤더(0x47 0x40) 존재,"F_I sync 0x47 100.00%, '47 40' 3.03% / 정상 AVTP sync 100.00%, '47 40' 10.18%",일치,F_I 프레임 ≥99%의 두 TS 위치에 0x47 존재 (정상과의 차이는 별도 행),04_fi_vs_normal_avtp.csv
+4 공격 특성,dump2 F_I vs 정상 AVTP 분포 차이,(논문 비교값 없음),고유 PDU 비율 F_I 0.0039 vs 정상 1.0000; 정상과 동일 PDU 0.00%; PUSI 3.03% vs 10.18%; seq 연속 93.36% vs 99.38%; IAT 중앙값 112us vs 125us,확인 불가,관찰 항목. 헤더 위치·스트림 ID·MAC 등 정적 필드는 같고 위 분포가 다름,04_fi_vs_normal_avtp.csv
+4 공격 특성,dump1 M_F: 주소가 정상 트래픽에 없음,정상에 없는 주소,정상(두 dump)에 존재 비율 최대 0.00%,일치,4개 필드 모두 ≤0.1%,04_mf_addresses.csv
+4 공격 특성,dump1 M_F: MAC/IP 무작위,무작위 MAC/IP,"비트 평균 [0.499, 0.5, 0.499, 0.499], 고유 주소 [6000, 6000, 6000, 6000]개, 주소당 최대 6.0회 반복",일치,고유 주소의 비트 평균이 0.45–0.55 (반복 사용은 별도 기록),04_mf_addresses.csv
+4 공격 특성,dump2 M_F: 주소가 정상 트래픽에 없음,정상에 없는 주소,정상(두 dump)에 존재 비율 최대 0.00%,일치,4개 필드 모두 ≤0.1%,04_mf_addresses.csv
+4 공격 특성,dump2 M_F: MAC/IP 무작위,무작위 MAC/IP,"비트 평균 [0.501, 0.5, 0.501, 0.502], 고유 주소 [3000, 3000, 3000, 3000]개, 주소당 최대 6.0회 반복",일치,고유 주소의 비트 평균이 0.45–0.55 (반복 사용은 별도 기록),04_mf_addresses.csv
+4 공격 특성,"dump1 C_D: 최고 우선순위 ID, 정상과 다른 포트",최고 우선순위 arbitration ID,C_D 포트 60000 / 정상 CAN 포트 60001–60027; data {'0x0': 85466},일치,"C_D 포트가 정상 CAN 포트 최솟값보다 작고 정상 집합에 없음 (포트=ID, 낮을수록 우선이라는 가정)",04_cd_cr_udp.csv
+4 공격 특성,dump1 C_D: 포트 = CAN arbitration ID 대응,포트 = arbitration ID,payload(9B)는 DLC 1B + data 8B로 ID 필드가 없음,확인 불가,pcap만으로는 포트↔ID 매핑을 검증할 수 없음,04_cd_cr_udp.csv
+4 공격 특성,dump1 C_R: ID(포트)가 정상과 같음,정상과 같은 ID,"C_R 포트 26개, 정상 포트의 부분집합=True",일치,C_R 포트 집합 ⊆ 같은 dump의 정상 포트 집합,04_cd_cr_udp.csv
+4 공격 특성,dump1 C_R: 데이터만 다름,데이터가 정상과 다름,"(포트, payload)가 정상(두 dump)에 없는 비율 100.00%; payload가 어느 포트의 정상에도 없는 비율 100.00%",일치,"C_R (포트, payload) 쌍의 ≥99%가 정상에 없음 (재전송이면 같은 쌍이 나와야 함)",04_cd_cr_udp.csv
+4 공격 특성,"dump2 C_D: 최고 우선순위 ID, 정상과 다른 포트",최고 우선순위 arbitration ID,C_D 포트 60000 / 정상 CAN 포트 60001–60027; data {'0x0': 41203},일치,"C_D 포트가 정상 CAN 포트 최솟값보다 작고 정상 집합에 없음 (포트=ID, 낮을수록 우선이라는 가정)",04_cd_cr_udp.csv
+4 공격 특성,dump2 C_D: 포트 = CAN arbitration ID 대응,포트 = arbitration ID,payload(9B)는 DLC 1B + data 8B로 ID 필드가 없음,확인 불가,pcap만으로는 포트↔ID 매핑을 검증할 수 없음,04_cd_cr_udp.csv
+4 공격 특성,dump2 C_R: ID(포트)가 정상과 같음,정상과 같은 ID,"C_R 포트 26개, 정상 포트의 부분집합=True",일치,C_R 포트 집합 ⊆ 같은 dump의 정상 포트 집합,04_cd_cr_udp.csv
+4 공격 특성,dump2 C_R: 데이터만 다름,데이터가 정상과 다름,"(포트, payload)가 정상(두 dump)에 없는 비율 100.00%; payload가 어느 포트의 정상에도 없는 비율 100.00%",일치,"C_R (포트, payload) 쌍의 ≥99%가 정상에 없음 (재전송이면 같은 쌍이 나와야 함)",04_cd_cr_udp.csv
+4 공격 특성,dump1 P_I: gPTP 메시지 유형·Sync/Follow-Up 패턴,(논문 비교값 없음),"P_I {'Sync': 64635}, Sync seq 고유값 1.0개, Follow_Up 동반 0.00%, Sync 간격 중앙값 1.124ms / 정상 {'Sync': 4413, 'Follow_Up': 4413, 'Pdelay_Req': 553}, Follow_Up 동반 100.00%, Sync 간격 125.1ms; 송신 MAC P_I 00:fc:70:00:00:02 / 정상 00:fc:70:00:00:02",확인 불가,관찰 항목(논문 수치 없음),04_pi_gptp.csv
+4 공격 특성,dump2 P_I: gPTP 메시지 유형·Sync/Follow-Up 패턴,(논문 비교값 없음),"P_I {'Sync': 26013}, Sync seq 고유값 1.0개, Follow_Up 동반 0.00%, Sync 간격 중앙값 1.121ms / 정상 {'Sync': 3170, 'Follow_Up': 3170, 'Pdelay_Req': 397}, Follow_Up 동반 100.00%, Sync 간격 125.1ms; 송신 MAC P_I 00:fc:70:00:00:02 / 정상 00:fc:70:00:00:02",확인 불가,관찰 항목(논문 수치 없음),04_pi_gptp.csv
+5 시간 구조,dump1 정상 초당 패킷 수,약 1750 pkt/s (AERO Fig.3),공격 없는 1초 구간 272개의 중앙값 1762 (평균 1751),일치,정상 패킷 전체 기준 중앙값이 ±10% 이내 (정상 UDP만의 값은 CSV),05_pps.csv
+5 시간 구조,dump1 공격 순서,C_D → C_R → M_F → F_I → P_I,C_D → C_R → M_F → F_I → P_I,일치,공격 유형별 첫 패킷 시각 순서,05_attack_segments.csv
+5 시간 구조,dump1 pcap 길이,(논문 수치 없음),"552.200s, 평균 2180 pkt/s, timestamp 단조 증가=True",확인 불가,관찰 항목,05_capture_info.csv
+5 시간 구조,dump2 정상 초당 패킷 수,약 1750 pkt/s (AERO Fig.3),공격 없는 1초 구간 239개의 중앙값 1708 (평균 1683),일치,정상 패킷 전체 기준 중앙값이 ±10% 이내 (정상 UDP만의 값은 CSV),05_pps.csv
+5 시간 구조,dump2 공격 순서,C_D → C_R → M_F → F_I → P_I,C_D → C_R → M_F → F_I → P_I,일치,공격 유형별 첫 패킷 시각 순서,05_attack_segments.csv
+5 시간 구조,dump2 pcap 길이,(논문 수치 없음),"396.629s, 평균 1996 pkt/s, timestamp 단조 증가=True",확인 불가,관찰 항목,05_capture_info.csv
+6 AERO 분할,dump1 train 5.00–60.00s benign,"97,715","97,754 (차이 +39); 정확히 맞는 변형: 3개 (예: first_packet, [a,b), 필터=length, 끝=printed)",불일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump1 train 5.00–60.00s intrusion,0,0 (차이 +0),일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump1 val 60.00–71.11s benign,"19,606","19,614 (차이 +8); 정확히 맞는 변형: 3개 (예: first_packet, [a,b), 필터=length, 끝=printed)",불일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump1 val 60.00–71.11s intrusion,0,0 (차이 +0),일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump1 test 71.11–547.20s benign,"819,586","819,935 (차이 +349); 정확히 맞는 변형: 3개 (예: first_packet, [a,b), 필터=length, 끝=last_minus_5s)",불일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump1 test 71.11–547.20s intrusion,"248,080","248,080 (차이 +0)",일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump2 train 5.00–80.00s benign,"130,520","130,575 (차이 +55); 정확히 맞는 변형: 3개 (예: first_packet, [a,b), 필터=length, 끝=printed)",불일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump2 train 5.00–80.00s intrusion,0,0 (차이 +0),일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump2 val 80.00–91.88s benign,"19,943","19,949 (차이 +6); 정확히 맞는 변형: 3개 (예: first_packet, [a,b), 필터=length, 끝=printed)",불일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump2 val 80.00–91.88s intrusion,0,0 (차이 +0),일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump2 test 91.89–391.63s benign,"496,151","496,369 (차이 +218); 정확히 맞는 변형: 6개 (예: first_packet, [a,b), 필터=length, 끝=printed)",불일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump2 test 91.89–391.63s intrusion,"129,226","129,227 (차이 +1); 정확히 맞는 변형: 18개 (예: first_packet, [a,b), 필터=none, 끝=last_minus_5s)",불일치,"기본 정의: 첫 패킷 기준 상대시각, [a,b), 길이 필터 없음",06_aero_split_variants.csv
+6 AERO 분할,dump1 시간 기준 = pcap 첫 패킷,test 끝 547.20s,"첫 패킷 기준 pcap 길이 552.200s, 길이−5s = 547.200s",일치,test 끝값이 (첫 패킷 기준 마지막 패킷 시각 − 5s)와 0.01s 이내이면 첫 패킷 기준·마지막 5초 제외로 판단,05_capture_info.csv
+6 AERO 분할,dump2 시간 기준 = pcap 첫 패킷,test 끝 391.63s,"첫 패킷 기준 pcap 길이 396.629s, 길이−5s = 391.629s",일치,test 끝값이 (첫 패킷 기준 마지막 패킷 시각 − 5s)와 0.01s 이내이면 첫 패킷 기준·마지막 5초 제외로 판단,05_capture_info.csv
+6 AERO 분할,dump2 검증 끝(91.88)–테스트 시작(91.89) 공백,구간 사이 0.01s,91.88 ≤ t < 91.89 패킷 23개 (라벨 {'Normal': 23}),확인 불가,논문에 이 구간 처리 기술 없음. 개수만 보고,06_dump2_gap_91.88_91.89.csv
+6 AERO 분할,extract_aero_features.py 값 = AERO Table II,Table II 12개 값,6/6행 동일,일치,스크립트의 paper_benign/paper_attack이 Table II와 같은지 (같으면 논문에서 옮긴 값으로 보고 계산 근거로 쓰지 않음),06_third_party_script_values.csv
+6 AERO 분할,Table II 12개 값을 모두 재현하는 집계 정의,Table II 전체,"최소 오차 변형: 시간기준=first_packet, 경계=(a,b], 필터=length, test 끝=last_minus_5s → 총 절대오차 0, 정확히 맞은 칸 12/12",일치,변형 중 하나라도 12칸이 모두 같으면 일치. 길이 필터의 출처는 sallysooo/AERO data_utils.py(original)의 wirelen 규칙(7절). 이 저장소는 AERO 1저자 지도로 작성된 PyTorch 재현 코드(7절 출처),06_aero_variant_total_error.csv
+6 AERO 분할,length 필터로 Table II 12칸 재현,Table II 전체,"정확히 맞은 칸 12/12, 총 절대오차 0 (benign 차이 +0,+0,+0,+0,+0,+0; intrusion 차이 +0,+0,+0,+0,+0,+0)",일치,"첫 패킷 기준, [a,b), test 끝 = 마지막 패킷−5s, 해당 필터 적용 시 12칸 모두 같으면 일치",06_aero_split_variants.csv
+6 AERO 분할,protocol 필터로 Table II 12칸 재현,Table II 전체,"정확히 맞은 칸 6/12, 총 절대오차 5105 (benign 차이 -296,-57,-2608,-417,-62,-1665; intrusion 차이 +0,+0,+0,+0,+0,+0)",불일치,"첫 패킷 기준, [a,b), test 끝 = 마지막 패킷−5s, 해당 필터 적용 시 12칸 모두 같으면 일치",06_aero_split_variants.csv
+6 AERO 분할,dump1 길이 필터와 프로토콜 필터가 같은 패킷 집합을 고름,동일 집합,"길이 필터에만 포함 3,085개, 프로토콜 필터에만 포함 70개",불일치,두 필터의 선택 결과가 패킷 단위로 완전히 같으면 일치,06_filter_set_difference.csv
+6 AERO 분할,dump2 길이 필터와 프로토콜 필터가 같은 패킷 집합을 고름,동일 집합,"길이 필터에만 포함 2,230개, 프로토콜 필터에만 포함 50개",불일치,두 필터의 선택 결과가 패킷 단위로 완전히 같으면 일치,06_filter_set_difference.csv
+7 AERO 재현 코드,sallysooo/AERO 출처,AERO 저자 측 코드 여부,"확인됨: PyTorch re-implementation of AERO prepared in the AERO authors' lab (the original TensorFlow implementation is not public)",확인됨,"저장소 밖 근거(사용자 제공): Provenance was confirmed privately by the repository owner; personal correspondence is not included in this public release",aero_provenance.json (repro/00_dataset/)
+7 AERO 재현 코드,"original wirelen 규칙 = {60,68,82,90,434}","{60,68,82,90,434}","{60: 'UDP', 68: 'PTP', 90: 'PTP', 82: 'AVTP', 434: 'AVTP'}",일치,data_utils.py의 df.loc[wirelen ...] 규칙에서 추출한 길이 집합이 같으면 일치,08_aero_code_rules.csv
+7 AERO 재현 코드,original 규칙(라벨 특례 포함)이 남기는 패킷 = keep_length,같은 패킷 집합,두 dump 모두 패킷 단위로 동일,일치,P_I는 전부 60B라 라벨 특례가 집합을 바꾸지 않는지 확인,08_aero_protocol_assignment.csv
+7 AERO 재현 코드,original 분할 방식,"Table II 구간, 첫 패킷 기준, test 끝 = 마지막−5s","구간 인자 Table II와 동일; monotime=abstime−min=True; [a,b] 양끝 포함 query=True; test는 끝 None 후 max−5s=True; 중복 timestamp +1ms 이동·재정렬=True",일치,코드의 args와 trim 로직이 공식 분할 정의와 같은지,08_aero_code_rules.csv
+7 AERO 재현 코드,extract_aero_features.py가 이 코드의 규칙을 따름,같은 규칙,길이 집합·길이→프로토콜·P_I 특례·양끝 포함·마지막 5초 제거 모두 동일; 자체 주석에 'third-party' 언급=True; 중복 timestamp 이동 없음=True,일치,규칙 단위 비교. 코드는 복사가 아니라 재작성이므로 '이 저장소에서 왔다'는 직접 증거는 없음(주석의 public third-party implementation 언급만 있음),08_aero_code_rules.csv
+7 AERO 재현 코드,M_F 프로토콜 칸,(코드 규칙 적용 결과),"60B→orig UDP/ver2 (dropped) (50,574)",확인 불가,관찰 항목: original/ver2 규칙을 우리 파싱 결과에 적용 (두 dump 합산),08_aero_protocol_assignment.csv
+7 AERO 재현 코드,ARP 프로토콜 칸,(코드 규칙 적용 결과),"42B→orig (dropped)/ver2 (dropped) (568); 60B→orig UDP/ver2 (dropped) (1,749)",확인 불가,관찰 항목: original/ver2 규칙을 우리 파싱 결과에 적용 (두 dump 합산),08_aero_protocol_assignment.csv
+7 AERO 재현 코드,0x88f5 프로토콜 칸,(코드 규칙 적용 결과),"60B→orig UDP/ver2 (dropped) (2,116)",확인 불가,관찰 항목: original/ver2 규칙을 우리 파싱 결과에 적용 (두 dump 합산),08_aero_protocol_assignment.csv
+7 AERO 재현 코드,0x22ea 프로토콜 칸,(코드 규칙 적용 결과),"60B→orig UDP/ver2 (dropped) (1,324)",확인 불가,관찰 항목: original/ver2 규칙을 우리 파싱 결과에 적용 (두 dump 합산),08_aero_protocol_assignment.csv
+7 AERO 재현 코드,정상 gPTP Sync 프로토콜 칸,(코드 규칙 적용 결과),"60B→orig UDP/ver2 PTP (7,583)",확인 불가,관찰 항목: original/ver2 규칙을 우리 파싱 결과에 적용 (두 dump 합산),08_aero_protocol_assignment.csv
+7 AERO 재현 코드,P_I (gPTP Sync) 프로토콜 칸,(코드 규칙 적용 결과),"60B→orig PTP/ver2 PTP (90,648)",확인 불가,관찰 항목: original/ver2 규칙을 우리 파싱 결과에 적용 (두 dump 합산),08_aero_protocol_assignment.csv
+7 AERO 재현 코드,AVTP(untagged) 프로토콜 칸,(코드 규칙 적용 결과),82B→orig AVTP/ver2 AVTP (126),확인 불가,관찰 항목: original/ver2 규칙을 우리 파싱 결과에 적용 (두 dump 합산),08_aero_protocol_assignment.csv
+7 AERO 재현 코드,ver2에서 M_F가 빠지는 이유,ver2: CAM table overflow 미탐지,M_F는 IPv4 proto 0 → _is_ipv4_udp 거짓 → '' → trim_etc_protocols로 제거 (P_I만 라벨 특례로 복구),일치,ver2 규칙 적용 시 M_F 전부 (dropped)이면 README 설명과 일치,08_aero_protocol_assignment.csv
+7 AERO 재현 코드,original 프로토콜 칸의 라벨 의존,(재현 코드 특성),"정상 gPTP Sync(60B) 7,583개는 UDP, 같은 60B Sync인 P_I는 라벨 특례로 PTP → 프로토콜 특징(FG1/FG3)이 라벨에 따라 달라짐",확인 불가,관찰 항목. 이후 단계에서 이 규칙을 탐지 특징으로 쓰면 라벨 누수,08_aero_protocol_assignment.csv
+7 공식 분할,splits.assign_split + keep_length로 Table II 12칸,Table II 전체,"12/12칸 일치, 문제 0건",일치,"test_splits.py: 12칸 + 불변조건(첫·마지막 패킷 keep_length, 경계 위 패킷 없음, 중복 timestamp 이동이 split을 바꾸지 않음)",07_split_test.csv
+8 P_I 규칙,P_I 특례 위치,(코드 위치),"Modularization/src/utils/data_utils.py:173 `df.loc[df['y_desc'] == 'P_I', 'ProtocolType'] = 'PTP'`; Modularization/src/utils/data_utils_ver2.py:231 `if ydesc == 'P_I' and proto == '':`; Modularization/src/utils/data_utils_ver2.py:232 `proto = 'PTP'`; Modularization/src/utils/data_utils.py:119 `def _load_towids_dataset(cls, path_pcap, usec_unit, path_csv=None, **kwargs):`",확인 불가,관찰 항목(코드 텍스트 검색),09_pi_rule_code_trace.csv
+8 P_I 규칙,특례 결과가 FG1·FG3·test 특징 생성에 쓰이는지,(호출 흐름),"ProtocolType → FG1(data_utils.py:236), FG3(:299); test = args[2], args[5] (:570) → process_split(:505, :519, :539); eval_by_attack.py:63, :85, :122(6개 구간)",확인 불가,"관찰 항목(코드 텍스트 검색, 실행 안 함)",09_pi_rule_code_trace.csv
+8 P_I 규칙,라벨에 따라 프로토콜 판별이 달라지는 test 패킷,(계산),"88,295개 (전부 60B, 특례가 없으면 UDP) — dump1 63,890, dump2 24,405; train/val 0개",확인 불가,관찰 항목. keep_length 기준 test 구간의 P_I 패킷,09_pi_rule_effect.csv
+8 P_I 규칙,"영향받는 test 윈도우 (window 2048, stride 1)",(계산),"264,811 / 1,688,949 (15.68%); 이상 윈도우 1,107,657 중 23.91%",확인 불가,관찰 항목. 창 안에 P_I 패킷이 1개 이상이면 영향,09_pi_rule_effect.csv
+8 P_I 규칙,윈도우 정의 교차 확인: test 이상 윈도우 수,"1,107,657 (validate_test.py:80 주석)","1,107,657",일치,같은 창 정의로 계산한 test 이상 윈도우 수가 저장소 기록값과 같으면 일치,09_pi_rule_effect.csv

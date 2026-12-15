@@ -1,0 +1,421 @@
+view,run,stem,stage,benign,malicious
+V1,fix,c00,0 input (view),413862,0
+V1,fix,c00,2 split (flow files),413523,0
+V1,fix,c00,3 extract,413523,0
+V1,fix,c00,subflows/fixed12,412848,0
+V1,fix,c00,subflows/pktcap,412234,0
+V1,fix,c01,0 input (view),123898,0
+V1,fix,c01,2 split (flow files),123566,0
+V1,fix,c01,3 extract,123566,0
+V1,fix,c01,subflows/fixed12,122796,0
+V1,fix,c01,subflows/pktcap,122334,0
+V1,fix,c02,0 input (view),111941,0
+V1,fix,c02,2 split (flow files),111568,0
+V1,fix,c02,3 extract,111568,0
+V1,fix,c02,subflows/fixed12,110244,0
+V1,fix,c02,subflows/pktcap,110331,0
+V1,fix,c03,0 input (view),44300,0
+V1,fix,c03,2 split (flow files),44186,0
+V1,fix,c03,3 extract,44186,0
+V1,fix,c03,subflows/fixed12,43068,0
+V1,fix,c03,subflows/pktcap,43679,0
+V1,fix,c04,0 input (view),69494,0
+V1,fix,c04,2 split (flow files),69301,0
+V1,fix,c04,3 extract,69301,0
+V1,fix,c04,subflows/fixed12,68616,0
+V1,fix,c04,subflows/pktcap,68623,0
+V1,fix,c05,0 input (view),396709,21621
+V1,fix,c05,2 split (flow files),396362,21594
+V1,fix,c05,3 extract,396362,21594
+V1,fix,c05,subflows/fixed12,395576,21592
+V1,fix,c05,subflows/pktcap,395739,21594
+V1,fix,c06,0 input (view),405263,2006
+V1,fix,c06,2 split (flow files),404040,2002
+V1,fix,c06,3 extract,404040,2002
+V1,fix,c06,subflows/fixed12,402960,0
+V1,fix,c06,subflows/pktcap,400262,2002
+V1,fix,c07,0 input (view),223275,130686
+V1,fix,c07,2 split (flow files),222547,130665
+V1,fix,c07,3 extract,222547,130665
+V1,fix,c07,subflows/fixed12,220836,0
+V1,fix,c07,subflows/pktcap,219866,130665
+V1,fix,c08,0 input (view),25879,1709
+V1,fix,c08,2 split (flow files),25819,1709
+V1,fix,c08,3 extract,25819,1709
+V1,fix,c08,subflows/fixed12,23820,0
+V1,fix,c08,subflows/pktcap,25564,1709
+V1,fix,c09,0 input (view),115666,5
+V1,fix,c09,2 split (flow files),115238,5
+V1,fix,c09,3 extract,115238,5
+V1,fix,c09,subflows/fixed12,113856,0
+V1,fix,c09,subflows/pktcap,114192,5
+V1,fix,c10,0 input (view),368819,0
+V1,fix,c10,2 split (flow files),367787,0
+V1,fix,c10,3 extract,367787,0
+V1,fix,c10,subflows/fixed12,367164,0
+V1,fix,c10,subflows/pktcap,364898,0
+V1,fix,c11,0 input (view),418881,0
+V1,fix,c11,2 split (flow files),418545,0
+V1,fix,c11,3 extract,418545,0
+V1,fix,c11,subflows/fixed12,418032,0
+V1,fix,c11,subflows/pktcap,417778,0
+V1,fix,c12,0 input (view),229886,0
+V1,fix,c12,2 split (flow files),229231,0
+V1,fix,c12,3 extract,229231,0
+V1,fix,c12,subflows/fixed12,228600,0
+V1,fix,c12,subflows/pktcap,227534,0
+V1,fix,c13,0 input (view),164979,0
+V1,fix,c13,2 split (flow files),164922,0
+V1,fix,c13,3 extract,164922,0
+V1,fix,c13,subflows/fixed12,164244,0
+V1,fix,c13,subflows/pktcap,164791,0
+V1,fix,c14,0 input (view),44022,0
+V1,fix,c14,2 split (flow files),43840,0
+V1,fix,c14,3 extract,43840,0
+V1,fix,c14,subflows/fixed12,42840,0
+V1,fix,c14,subflows/pktcap,43380,0
+V1,fix,c15,0 input (view),447237,0
+V1,fix,c15,2 split (flow files),445958,0
+V1,fix,c15,3 extract,445958,0
+V1,fix,c15,subflows/fixed12,444936,0
+V1,fix,c15,subflows/pktcap,442735,0
+V1,fix,c16,0 input (view),107334,0
+V1,fix,c16,2 split (flow files),107128,0
+V1,fix,c16,3 extract,107128,0
+V1,fix,c16,subflows/fixed12,106572,0
+V1,fix,c16,subflows/pktcap,106744,0
+V1,fix,c17,0 input (view),1132835,0
+V1,fix,c17,2 split (flow files),1129343,0
+V1,fix,c17,3 extract,1129343,0
+V1,fix,c17,subflows/fixed12,1126764,0
+V1,fix,c17,subflows/pktcap,1118490,0
+V1,fix,c18,0 input (view),107784,0
+V1,fix,c18,2 split (flow files),107420,0
+V1,fix,c18,3 extract,107420,0
+V1,fix,c18,subflows/fixed12,106728,0
+V1,fix,c18,subflows/pktcap,107071,0
+V1,fix,c19,0 input (view),225877,0
+V1,fix,c19,2 split (flow files),225168,0
+V1,fix,c19,3 extract,225168,0
+V1,fix,c19,subflows/fixed12,224616,0
+V1,fix,c19,subflows/pktcap,223459,0
+V1,fix,c20,0 input (view),356865,0
+V1,fix,c20,2 split (flow files),355872,0
+V1,fix,c20,3 extract,355872,0
+V1,fix,c20,subflows/fixed12,354708,0
+V1,fix,c20,subflows/pktcap,352681,0
+V1,fix,c21,0 input (view),37776,0
+V1,fix,c21,2 split (flow files),37658,0
+V1,fix,c21,3 extract,37658,0
+V1,fix,c21,subflows/fixed12,36852,0
+V1,fix,c21,subflows/pktcap,37425,0
+V1,fix,c22,0 input (view),349275,10963
+V1,fix,c22,2 split (flow files),348971,10915
+V1,fix,c22,3 extract,348971,10915
+V1,fix,c22,subflows/fixed12,348239,10909
+V1,fix,c22,subflows/pktcap,348536,10915
+V1,fix,c23,0 input (view),406348,4004
+V1,fix,c23,2 split (flow files),405159,4004
+V1,fix,c23,3 extract,405159,4004
+V1,fix,c23,subflows/fixed12,404304,0
+V1,fix,c23,subflows/pktcap,402896,4004
+V1,fix,c24,0 input (view),247019,130690
+V1,fix,c24,2 split (flow files),246343,130667
+V1,fix,c24,3 extract,246343,130667
+V1,fix,c24,subflows/fixed12,245292,0
+V1,fix,c24,subflows/pktcap,243906,130667
+V1,fix,c25,0 input (view),41399,1700
+V1,fix,c25,2 split (flow files),41293,1700
+V1,fix,c25,3 extract,41293,1700
+V1,fix,c25,subflows/fixed12,40200,0
+V1,fix,c25,subflows/pktcap,41015,1700
+V1,fix,c26,0 input (view),309589,195815
+V1,fix,c26,2 split (flow files),308745,195813
+V1,fix,c26,3 extract,308745,195813
+V1,fix,c26,subflows/fixed12,306540,0
+V1,fix,c26,subflows/pktcap,306306,195813
+V1,fix,c27,0 input (view),43530,1727
+V1,fix,c27,2 split (flow files),43398,1709
+V1,fix,c27,3 extract,43398,1709
+V1,fix,c27,subflows/fixed12,42456,0
+V1,fix,c27,subflows/pktcap,42979,1709
+V2,fix,c00,0 input (view),422218,0
+V2,fix,c00,2 split (flow files),413523,0
+V2,fix,c00,3 extract,413523,0
+V2,fix,c00,subflows/fixed1,413523,0
+V2,fix,c00,subflows/fixed12,412848,0
+V2,fix,c00,subflows/pktcap,412234,0
+V2,fix,c01,0 input (view),132265,0
+V2,fix,c01,2 split (flow files),123566,0
+V2,fix,c01,3 extract,123566,0
+V2,fix,c01,subflows/fixed1,123566,0
+V2,fix,c01,subflows/fixed12,122796,0
+V2,fix,c01,subflows/pktcap,122334,0
+V2,fix,c02,0 input (view),157571,0
+V2,fix,c02,2 split (flow files),148707,0
+V2,fix,c02,3 extract,148707,0
+V2,fix,c02,subflows/fixed1,148707,0
+V2,fix,c02,subflows/fixed12,147336,0
+V2,fix,c02,subflows/pktcap,146621,0
+V2,fix,c03,0 input (view),47474,0
+V2,fix,c03,2 split (flow files),44186,0
+V2,fix,c03,3 extract,44186,0
+V2,fix,c03,subflows/fixed1,44186,0
+V2,fix,c03,subflows/fixed12,43068,0
+V2,fix,c03,subflows/pktcap,43679,0
+V2,fix,c04,0 input (view),74603,0
+V2,fix,c04,2 split (flow files),69301,0
+V2,fix,c04,3 extract,69301,0
+V2,fix,c04,subflows/fixed1,69301,0
+V2,fix,c04,subflows/fixed12,68616,0
+V2,fix,c04,subflows/pktcap,68623,0
+V2,fix,c05,0 input (view),435988,21621
+V2,fix,c05,2 split (flow files),426890,21594
+V2,fix,c05,3 extract,426890,21594
+V2,fix,c05,subflows/fixed1,426890,21594
+V2,fix,c05,subflows/fixed12,426092,21592
+V2,fix,c05,subflows/pktcap,426198,21594
+V2,fix,c06,0 input (view),436943,2006
+V2,fix,c06,2 split (flow files),404125,2002
+V2,fix,c06,3 extract,404125,2002
+V2,fix,c06,subflows/fixed1,404125,2002
+V2,fix,c06,subflows/fixed12,403068,0
+V2,fix,c06,subflows/pktcap,400347,2002
+V2,fix,c07,0 input (view),239123,130686
+V2,fix,c07,2 split (flow files),222954,130665
+V2,fix,c07,3 extract,222954,130665
+V2,fix,c07,subflows/fixed1,222954,130665
+V2,fix,c07,subflows/fixed12,220836,0
+V2,fix,c07,subflows/pktcap,220273,130665
+V2,fix,c08,0 input (view),27670,1709
+V2,fix,c08,2 split (flow files),25820,1709
+V2,fix,c08,3 extract,25820,1709
+V2,fix,c08,subflows/fixed1,25820,1709
+V2,fix,c08,subflows/fixed12,23820,0
+V2,fix,c08,subflows/pktcap,25565,1709
+V2,fix,c09,0 input (view),124855,5
+V2,fix,c09,2 split (flow files),115406,5
+V2,fix,c09,3 extract,115406,5
+V2,fix,c09,subflows/fixed1,115406,5
+V2,fix,c09,subflows/fixed12,113964,0
+V2,fix,c09,subflows/pktcap,114360,5
+V2,fix,c10,0 input (view),393892,0
+V2,fix,c10,2 split (flow files),367787,0
+V2,fix,c10,3 extract,367787,0
+V2,fix,c10,subflows/fixed1,367787,0
+V2,fix,c10,subflows/fixed12,367164,0
+V2,fix,c10,subflows/pktcap,364898,0
+V2,fix,c11,0 input (view),427249,0
+V2,fix,c11,2 split (flow files),418546,0
+V2,fix,c11,3 extract,418546,0
+V2,fix,c11,subflows/fixed1,418546,0
+V2,fix,c11,subflows/fixed12,418032,0
+V2,fix,c11,subflows/pktcap,417779,0
+V2,fix,c12,0 input (view),246607,0
+V2,fix,c12,2 split (flow files),229231,0
+V2,fix,c12,3 extract,229231,0
+V2,fix,c12,subflows/fixed1,229231,0
+V2,fix,c12,subflows/fixed12,228600,0
+V2,fix,c12,subflows/pktcap,227534,0
+V2,fix,c13,0 input (view),259993,0
+V2,fix,c13,2 split (flow files),234270,0
+V2,fix,c13,3 extract,234270,0
+V2,fix,c13,subflows/fixed1,234270,0
+V2,fix,c13,subflows/fixed12,233448,0
+V2,fix,c13,subflows/pktcap,233518,0
+V2,fix,c14,0 input (view),63153,0
+V2,fix,c14,2 split (flow files),57662,0
+V2,fix,c14,3 extract,57662,0
+V2,fix,c14,subflows/fixed1,57662,0
+V2,fix,c14,subflows/fixed12,56556,0
+V2,fix,c14,subflows/pktcap,56911,0
+V2,fix,c15,0 input (view),479013,0
+V2,fix,c15,2 split (flow files),445959,0
+V2,fix,c15,3 extract,445959,0
+V2,fix,c15,subflows/fixed1,445959,0
+V2,fix,c15,subflows/fixed12,444936,0
+V2,fix,c15,subflows/pktcap,442736,0
+V2,fix,c16,0 input (view),165765,0
+V2,fix,c16,2 split (flow files),150664,0
+V2,fix,c16,3 extract,150664,0
+V2,fix,c16,subflows/fixed1,150664,0
+V2,fix,c16,subflows/fixed12,150060,0
+V2,fix,c16,subflows/pktcap,149862,0
+V2,fix,c17,0 input (view),1321702,0
+V2,fix,c17,2 split (flow files),1198821,0
+V2,fix,c17,3 extract,1198821,0
+V2,fix,c17,subflows/fixed1,1198821,0
+V2,fix,c17,subflows/fixed12,1196088,0
+V2,fix,c17,subflows/pktcap,1187430,0
+V2,fix,c18,0 input (view),166642,0
+V2,fix,c18,2 split (flow files),150488,0
+V2,fix,c18,3 extract,150488,0
+V2,fix,c18,subflows/fixed1,150488,0
+V2,fix,c18,subflows/fixed12,149616,0
+V2,fix,c18,subflows/pktcap,149743,0
+V2,fix,c19,0 input (view),242586,0
+V2,fix,c19,2 split (flow files),225168,0
+V2,fix,c19,3 extract,225168,0
+V2,fix,c19,subflows/fixed1,225168,0
+V2,fix,c19,subflows/fixed12,224616,0
+V2,fix,c19,subflows/pktcap,223459,0
+V2,fix,c20,0 input (view),382906,0
+V2,fix,c20,2 split (flow files),355872,0
+V2,fix,c20,3 extract,355872,0
+V2,fix,c20,subflows/fixed1,355872,0
+V2,fix,c20,subflows/fixed12,354708,0
+V2,fix,c20,subflows/pktcap,352681,0
+V2,fix,c21,0 input (view),40510,0
+V2,fix,c21,2 split (flow files),37658,0
+V2,fix,c21,3 extract,37658,0
+V2,fix,c21,subflows/fixed1,37658,0
+V2,fix,c21,subflows/fixed12,36852,0
+V2,fix,c21,subflows/pktcap,37425,0
+V2,fix,c22,0 input (view),412492,10963
+V2,fix,c22,2 split (flow files),403164,10915
+V2,fix,c22,3 extract,403164,10915
+V2,fix,c22,subflows/fixed1,403164,10915
+V2,fix,c22,subflows/fixed12,402419,10909
+V2,fix,c22,subflows/pktcap,402641,10915
+V2,fix,c23,0 input (view),437839,4004
+V2,fix,c23,2 split (flow files),405159,4004
+V2,fix,c23,3 extract,405159,4004
+V2,fix,c23,subflows/fixed1,405159,4004
+V2,fix,c23,subflows/fixed12,404304,0
+V2,fix,c23,subflows/pktcap,402896,4004
+V2,fix,c24,0 input (view),264572,130690
+V2,fix,c24,2 split (flow files),246756,130667
+V2,fix,c24,3 extract,246756,130667
+V2,fix,c24,subflows/fixed1,246756,130667
+V2,fix,c24,subflows/fixed12,245304,0
+V2,fix,c24,subflows/pktcap,244319,130667
+V2,fix,c25,0 input (view),44271,1700
+V2,fix,c25,2 split (flow files),41294,1700
+V2,fix,c25,3 extract,41294,1700
+V2,fix,c25,subflows/fixed1,41294,1700
+V2,fix,c25,subflows/fixed12,40200,0
+V2,fix,c25,subflows/pktcap,41016,1700
+V2,fix,c26,0 input (view),331677,195815
+V2,fix,c26,2 split (flow files),309230,195813
+V2,fix,c26,3 extract,309230,195813
+V2,fix,c26,subflows/fixed1,309230,195813
+V2,fix,c26,subflows/fixed12,306540,0
+V2,fix,c26,subflows/pktcap,306791,195813
+V2,fix,c27,0 input (view),47168,1727
+V2,fix,c27,2 split (flow files),43777,1709
+V2,fix,c27,3 extract,43777,1709
+V2,fix,c27,subflows/fixed1,43777,1709
+V2,fix,c27,subflows/fixed12,42492,0
+V2,fix,c27,subflows/pktcap,43358,1709
+V2,orig,c00,0 input (view),422218,0
+V2,orig,c00,2 split (flow files),413523,0
+V2,orig,c00,3 extract,413523,0
+V2,orig,c00,subflows/pktcap,412234,0
+V2,orig,c01,0 input (view),132265,0
+V2,orig,c01,2 split (flow files),123566,0
+V2,orig,c01,3 extract,123566,0
+V2,orig,c01,subflows/pktcap,122334,0
+V2,orig,c02,0 input (view),157571,0
+V2,orig,c02,2 split (flow files),148707,0
+V2,orig,c02,3 extract,148707,0
+V2,orig,c02,subflows/pktcap,146621,0
+V2,orig,c03,0 input (view),47474,0
+V2,orig,c03,2 split (flow files),44186,0
+V2,orig,c03,3 extract,44186,0
+V2,orig,c03,subflows/pktcap,43679,0
+V2,orig,c04,0 input (view),74603,0
+V2,orig,c04,2 split (flow files),69301,0
+V2,orig,c04,3 extract,69301,0
+V2,orig,c04,subflows/pktcap,68623,0
+V2,orig,c05,0 input (view),435988,21621
+V2,orig,c05,2 split (flow files),426890,21594
+V2,orig,c05,3 extract,426890,21594
+V2,orig,c05,subflows/pktcap,426198,21594
+V2,orig,c06,0 input (view),436943,2006
+V2,orig,c06,2 split (flow files),404087,2002
+V2,orig,c06,3 extract,404087,2002
+V2,orig,c06,subflows/pktcap,400309,2002
+V2,orig,c07,0 input (view),239123,130686
+V2,orig,c07,2 split (flow files),38702,484
+V2,orig,c07,3 extract,38702,484
+V2,orig,c07,subflows/pktcap,37831,484
+V2,orig,c08,0 input (view),27670,1709
+V2,orig,c08,2 split (flow files),7800,220
+V2,orig,c08,3 extract,7800,220
+V2,orig,c08,subflows/pktcap,7676,220
+V2,orig,c09,0 input (view),124855,5
+V2,orig,c09,2 split (flow files),115406,5
+V2,orig,c09,3 extract,115406,5
+V2,orig,c09,subflows/pktcap,114360,5
+V2,orig,c10,0 input (view),393892,0
+V2,orig,c10,2 split (flow files),367787,0
+V2,orig,c10,3 extract,367787,0
+V2,orig,c10,subflows/pktcap,364898,0
+V2,orig,c11,0 input (view),427249,0
+V2,orig,c11,2 split (flow files),418546,0
+V2,orig,c11,3 extract,418546,0
+V2,orig,c11,subflows/pktcap,417779,0
+V2,orig,c12,0 input (view),246607,0
+V2,orig,c12,2 split (flow files),229231,0
+V2,orig,c12,3 extract,229231,0
+V2,orig,c12,subflows/pktcap,227534,0
+V2,orig,c13,0 input (view),259993,0
+V2,orig,c13,2 split (flow files),234270,0
+V2,orig,c13,3 extract,234270,0
+V2,orig,c13,subflows/pktcap,233518,0
+V2,orig,c14,0 input (view),63153,0
+V2,orig,c14,2 split (flow files),57662,0
+V2,orig,c14,3 extract,57662,0
+V2,orig,c14,subflows/pktcap,56911,0
+V2,orig,c15,0 input (view),479013,0
+V2,orig,c15,2 split (flow files),445959,0
+V2,orig,c15,3 extract,445959,0
+V2,orig,c15,subflows/pktcap,442736,0
+V2,orig,c16,0 input (view),165765,0
+V2,orig,c16,2 split (flow files),150664,0
+V2,orig,c16,3 extract,150664,0
+V2,orig,c16,subflows/pktcap,149862,0
+V2,orig,c17,0 input (view),1321702,0
+V2,orig,c17,2 split (flow files),1121979,0
+V2,orig,c17,3 extract,1121979,0
+V2,orig,c17,subflows/pktcap,1111030,0
+V2,orig,c18,0 input (view),166642,0
+V2,orig,c18,2 split (flow files),150488,0
+V2,orig,c18,3 extract,150488,0
+V2,orig,c18,subflows/pktcap,149743,0
+V2,orig,c19,0 input (view),242586,0
+V2,orig,c19,2 split (flow files),225168,0
+V2,orig,c19,3 extract,225168,0
+V2,orig,c19,subflows/pktcap,223459,0
+V2,orig,c20,0 input (view),382906,0
+V2,orig,c20,2 split (flow files),355872,0
+V2,orig,c20,3 extract,355872,0
+V2,orig,c20,subflows/pktcap,352681,0
+V2,orig,c21,0 input (view),40510,0
+V2,orig,c21,2 split (flow files),37658,0
+V2,orig,c21,3 extract,37658,0
+V2,orig,c21,subflows/pktcap,37425,0
+V2,orig,c22,0 input (view),412492,10963
+V2,orig,c22,2 split (flow files),403164,10915
+V2,orig,c22,3 extract,403164,10915
+V2,orig,c22,subflows/pktcap,402641,10915
+V2,orig,c23,0 input (view),437839,4004
+V2,orig,c23,2 split (flow files),405159,4004
+V2,orig,c23,3 extract,405159,4004
+V2,orig,c23,subflows/pktcap,402896,4004
+V2,orig,c24,0 input (view),264572,130690
+V2,orig,c24,2 split (flow files),32609,315
+V2,orig,c24,3 extract,32609,315
+V2,orig,c24,subflows/pktcap,32095,315
+V2,orig,c25,0 input (view),44271,1700
+V2,orig,c25,2 split (flow files),23581,755
+V2,orig,c25,3 extract,23581,755
+V2,orig,c25,subflows/pktcap,23375,755
+V2,orig,c26,0 input (view),331677,195815
+V2,orig,c26,2 split (flow files),21447,3272
+V2,orig,c26,3 extract,21447,3272
+V2,orig,c26,subflows/pktcap,21268,3272
+V2,orig,c27,0 input (view),47168,1727
+V2,orig,c27,2 split (flow files),33537,215
+V2,orig,c27,3 extract,33537,215
+V2,orig,c27,subflows/pktcap,33185,215

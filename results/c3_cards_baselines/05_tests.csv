@@ -1,0 +1,18 @@
+check,expected,got,ok
+fields: traces / count mismatch / h_frame mismatch,"(46, 0, 0)","(46, 0, 0)",True
+whitelist: rule input columns,"['dport', 'dst_mac', 'h_frame', 'inner_type', 'ip_dst', 'ip_proto', 'ip_src', 'ip_ttl', 'ip_ver', 'l4_payload_len', 'n_vlan', 'obs_idx', 'pl_hash', 'rtp_pt', 'rtp_seq', 'rtp_ssrc', 'rtp_ts', 'rtp_v2', 'sport', 'src_mac', 'tcp_flags', 'tcp_opts', 'tcp_window', 'ts_ns', 'vlan_id', 'vlan_pcp', 'wirelen']","['dport', 'dst_mac', 'h_frame', 'inner_type', 'ip_dst', 'ip_proto', 'ip_src', 'ip_ttl', 'ip_ver', 'l4_payload_len', 'n_vlan', 'obs_idx', 'pl_hash', 'rtp_pt', 'rtp_seq', 'rtp_ssrc', 'rtp_ts', 'rtp_v2', 'sport', 'src_mac', 'tcp_flags', 'tcp_opts', 'tcp_window', 'ts_ns', 'vlan_id', 'vlan_pcp', 'wirelen']",True
+whitelist: overlap with excluded columns,[],[],True
+bookkeeping: rule values changed after permuting bk_* columns,0,0,True
+"causality: rule values changed in the first 14,689 rows after truncation",0,0,True
+"parser: TCP / RTP packets compared, mismatches","(>0, >0, 0)","(1170, 36360, 0)",True
+"windows: at-most-10 windows on flows of 3 / 10 / 12 rows (count, sets equal)","(5, True)","(5, True)",True
+windows: exactly-10 (previous) windows on the same flows,4,4,True
+split: P1 val traces,2,2,True
+split: attack or CAN-category traces in P1 train/val,0,0,True
+split: eval a / b / other_fp / attack_extra traces,"(10, 5, 18, 6)","(10, 5, 18, 6)",True
+thresholds: rows with val FPR > alpha,0,0,True
+rows: score rows per view,"{'V2': 14645733, 'V1': 13462637, 'V2_noimp': 14645049}","{'V2': 14645733, 'V1': 13462637, 'V2_noimp': 14645049}",True
+thresholds: V2 packet val units = P1 val benign rows,[413249],[413249],True
+thresholds: V1 packet val units = P1 val benign rows,[337670],[337670],True
+thresholds: V2_noimp packet val units = P1 val benign rows,[413219],[413219],True
+dev: dev traces / dev traces with an SSRC not seen in P1 train,"(>0, >0)","(7, 5)",True

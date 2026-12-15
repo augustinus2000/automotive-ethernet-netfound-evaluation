@@ -1,0 +1,14 @@
+{
+  "dump1": {
+    "stage3_stderr": "",
+    "stage4_default_label_stdout_errors": [],
+    "stage4_default_nolabel_stdout_errors": [],
+    "stage4_larger_label_stdout_errors": []
+  },
+  "dump2": {
+    "stage3_stderr": "",
+    "stage4_default_label_stdout_errors": [],
+    "stage4_default_nolabel_stdout_errors": [],
+    "stage4_larger_label_stdout_errors": []
+  }
+}

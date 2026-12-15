@@ -1,0 +1,13 @@
+view,run,method,check,ok,detail
+V2,fix,pktcap,n_packets (arrow counts) == mapped packets,True,"rows 709,678"
+V2,fix,pktcap,every row lies in exactly one role (trace-level split),True,
+V2,fix,fixed12,n_packets (arrow counts) == mapped packets,True,"rows 609,740"
+V2,fix,fixed12,every row lies in exactly one role (trace-level split),True,
+V2,fix,fixed1,n_packets (arrow counts) == mapped packets,True,"rows 7,816,767"
+V2,fix,fixed1,every row lies in exactly one role (trace-level split),True,
+V1,fix,pktcap,n_packets (arrow counts) == mapped packets,True,"rows 700,023"
+V1,fix,pktcap,every row lies in exactly one role (trace-level split),True,
+V1,fix,fixed12,n_packets (arrow counts) == mapped packets,True,"rows 579,684"
+V1,fix,fixed12,every row lies in exactly one role (trace-level split),True,
+V2,orig,pktcap,n_packets (arrow counts) == mapped packets,True,"rows 223,878"
+V2,orig,pktcap,every row lies in exactly one role (trace-level split),True,

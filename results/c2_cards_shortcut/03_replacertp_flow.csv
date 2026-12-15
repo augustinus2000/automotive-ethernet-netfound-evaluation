@@ -1,0 +1,9 @@
+view,flow_packets,iface,direction,paired,malicious,packets
+V2,333294,2,Tx,False,True,21568
+V2,333294,2,Tx,True,False,130670
+V2,333294,6,Rx,False,False,1
+V2,333294,6,Tx,True,False,152233
+V2,333294,8,Rx,False,False,28822
+V1,304471,2,Tx,False,True,21568
+V1,304471,2,Tx,True,False,130670
+V1,304471,6,Tx,True,False,152233

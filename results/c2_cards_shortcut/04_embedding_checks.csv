@@ -1,0 +1,10 @@
+view,run,method,check,ok,detail
+TOW-IDS,step 2,pktcap,"driver reproduces step 2 emb_masked (first 4,096 rows, dump2)",True,"cos min 1.000000, median 1.000000"
+V2,fix,pktcap,embedding rows = arrow rows = table rows (ids re-read),True,"rows 709,678"
+V2,fix,fixed12,embedding rows = arrow rows = table rows (ids re-read),True,"rows 609,740"
+V2,fix,fixed1,"dedup: 4,096 sampled rows have exactly the model columns of their unique row",True,"rows 7,816,767, unique 2,325,279, mismatched 0"
+V2,fix,fixed1,"dedup: unique embedding vs the same rows embedded directly, cos >= 0.9999 (bf16 padding noise)",True,"cos min 0.999976, median 0.999994; noise floor (same rows, batches grouped by protocol) cos min 0.999976, median 0.999994"
+V2,fix,fixed1,embedding rows = arrow rows = table rows (ids re-read),True,"rows 7,816,767"
+V1,fix,pktcap,embedding rows = arrow rows = table rows (ids re-read),True,"rows 700,023"
+V1,fix,fixed12,embedding rows = arrow rows = table rows (ids re-read),True,"rows 579,684"
+V2,orig,pktcap,embedding rows = arrow rows = table rows (ids re-read),True,"rows 223,878"

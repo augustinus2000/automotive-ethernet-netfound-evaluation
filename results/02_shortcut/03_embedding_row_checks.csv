@@ -1,0 +1,5 @@
+dump,method,rows,ids_match_arrow_and_labels
+dump1,pktcap,57830,True
+dump1,fixed12,67113,True
+dump2,pktcap,39186,True
+dump2,fixed12,45121,True

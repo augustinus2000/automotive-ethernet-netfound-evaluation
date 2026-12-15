@@ -1,0 +1,10 @@
+{
+  "_note": "Provenance of https://github.com/sallysooo/AERO. Personal details are withheld in this public release.",
+  "status": "확인됨",
+  "statement": "PyTorch re-implementation of AERO prepared in the AERO authors' lab (the original TensorFlow implementation is not public)",
+  "evidence": [
+    "Provenance was confirmed privately by the repository owner; personal correspondence is not included in this public release"
+  ],
+  "provided_by": "user (repository owner of this project)",
+  "independently_verified_by_script": false
+}

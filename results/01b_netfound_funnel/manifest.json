@@ -1,0 +1,1264 @@
+{
+  "generated_at": "2026-10-15T13:29:23",
+  "scope": "netFound original preprocessing stages 1-4 (filter, split, extract, tokenize)",
+  "project_git_head_at_run": "fec3c0472be56e7e1f3171fb449985caa1ef1737",
+  "inputs": {
+    "data/derived/01_coverage/dump1_netfound_1_filter.pcap": {
+      "bytes": 61240278,
+      "sha256": "7a383ef328410a26ec9859c0f0bd329e259b6220f33e6755cfa65d1db1e922b2"
+    },
+    "data/derived/01_coverage/dump1_netfound_1_filter_kept_packet_idx.npy": {
+      "bytes": 6444352,
+      "sha256": "1d547760b2db8db6c95fe10a54b1559afc00bc982784b6d54f8548774730af5d"
+    },
+    "data/derived/01_coverage/dump2_netfound_1_filter.pcap": {
+      "bytes": 41178052,
+      "sha256": "1b0564d00d6cd82bc29f7b13dccc62f763a92738208270402f6a9de74d367879"
+    },
+    "data/derived/01_coverage/dump2_netfound_1_filter_kept_packet_idx.npy": {
+      "bytes": 4333120,
+      "sha256": "adfe8a53a020294638965bcc6d67a2f1795530d9bba8181ffc5f0c728306d8ef"
+    }
+  },
+  "split_function": {
+    "path": "repro/00_dataset/splits.py",
+    "sha256": "ae51fae998813b394b9894d5bc5219189023443d7377d35ac791efb3b27373e2"
+  },
+  "scripts": {
+    "pre_process_src/2_pcap_splitting.sh": "e9528d3a95ffc4521427525ca9ff9f6ef32e6b6a06cd47b1c9177e773bbc27f1",
+    "pre_process_src/3_extract_fields.sh": "0e47df07dcbf70868bee0c9fe7cc2505c8230edb1839afa90bb75baddf0b1fec",
+    "pre_process_src/3_field_extraction": "a22afee252d4b18676646db290a98b6d4de4eb3c30caeda07575a41c2de7a825",
+    "pre_process_src/Tokenize.py": "38efa99a9544a9f00a819bc7442266d499de14bbac1f55ee904f396a05961712",
+    "configs/DefaultConfigNoTCPOptions.json": "5e0c29e68b2f52ff2388b940bd1cd91a5a073e62d28abda8f99c560d7e73ef31",
+    "pre_process_src/packets_processing_src/3_field_extraction/3_field_extraction.cpp": "e2c0c73657d98d213bc7be1014c410a2f19363689608989579c0eebc2bd9a16f",
+    "/usr/local/pcapplusplus/bin/PcapSplitter": "b0c263a30bb44408c36dd98644f788bd191f336d3a5ca10772a1a02779e3fa8d"
+  },
+  "variants": {
+    "default": {
+      "flow_size_limit": 12,
+      "burst_size_limit": 6,
+      "burst_split_border": 10000000
+    },
+    "larger": {
+      "flow_size_limit": 64,
+      "burst_size_limit": 8,
+      "burst_split_border": 10000000
+    }
+  },
+  "variant_note": {
+    "larger": "inferred from existing output data/tow_test_larger; no execution command recorded"
+  },
+  "intermediate_files_count": 302,
+  "intermediate_files": {
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_0-0-0-0_68-255-255-255-255_67.pcap.17": {
+      "bytes": 2721,
+      "sha256": "0f13689e6d742c7e749b104681fbb4bf3548296d75b610e85950f630337bf48c"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_34691-192-168-10-3_60027.pcap.17": {
+      "bytes": 147561,
+      "sha256": "71d35ef18623a7f84b7e7b9304bc338ac20822f510ee0e68dc18d50f724978f3"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_36758-192-168-10-3_60020.pcap.17": {
+      "bytes": 1474961,
+      "sha256": "61571495a79470e8088d11b74eebfca3a9f645ed2acfa0b4e08a277683812041"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_36980-192-168-10-3_60009.pcap.17": {
+      "bytes": 737281,
+      "sha256": "45e43ccd5fc4b294db66aadd0ad922b41316629f8520f46233d03445f8a17586"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_38163-192-168-10-3_60024.pcap.17": {
+      "bytes": 14761,
+      "sha256": "a16461694482bccf882a0912d2de15f0617984024ce2aaa3c20b2c6c6d01cd63"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_40487-192-168-10-3_60025.pcap.17": {
+      "bytes": 14761,
+      "sha256": "90fed1c2b96706fa164b6ba3c27d63ef2347cf4334360b4885670b4a2f5cc5a6"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_41480-192-168-10-3_60000.pcap.17": {
+      "bytes": 3418641,
+      "sha256": "5604ba7f1054272705da31379c31e949b317f8a21e355e17335207f86cf7d0ed"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_42238-192-168-10-3_60022.pcap.17": {
+      "bytes": 737601,
+      "sha256": "f46a71e25a546bf2107ce4b1c7ea40059b4b6f0e0b77d25a336a6ecae64418c8"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_42387-192-168-10-3_60023.pcap.17": {
+      "bytes": 1476281,
+      "sha256": "af2bc128cc90387bb87f701e48eb166f46440811ac9efbff52264eed55caae70"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_45633-192-168-10-3_60015.pcap.17": {
+      "bytes": 1475921,
+      "sha256": "8af5bbdc0a35b36b473f8afa78e72eace33453808da10e17bf99ccc02a751935"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_46226-192-168-10-3_60010.pcap.17": {
+      "bytes": 1476001,
+      "sha256": "47565806e25b0096404a514da5cd5e5086ff6a69e37542f6299e771174696319"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_47443-192-168-10-3_60011.pcap.17": {
+      "bytes": 1476201,
+      "sha256": "a78fc3d62fc31123d418498921fb2eb87cc3bc1960ab68303193c04dc40b90ba"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_47727-192-168-10-3_60026.pcap.17": {
+      "bytes": 295041,
+      "sha256": "b37cabe4cd5aaaeeeb720ce2854c31ae9909999f39d9f9fd590e9316f5afbc98"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_48944-192-168-10-3_60007.pcap.17": {
+      "bytes": 1474921,
+      "sha256": "10cc7e29923ef453dd8603331e4473bde3630f1724d6d76d7e3bdf5532b8c6cb"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_49177-192-168-10-3_60001.pcap.17": {
+      "bytes": 1475001,
+      "sha256": "0b9102f2f90df741e8e6338b4bf6d32d0fb8c555ef83011e19484ccb3ea34a14"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_50044-192-168-10-3_60019.pcap.17": {
+      "bytes": 1475201,
+      "sha256": "d2edd371f1938a60ecba6355d9be502ae59e427fa3da59f6aef255f347cf1f30"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_50889-192-168-10-3_60004.pcap.17": {
+      "bytes": 1475001,
+      "sha256": "26106ac2d9e52d42aad94c026342a1e832f934601e42d52235ae59ac65e9efed"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_51000-192-168-10-3_60006.pcap.17": {
+      "bytes": 1475041,
+      "sha256": "6a82b227b45b167da233f407861de412d4910961cba591fac8956497342e2d48"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_51504-192-168-10-3_60014.pcap.17": {
+      "bytes": 1476121,
+      "sha256": "48c1900b6888b4bb76d3ae0f1dc943d132b1a19821b8ec1e4816648dbba3b144"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_52314-192-168-10-3_60013.pcap.17": {
+      "bytes": 1476561,
+      "sha256": "3cf71bb3153009371500de7f132e6598a6965c97536af41fe94a3604edb025df"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_52444-192-168-10-3_60002.pcap.17": {
+      "bytes": 147641,
+      "sha256": "fb9d630732cafcef14dcac78f34cda71e8b1f4ac8449162fb48a02af0dd71d7e"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_54871-192-168-10-3_60021.pcap.17": {
+      "bytes": 737241,
+      "sha256": "7616baad5bd601d2094ae621411b610c29de062596ed0cb0d490895299da1989"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_57206-192-168-10-3_60017.pcap.17": {
+      "bytes": 1475241,
+      "sha256": "f52f43399436e765e2ff6a2f19c21b56b304ad3eb51022ec8c9994e210cb89a1"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_59889-192-168-10-3_60016.pcap.17": {
+      "bytes": 1475361,
+      "sha256": "77884668aff3cd69fb08c884b57a6ec5852cc480913fe5b3f7da6cc85d768539"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_59969-192-168-10-3_60012.pcap.17": {
+      "bytes": 1474161,
+      "sha256": "178e65a96eafca72c2587ced1f6dd98d50eca6a924990414cd6fda62ad24a182"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_60774-192-168-10-3_60018.pcap.17": {
+      "bytes": 737561,
+      "sha256": "7ff6d649b2c6e2f8104eadddfae611f8f58e785c04cbdf2446c8d47c9032655d"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_60836-192-168-10-3_60003.pcap.17": {
+      "bytes": 147641,
+      "sha256": "67284ddc47469ac03d7ba259c4c8fbaf045e1cd50855f380184902f0c8e1dd74"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_60836-192-168-10-3_60008.pcap.17": {
+      "bytes": 1476001,
+      "sha256": "1038975b5fbd4065b70d94a5512d1bd2d789e55e5775b62e8b636379e4b3ce77"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-2_60959-192-168-10-3_60005.pcap.17": {
+      "bytes": 1474641,
+      "sha256": "452c27602cfde43c14086a3cac6ff8e654b42a30d77cde9842c2701fcdf3de69"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_192-168-10-3_5353-224-0-0-251_5353.pcap.17": {
+      "bytes": 41,
+      "sha256": "a5ae9604dfe54d8a2725e3c8c4cb76cb5a67c40b9b2ee909c28249ebd8514006"
+    },
+    "data/derived/01b_netfound_funnel/dump1/extracted/tow_training/tow_training-connection-udp_fe80--dea6-32ff-fe5e-4847_5353-ff02--fb_5353.pcap.17": {
+      "bytes": 41,
+      "sha256": "a211a10056c429d81a3ba83b6e4a804851707457665a9c656bf86d4f77799961"
+    },
+    "data/derived/01b_netfound_funnel/dump1/filtered/tow_training.pcap": {
+      "bytes": 61240278,
+      "sha256": "7a383ef328410a26ec9859c0f0bd329e259b6220f33e6755cfa65d1db1e922b2"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.0.arrow": {
+      "bytes": 2312,
+      "sha256": "03ae55d05c9b8a2fc0d5ce7d7a1bf40c809448aa60f22dcc75ecd622ceaa205e"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.1.arrow": {
+      "bytes": 2312,
+      "sha256": "723f34343642f9954f0bdb0def46efd8c043c81df52c17f62d44a9550fd4391a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.10.arrow": {
+      "bytes": 2312,
+      "sha256": "f2da0d2f0d0923a0515bac1bfbabd6b3848ddde737421dda64a8892bfbc6388c"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.11.arrow": {
+      "bytes": 2312,
+      "sha256": "0f35b2f766203894218a8148412059d5f27b4b8d7b135f3e747f733082a1ad9a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.12.arrow": {
+      "bytes": 2312,
+      "sha256": "97374915d4b37ba5c49b31b2fff6d11526cbd591322ef6d47df5535d66720799"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.13.arrow": {
+      "bytes": 2312,
+      "sha256": "ebf0a85d6baf3d2c35fb53e78e5017f643b16c788387925682c827129a86916c"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.14.arrow": {
+      "bytes": 2312,
+      "sha256": "5355bccdcef8a1a1476069d4ef91055f93057cfcacc9b37b436109a3faf50790"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.15.arrow": {
+      "bytes": 2312,
+      "sha256": "a9fa7dd3f0f1c427e61c7768c6637e9712cff84717dd29b6983e065f1e659a73"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.16.arrow": {
+      "bytes": 2312,
+      "sha256": "62ca3fec9ba0c4c0598144a28a7e11bbd7b6b23d82174a15110cb3c0cc60106d"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.17.arrow": {
+      "bytes": 2312,
+      "sha256": "9dedb6570583773f524720d4a02a2aa15500b4d39ca0971b416c1fff416be9e1"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.18.arrow": {
+      "bytes": 2312,
+      "sha256": "edd22c0ec73662ac3cdc17bd78fe332cc326ed435fea75fd0ea4c6e09d13f313"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.19.arrow": {
+      "bytes": 2312,
+      "sha256": "4d2f2b1ac91594d3dfec10d44cd31990bf6ba1315b9b74503bbf73150e7fd10f"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.2.arrow": {
+      "bytes": 2312,
+      "sha256": "75893ea386fd8813522d6df66f36fa1e0babf42324684cde83d4e71b076464a7"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.20.arrow": {
+      "bytes": 2312,
+      "sha256": "7370b134ff720d61bf18bcc303760d2eb595dcfec3206d8af255bbf808f88462"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.21.arrow": {
+      "bytes": 2312,
+      "sha256": "3b051154e3664dba8aee4831c6d24e49276d06261cfb7b83916b213801753dde"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.22.arrow": {
+      "bytes": 2312,
+      "sha256": "384e0e50c20de05d375e6f317cef27d73802abb5304f5870d87adf26c0a1c4fc"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.23.arrow": {
+      "bytes": 2312,
+      "sha256": "2ee97ba83b1a37888c792fa5036d9fab5e8cda3533f4cd2465652c7db52dbeaa"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.24.arrow": {
+      "bytes": 2312,
+      "sha256": "0bc0bb0bb04d5cd986d8ea7029dd10872d18b12a6b3a9e2fccf664bb19770eaa"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.25.arrow": {
+      "bytes": 2312,
+      "sha256": "2ac2b30cec0de09b134cfb9dae9d46889c66c33cfe03e8d17d836548c531c9d3"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.26.arrow": {
+      "bytes": 2312,
+      "sha256": "f0e4eda84ecb69e29a71e285cf5786ec606fa5658054f11020dc357e3702ab4f"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.27.arrow": {
+      "bytes": 2328,
+      "sha256": "03d41f046fe6c5e12144a16c88c61e92a0ddf5006b03c989415e6d3d0dc733b2"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.28.arrow": {
+      "bytes": 3752,
+      "sha256": "1269d150d73123448fbbf9900ec97660fe27606a7ef53bf3ca5f5461989b4d7d"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.29.arrow": {
+      "bytes": 1840,
+      "sha256": "36a2b37852721103eb3763e7bf6a24f762eca6702a75646dd7dbdf156ba70b27"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.3.arrow": {
+      "bytes": 2312,
+      "sha256": "77060ce3648b603bae1d89ae88b2528cf04927672c90aa1dc6ce1ba2a88ba8fe"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.30.arrow": {
+      "bytes": 1832,
+      "sha256": "d7934de5a30e0972d6020f8b28f34fd86b5fa32f083ce2abf7bec47a04873914"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.4.arrow": {
+      "bytes": 2312,
+      "sha256": "217bcf54f4d8d952c88d26416f3502533ea41c62b8306736f58dc7298cf40336"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.5.arrow": {
+      "bytes": 2312,
+      "sha256": "6419fc0a2bc73dfef44927be0aab107a10000978fa81ccc3190c2ef5bff9af0a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.6.arrow": {
+      "bytes": 2312,
+      "sha256": "216256d4ffbd6af3105ed851db5c10e37aaff7a87daa21920084d7ecb652edcd"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.7.arrow": {
+      "bytes": 2312,
+      "sha256": "f694b2331ac523a05374ca57b26cbe14f5c19449aa164857314f8ff51989d890"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.8.arrow": {
+      "bytes": 2312,
+      "sha256": "4586754612a344fe550e678b7983350626b7cdc4a49fbde37bbf41587bd2a37e"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_label/shards/tow_training/shard.9.arrow": {
+      "bytes": 2312,
+      "sha256": "fc20d22109eb8a017fec5bb137dfea1b43b380492535cec10f7037273d58ad70"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.0.arrow": {
+      "bytes": 2152,
+      "sha256": "236018943e3a471cd4ab32485cc456348ea7342d0c1a97eb95c0545f524075de"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.1.arrow": {
+      "bytes": 2152,
+      "sha256": "62a3ad50054fe9da8c3eb9d9839dc38dcd20e5c1538bdf3c39a6866f87039eb4"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.10.arrow": {
+      "bytes": 2152,
+      "sha256": "49cb452a45a1db8b0b00052cd83a3526cfddd78e871ae6c13365b87e17dbdf13"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.11.arrow": {
+      "bytes": 2152,
+      "sha256": "f146757c162350630312f0a36c69dcc79e97eac9c9210bc9a75f20d40d0d0b44"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.12.arrow": {
+      "bytes": 2152,
+      "sha256": "ae742391fd3c8dd0f9261467dd15e7f5fcdad4535810c78ad92247e2547fa3f8"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.13.arrow": {
+      "bytes": 2152,
+      "sha256": "ad8f8a83530f303a51be7fb77d8a4ad79cf3638b8dd0c04d84b4b42d5401a5e0"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.14.arrow": {
+      "bytes": 2152,
+      "sha256": "e2ebeeb899eeb3e7c2b7487917a6b14f1d9b5cacd2ce53ddc5764b1b852a4b5e"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.15.arrow": {
+      "bytes": 2152,
+      "sha256": "5e3eefe8a0685409ed56dcd140621e18ca648a32b4040a149a8be7f282282a83"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.16.arrow": {
+      "bytes": 2152,
+      "sha256": "67cdf4e321d126390bc3a1aec67ff2aa3116d5a6dfd4eb7aaf963b74d11fdad0"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.17.arrow": {
+      "bytes": 2152,
+      "sha256": "42e76e7641f56638fffe46a920c78b613cdf3e4cae788804a6e0f924f3ed1d3c"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.18.arrow": {
+      "bytes": 2152,
+      "sha256": "96c350d38c7fdf653a483e6dda75cb76fceb82e68664d22a60581f4a2250762a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.19.arrow": {
+      "bytes": 2152,
+      "sha256": "b13ef8f89cb41e982b7b25a5ac640b0d282a506f11a3e1ef37501e84d547e027"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.2.arrow": {
+      "bytes": 2152,
+      "sha256": "0aa201f21088c37fe659fe6c46bfb3ba7d0352018232acd5b5de1befffcd108f"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.20.arrow": {
+      "bytes": 2152,
+      "sha256": "abf6ea36645d7d56cab2c0ab0fab94379320ce15a664fb21e46916a91a5e7689"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.21.arrow": {
+      "bytes": 2152,
+      "sha256": "026cade536e34c36138f6967ecf101d5ea17b9e5f65798986b8269803569212c"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.22.arrow": {
+      "bytes": 2152,
+      "sha256": "99c39b3e5e7e9745d768d792ebaf79d8a494d786ef91382371c9691b663e4fd3"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.23.arrow": {
+      "bytes": 2152,
+      "sha256": "63434be3d948ca2937e51aa5bc161925712dc28ec60bf124ef97d2288eba13ac"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.24.arrow": {
+      "bytes": 2152,
+      "sha256": "67b96b73d70560caa78017da5b861198131b0890fadde550ada096033397e6c6"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.25.arrow": {
+      "bytes": 2152,
+      "sha256": "f9ad7e1148c0024d6e9a50170df3eaca905fafb381f9dc9dde5442bed38b4f66"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.26.arrow": {
+      "bytes": 2152,
+      "sha256": "dc44ce43f8868a7ac4c91e5280c8e0d8763fff3d9e49cebc9625dc9676c0fc00"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.27.arrow": {
+      "bytes": 2176,
+      "sha256": "25bf0080726fa0e562ee64d16d94a7478d5dab7f5477ec7956824702ecb2421b"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.28.arrow": {
+      "bytes": 3592,
+      "sha256": "cb44990b6295024c1ac6cb1530788f5dfc7c6ce2b3ea818e4cdf3ac0c72d5e2f"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.29.arrow": {
+      "bytes": 1672,
+      "sha256": "dd53dc0eeb1aa636d911dde3a71922e825b96005070bf02698ab6d050da6ed99"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.3.arrow": {
+      "bytes": 2152,
+      "sha256": "c28eb1fb130865d4cea70146a4d0a5d188d20701160405baee455b063bd1ca18"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.30.arrow": {
+      "bytes": 1672,
+      "sha256": "bb830c7919ba39971e4bd790beb89388b549fe12cf37b8940c8e7806ed05711f"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.4.arrow": {
+      "bytes": 2152,
+      "sha256": "01722f79c5081e7c516d1be7892a7d14966fab205eecb665ec6e4d5391b6538e"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.5.arrow": {
+      "bytes": 2152,
+      "sha256": "f2978150057be63cb3ac8b6e9eb615743569786f8082bb1d2f5332ce88b5b9c1"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.6.arrow": {
+      "bytes": 2152,
+      "sha256": "e714732bc7be01aedc17cca9fe33aba56363136691db3bd1a55332907fbce72c"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.7.arrow": {
+      "bytes": 2152,
+      "sha256": "1a3e0e305354f90ab7b5f7a2b605155eb03bb48593a5ceeac39d4beb0fb79b36"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.8.arrow": {
+      "bytes": 2152,
+      "sha256": "c898dcc10feb81c4b618704c39f967cfd25182df07c80e795b1adc09e7b71066"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/default_nolabel/shards/tow_training/shard.9.arrow": {
+      "bytes": 2152,
+      "sha256": "6fc070a06dcf1bfa8125a6046d40d7353aef4c813eb4286e53fc2088b8ac66b9"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.0.arrow": {
+      "bytes": 4600,
+      "sha256": "26802a29e56b9eb30a5a5c50d05c3c2d271f1cd435df33edaee757366a57666e"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.1.arrow": {
+      "bytes": 4600,
+      "sha256": "1082967d3320037cfd8423acabb08c623ab24abd794e7b10545f139671a5b123"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.10.arrow": {
+      "bytes": 4600,
+      "sha256": "00e648b5987d9977ff1d9f1e811bc8c5693d2fd9d6a347ff01001c7b517759d9"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.11.arrow": {
+      "bytes": 4600,
+      "sha256": "3aa3a56840023037f48fb1632cb2ec2d7fee8efc446a55b57a9694cf9ce4b94a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.12.arrow": {
+      "bytes": 4600,
+      "sha256": "d0ddf8cb30b19df13522fafb723f3902894795ff7bca65573366ae8f4d00ebc8"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.13.arrow": {
+      "bytes": 4600,
+      "sha256": "d8cdf38d0c723fb76717d209f078d7a6c639dfd67f5fe24f02e41505ae8a051a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.14.arrow": {
+      "bytes": 4600,
+      "sha256": "c18458145169cabe53eb36115b64a0b2cf7e91725ad8175338f7fc1f3097b911"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.15.arrow": {
+      "bytes": 4600,
+      "sha256": "26558f1310df6b419aa70a25420ce4a22e6f2951729363963674ea4646cfc664"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.16.arrow": {
+      "bytes": 4600,
+      "sha256": "832ae95dafa469a3cf7c59806ee2fd63b1bcd1ff114dd3b1d3ba8ed4f298ac2b"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.17.arrow": {
+      "bytes": 4600,
+      "sha256": "1da997ef9b55f31c3c1687fe14c32c20e454bdc147094ffbaf6ce142d13fc295"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.18.arrow": {
+      "bytes": 4600,
+      "sha256": "2a3d14b2624f58bf03c49cd4593df9cecd0019615b890487a4ac1e0032b85c30"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.19.arrow": {
+      "bytes": 4600,
+      "sha256": "99bb7b70cd8d71575815b16bed3780d251d3608b270d312e7c913d2a7777c19f"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.2.arrow": {
+      "bytes": 4600,
+      "sha256": "2fa7883917e8a3cb0c35113a20256dd492a6928b817dcefba3d03dc73de7a636"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.20.arrow": {
+      "bytes": 4600,
+      "sha256": "224584dc2eb1d601c174d2b3d65fa08e13755dd5ce1aae9d12049b774fa9e3b1"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.21.arrow": {
+      "bytes": 4600,
+      "sha256": "07c6ba19a9fee0748d58c9f196b9806ff3043b3bc574d5bc9b4a4ed1c563a546"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.22.arrow": {
+      "bytes": 4600,
+      "sha256": "4a664b0a292914c6f4bfaab7dd1924f6a5e051707e830c2b4edbd2fa6969f84a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.23.arrow": {
+      "bytes": 4600,
+      "sha256": "601c4599cfab5a669fd1b2938ef901da995c2bd25a3d6927493a2fdfecd05eee"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.24.arrow": {
+      "bytes": 4600,
+      "sha256": "5366921f660d91bd5c8844af3a2d3f3e1f5f4e1d679b319fde829e84534ba87b"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.25.arrow": {
+      "bytes": 4600,
+      "sha256": "31413f01b680f6fbe271f70e8179bd1592aa0f8b91afad488e74cfabcc69225a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.26.arrow": {
+      "bytes": 4600,
+      "sha256": "47f1d4868f3bad915f0a4570a1d7a270e10abd320dd1a7ac9af85cafd441d427"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.27.arrow": {
+      "bytes": 4408,
+      "sha256": "fa0ef1f3ecd0d119cc5e0f6304a94a4ecf502a6fece8237000c5dab3d6a396f7"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.28.arrow": {
+      "bytes": 13872,
+      "sha256": "0449c4174d2bdccf6b07a8bdf9e1e41f7383919c6fd6ad88345fec51c4c723bd"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.29.arrow": {
+      "bytes": 1840,
+      "sha256": "36a2b37852721103eb3763e7bf6a24f762eca6702a75646dd7dbdf156ba70b27"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.3.arrow": {
+      "bytes": 4600,
+      "sha256": "3e263a4451fb0dfefd0dbc416d19fe43bd2ac5328b397a31ac6e33a1fd6d53b4"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.30.arrow": {
+      "bytes": 1832,
+      "sha256": "d7934de5a30e0972d6020f8b28f34fd86b5fa32f083ce2abf7bec47a04873914"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.4.arrow": {
+      "bytes": 4600,
+      "sha256": "4616f505d39d3e8523c7bcc9e305b4689ee78e8edd8ffecbb90bd121fbbdcf2a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.5.arrow": {
+      "bytes": 4600,
+      "sha256": "0ab73a480fb4bf54c48c7c7b8f01cbc16aa7287be303acd82f115d3ae0a1c9a6"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.6.arrow": {
+      "bytes": 4600,
+      "sha256": "dfd197029af28fddec8c38f74133b357b75647a6e48d394ff4ed27d9f6bbf8db"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.7.arrow": {
+      "bytes": 4600,
+      "sha256": "47efb7b7ccefd21abc870c426ecde5f2dffccb0a6f714e901ce57c8a372f2692"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.8.arrow": {
+      "bytes": 4600,
+      "sha256": "59f71d2f27d40c8cac111104676b770e7d0d68c90b17611a918d57aee56db087"
+    },
+    "data/derived/01b_netfound_funnel/dump1/final/larger_label/shards/tow_training/shard.9.arrow": {
+      "bytes": 4600,
+      "sha256": "0500712f2a3a0f9f27aa13423508ae3c2f0c355f87a5e07c21799b5c42792e90"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_0-0-0-0_68-255-255-255-255_67.pcap": {
+      "bytes": 25040,
+      "sha256": "6016e29dc9db42bbaebbc5fb10d475e55ec9bd80b4d569f22ad3a3f8ea16143b"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_34691-192-168-10-3_60027.pcap": {
+      "bytes": 280388,
+      "sha256": "dd660761df1dcc744913c82d65cd987d52a9e876f8f9db0f0fb8da8441de5e74"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_36758-192-168-10-3_60020.pcap": {
+      "bytes": 2802448,
+      "sha256": "2ffacd7b009e6651faa0a1c50c3b9851ddc7d617ab7af14bd535cebe9490aedc"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_36980-192-168-10-3_60009.pcap": {
+      "bytes": 1400856,
+      "sha256": "9b22011827e7cc0525ce9bffebbdd273a715b6fba4d9c60669dabaec86c1ff02"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_38163-192-168-10-3_60024.pcap": {
+      "bytes": 28068,
+      "sha256": "ad8ac8187fcaf898669ae1321e098b3e251eb5bc82a7fdb4ec6ba0bdada48075"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_40487-192-168-10-3_60025.pcap": {
+      "bytes": 28068,
+      "sha256": "10a29dfef950f95269f655f9de570bed0484d625c803ac2fa23a89319e0e1813"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_41480-192-168-10-3_60000.pcap": {
+      "bytes": 6495440,
+      "sha256": "9463a69ece56d84401a54fbba8d704f9f6e114446996495600c16ae0aab91146"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_42238-192-168-10-3_60022.pcap": {
+      "bytes": 1401464,
+      "sha256": "3da00fb74a8e9fdbb900c677536b564dae1daf41c0a856ff8974df994b5d7218"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_42387-192-168-10-3_60023.pcap": {
+      "bytes": 2804956,
+      "sha256": "3638d21ba6cece5090bc95ecbbf655a3fa79859e0c859855769c2f203caa282e"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_45633-192-168-10-3_60015.pcap": {
+      "bytes": 2804272,
+      "sha256": "8fd3530536d139c2f714a12e6012c11ad24a098bb20087adc320f6c8fd96d9cb"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_46226-192-168-10-3_60010.pcap": {
+      "bytes": 2804424,
+      "sha256": "2829783a92cf5da80ae99bf171d73f417e015d5356edaf876eacf2b5a0b703b8"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_47443-192-168-10-3_60011.pcap": {
+      "bytes": 2804804,
+      "sha256": "539fbf979d6bcb9197db7ae11ec1d77e8c5cac15e1101e3a3e0d4a530a40282d"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_47727-192-168-10-3_60026.pcap": {
+      "bytes": 560600,
+      "sha256": "009e4169b2139a9e5b3ca82bcbed2f06a230741616ef853794df6b4ec17085da"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_48944-192-168-10-3_60007.pcap": {
+      "bytes": 2802372,
+      "sha256": "405817c08f37ff07494bf06b5a9ac970ad9e9f87fdb12cfe225f628c330d670e"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_49177-192-168-10-3_60001.pcap": {
+      "bytes": 2802524,
+      "sha256": "c9cedf09e4d646891a489ccd40546a6ef4a6f09223267c7821a495b91b3af85d"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_50044-192-168-10-3_60019.pcap": {
+      "bytes": 2802904,
+      "sha256": "d82bc89fbd65a37f5e9dd2252d995c6171d931f15af5b2fd7db2002146b86784"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_50889-192-168-10-3_60004.pcap": {
+      "bytes": 2802524,
+      "sha256": "ab79f3a0fc9d18dac08a3635db137a90aa008e08a6db5416f9abd660709b5c90"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_51000-192-168-10-3_60006.pcap": {
+      "bytes": 2802600,
+      "sha256": "c10721f3bc5d9c164703ad1df0a6c9e04a1705ac3acc623a790a58cb4b9c5cb6"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_51504-192-168-10-3_60014.pcap": {
+      "bytes": 2804652,
+      "sha256": "e4a241a87df2f878937abeca057df70e8c8de82deeec0e2b8e796ad6eac809af"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_52314-192-168-10-3_60013.pcap": {
+      "bytes": 2805488,
+      "sha256": "89b998e0f32ae5ebc4d72fdf17cf49d15400b0b195596aa2ab8eddd3ab52f6e6"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_52444-192-168-10-3_60002.pcap": {
+      "bytes": 280540,
+      "sha256": "2379cb579e2f384cbdd1b61ee188a8ff40e086be535b11852983b9af8ab09e1d"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_54871-192-168-10-3_60021.pcap": {
+      "bytes": 1400780,
+      "sha256": "0875bd6726f6e72089aca427ee25a2b5bf7d0f594b2b07eb9887e99bb8aa25e4"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_57206-192-168-10-3_60017.pcap": {
+      "bytes": 2802980,
+      "sha256": "51b68dbe40ece29b310a84f31724fe60f090a046e812f2e4d9482bd70a9f1a8a"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_59889-192-168-10-3_60016.pcap": {
+      "bytes": 2803208,
+      "sha256": "7d7086a0e810276a26d397a6b4cc98b9afbc4887ce66dc740a2f9ef58c10b26b"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_59969-192-168-10-3_60012.pcap": {
+      "bytes": 2800928,
+      "sha256": "293d7020b65a63cbf532bb8a408f962d4d8be22780f431781c020973d4f78425"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_60774-192-168-10-3_60018.pcap": {
+      "bytes": 1401388,
+      "sha256": "37c21c119034940be5df49aa401f9f404c1ba1b156f1b7a617cc2327ab37be59"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_60836-192-168-10-3_60003.pcap": {
+      "bytes": 280540,
+      "sha256": "16403bc8cb6ef7f3be06a632799fa1c9a874256b157c71a936f48860fbeffc34"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_60836-192-168-10-3_60008.pcap": {
+      "bytes": 2804424,
+      "sha256": "dda5f88e32a8f07ea411f6d634b788cf18297e5032e5debd283f29b565a43da4"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-2_60959-192-168-10-3_60005.pcap": {
+      "bytes": 2801840,
+      "sha256": "18c3b37b0aa8c5b9cb7aa97e8cb55cfd5dd0c98de5d59f304332553fb8829c48"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_192-168-10-3_5353-224-0-0-251_5353.pcap": {
+      "bytes": 200,
+      "sha256": "07e4ce678e2b10dc1ff25bbe3fa3dd9cac18d9d016e4638daa10786ceb72b294"
+    },
+    "data/derived/01b_netfound_funnel/dump1/split/tow_training/tow_training-connection-udp_fe80--dea6-32ff-fe5e-4847_5353-ff02--fb_5353.pcap": {
+      "bytes": 278,
+      "sha256": "7a216986d0748fab9a037aa97e5f12fb099a6bccc2776f346fc96edc308c46d1"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_0-0-0-0_68-255-255-255-255_67.pcap.17": {
+      "bytes": 2001,
+      "sha256": "4cf71bfe2dd598bc94c8ac6e79ad8667e230f002bb01ce1ac42e7242d40d7a7d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_33621-192-168-10-3_60013.pcap.17": {
+      "bytes": 1026281,
+      "sha256": "54f6248a4d4b4262f0a78e6ce430c504e8746b8bd7452ab0f9833004492efb78"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_34707-192-168-10-3_60002.pcap.17": {
+      "bytes": 102561,
+      "sha256": "930c5678c2ae48172c4f265c7ce6aac48f49c979f22e1ff6a37db78810449353"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_34769-192-168-10-3_60006.pcap.17": {
+      "bytes": 1024681,
+      "sha256": "29e0a8b4614e33337249efa529603964d7942c6dfc0eb15554262c45e21e64b1"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_35078-192-168-10-3_60022.pcap.17": {
+      "bytes": 512601,
+      "sha256": "2ebb340f1c81e3942177180ce999b1469b32b1d4cc783d4120b14935d88529d5"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_36212-192-168-10-3_60007.pcap.17": {
+      "bytes": 1024921,
+      "sha256": "e2c87f47c419f1ee75928fe68b343de50f78bcd9f956e91166d63f1f8f83863c"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_36609-192-168-10-3_60010.pcap.17": {
+      "bytes": 1026001,
+      "sha256": "2fe5273681b9b04554ce0607e8924c6d8ab3f4ab710e12864e8ab652178fc9e5"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_37454-192-168-10-3_60001.pcap.17": {
+      "bytes": 1025161,
+      "sha256": "86e9382ea5e5f5539b8a81c6cedd65ff594f8aa3b6871e92dee1ba648dd27a1e"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_38533-192-168-10-3_60005.pcap.17": {
+      "bytes": 1024681,
+      "sha256": "2f9db93a987522f085dcb319826f9f626bb2f11da73236e3f9e1c2660ef5f320"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_38601-192-168-10-3_60027.pcap.17": {
+      "bytes": 102601,
+      "sha256": "a6d2214dd8a669eab99e70b133931bcec5dfcd59168e24bcea5f48518d1be993"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_40477-192-168-10-3_60011.pcap.17": {
+      "bytes": 1025641,
+      "sha256": "9309570279fe1761245ef6e8137d74206a651dad55b19988efff962c94074ee1"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_40616-192-168-10-3_60017.pcap.17": {
+      "bytes": 1024921,
+      "sha256": "917ce9aff69190f931194ceacf076b732d84c6ac9b744eff5781d442d4d7bda4"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_41081-192-168-10-3_60018.pcap.17": {
+      "bytes": 512761,
+      "sha256": "4989bbb011d84e472bcf63bee11985949287ab84b959e60894e1149206c62512"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_42755-192-168-10-3_60012.pcap.17": {
+      "bytes": 1024481,
+      "sha256": "43aca398c2a3e84729b9b200f2734831e19ad65b4f7493b9f7acb9def54d2611"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_42999-192-168-10-3_60020.pcap.17": {
+      "bytes": 1024961,
+      "sha256": "596fcb992e6b6937f0a730c5c80b7860202ce947c4ed4f094068cfbb677a91a4"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_44488-192-168-10-3_60019.pcap.17": {
+      "bytes": 1024641,
+      "sha256": "bf5777b56f39969c82adf8d06ed029383a807c560402c5c07420f3172141fe12"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_45851-192-168-10-3_60023.pcap.17": {
+      "bytes": 1026001,
+      "sha256": "9259247d5fcf8bd07c20fb350efd5f257f116e686d70c48aa33292adc24ea274"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_46243-192-168-10-3_60015.pcap.17": {
+      "bytes": 1025921,
+      "sha256": "f589cc91836ee128ba54ed87297189028b5b0184fb35d4815bb65eecdae301ac"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_49043-192-168-10-3_60009.pcap.17": {
+      "bytes": 512401,
+      "sha256": "ebddbf9cd0a8d37d261ccfe7c7a0b0cbcdd9ed3cb03abe619f8cd6af8bbb81fc"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_49067-192-168-10-3_60016.pcap.17": {
+      "bytes": 1026041,
+      "sha256": "dd04893ffad249c00fa7501a73992c4f27b88efcd6f2f8a9e6fb70c528241568"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_51243-192-168-10-3_60004.pcap.17": {
+      "bytes": 1024961,
+      "sha256": "0cfd3c598943b5bcefcd7a7a623ed61b6cc9f181f6998af267841711821352fd"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_53404-192-168-10-3_60014.pcap.17": {
+      "bytes": 1025841,
+      "sha256": "33102bc5529f80547f56a088c262e6cb66156c047cc91a7cf0072334d7630299"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_53808-192-168-10-3_60003.pcap.17": {
+      "bytes": 102561,
+      "sha256": "1ea6cd45b41ba5d4bdc753bb3c31b6599a2107565587a135d5d516f696a4a56f"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_56382-192-168-10-3_60026.pcap.17": {
+      "bytes": 205161,
+      "sha256": "e81b4941e2b7a4fd0aafc9ecd9e16df4f03c655f78ee78ff5513aa91f36a71f3"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_56922-192-168-10-3_60000.pcap.17": {
+      "bytes": 1648121,
+      "sha256": "5d400e4ff96d67d200f55a6ec21a0f0b9c9eedb9790deeed06bc8ab4fe65b8bd"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_57746-192-168-10-3_60021.pcap.17": {
+      "bytes": 512481,
+      "sha256": "575818159f16b199982394334e77be39bd86d02c3ff88f13c8e215274627a942"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_58743-192-168-10-3_60025.pcap.17": {
+      "bytes": 10281,
+      "sha256": "6ff26be0ae999540c4fb039f53c816266b53af7d1ec5e532ddd75b45462cbd58"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_59213-192-168-10-3_60008.pcap.17": {
+      "bytes": 1026041,
+      "sha256": "00ca55e5879d4d00ce14d8b98b915373baea3f6fa38980e4ee7c492e0891f4e9"
+    },
+    "data/derived/01b_netfound_funnel/dump2/extracted/tow_test/tow_test-connection-udp_192-168-10-2_60479-192-168-10-3_60024.pcap.17": {
+      "bytes": 10281,
+      "sha256": "0a20e2f9c8e61be0921e48a1e11dd7e2d813c031b4ba956969d988b1ced907a5"
+    },
+    "data/derived/01b_netfound_funnel/dump2/filtered/tow_test.pcap": {
+      "bytes": 41178052,
+      "sha256": "1b0564d00d6cd82bc29f7b13dccc62f763a92738208270402f6a9de74d367879"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.0.arrow": {
+      "bytes": 2328,
+      "sha256": "a3eefea1a26a2f61ada22cac12a0117d8c9a2b631c09b513c2acfbeba4329e5e"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.1.arrow": {
+      "bytes": 2328,
+      "sha256": "551e249c2501b362eac170846d71146fa1814f09d2e1ade5d801a99e668c471f"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.10.arrow": {
+      "bytes": 2304,
+      "sha256": "0de136a651f2df333f94e4b9c64acd76fefb03fa5a27ce257f7a6363a16ea95e"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.11.arrow": {
+      "bytes": 2328,
+      "sha256": "5d0671e764257d4ed49ded061a77bdff2681bfab42e9a8d47b1279428f726503"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.12.arrow": {
+      "bytes": 2304,
+      "sha256": "a67d68cdbdd6a3b2ba4d249f7a7daa64363e0a47c406271bb59946e3cfe3118a"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.13.arrow": {
+      "bytes": 2304,
+      "sha256": "e86b8a8f12b0dbf80878bcfd210c8cae56b93201b0447880fb8187a33a0772a9"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.14.arrow": {
+      "bytes": 2304,
+      "sha256": "986699b533d8238c325827135c90d07ab649c21707eb2ea5bc649030b11dd60f"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.15.arrow": {
+      "bytes": 2304,
+      "sha256": "a8e8472d6eb564e217a671dd58aa16f3c252e6ec03dfaca8577f984809032413"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.16.arrow": {
+      "bytes": 2304,
+      "sha256": "e8283f4be4d879f0d63c41639d07d681d31625c9daf4f0c615deee54940a705e"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.17.arrow": {
+      "bytes": 2328,
+      "sha256": "4bdfea22530ed9f826aea233f9cf6b35fcc9329dc91ec2b02e77ccf17ba632d4"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.18.arrow": {
+      "bytes": 2328,
+      "sha256": "e642c27588d413f680d15b12a0405d160e13628787244c0e27076a0bc6eb0f5f"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.19.arrow": {
+      "bytes": 2328,
+      "sha256": "365b02b1f866e99b761fa78f11683dc2afcd5f32f35c883d4fffc58c342e6dac"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.2.arrow": {
+      "bytes": 2328,
+      "sha256": "b8cc2204ae6fa12fe5c7cc457fbd92b64c7bbe2b776b3d6b2d8ba51195cc174e"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.20.arrow": {
+      "bytes": 2328,
+      "sha256": "c9095584dfb473d947a7f8605f19dea04964193abffdd2be15ab6b663d3c47c1"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.21.arrow": {
+      "bytes": 2304,
+      "sha256": "e3be02acd477a01e39c3b84340d2b63ba3798333946936c0e9431c7c3bef7f16"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.22.arrow": {
+      "bytes": 2304,
+      "sha256": "9a67c9cd5f9630eea3599eed1693c1973bfc62211206fa46fbd0fbade6100b32"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.23.arrow": {
+      "bytes": 2304,
+      "sha256": "8404bdc1c12a0663582f6dcb14d753871534d1cb7226b6bb17e1674c95937dfe"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.24.arrow": {
+      "bytes": 2304,
+      "sha256": "eb9c9415d2dd698d609ebdc9bce6d8d72e526891fc06d739b100030daa4c100e"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.25.arrow": {
+      "bytes": 2304,
+      "sha256": "d64c66f8a5fdfee6d312ca1233acd4570a1a71b8a761b28f7e496f6d8aee3552"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.26.arrow": {
+      "bytes": 2304,
+      "sha256": "fe4a93f115d4cfb141282f96f40b7e5fae435936b2bbbec351b2ce89bef6f96b"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.27.arrow": {
+      "bytes": 2392,
+      "sha256": "3a0016c9481d8aa67178e188a1b16ea112983ddcc76c7ea6a3fcb2ae4ee172bc"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.28.arrow": {
+      "bytes": 3744,
+      "sha256": "2666fd7633dd1914b294ac77b3665ec11dff884586440f50b2a0a0328e26aac2"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.3.arrow": {
+      "bytes": 2328,
+      "sha256": "5e5f0d2e2f05697f8f9cede65bd6f87a861c83de036df805d3b2ad662fba93ee"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.4.arrow": {
+      "bytes": 2328,
+      "sha256": "2514f3bd7c80b1cded170e99244e6fdb7a65e840169f7dc9b45b522ea1143e71"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.5.arrow": {
+      "bytes": 2328,
+      "sha256": "f50271b5603055a1b2235d16cc1bb794953bd0632d2b4ffd71b801d2d57a5dab"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.6.arrow": {
+      "bytes": 2328,
+      "sha256": "895f1029e309ae061f1ac23cf6803d872af1fe3b45cf2bcdcd6bed15352b4a53"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.7.arrow": {
+      "bytes": 2328,
+      "sha256": "b43e3fd6ed25f886fb598f56c6b4ac87f950788812fb92197ce8dd162c9e8299"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.8.arrow": {
+      "bytes": 2328,
+      "sha256": "7c634eccc837c13dfd10a24f7c62abfb5505651d00b7054eb5cf4d1ef7d86f31"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_label/shards/tow_test/shard.9.arrow": {
+      "bytes": 2352,
+      "sha256": "f9076a370772d878da3e1729d7ec20d1e667fab917482d00a5ae65fef4ac3d1b"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.0.arrow": {
+      "bytes": 2176,
+      "sha256": "82f67fe3003c8e3ad3d20e40a97d930de95c94a10f0fb8708f032f98defd5357"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.1.arrow": {
+      "bytes": 2176,
+      "sha256": "88ecc139386bf3531671fe820a518aebff6027680fd63dc2cc3388aec1462ebf"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.10.arrow": {
+      "bytes": 2152,
+      "sha256": "a6ceb9566f151cdc18d988016fd775957bb6ff89f19da0f6f970155184b467c6"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.11.arrow": {
+      "bytes": 2176,
+      "sha256": "6ee9cda76f56843dcd553c9befe7f0b3c75cb00054a396cffa0f409f48ec3db0"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.12.arrow": {
+      "bytes": 2152,
+      "sha256": "44fdefd0e91ed11ac1c2dcf5ec178458eba7f08b76f6949b8932756c71b062ac"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.13.arrow": {
+      "bytes": 2152,
+      "sha256": "2c6fdf36edf7e141d9aa1de588ad635a77f29a3c4909a3df32a8014f325aa04a"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.14.arrow": {
+      "bytes": 2152,
+      "sha256": "3435ee6c3c615ec534837c0c2dc7a85736175031a769bb4605b2a3804ce61245"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.15.arrow": {
+      "bytes": 2152,
+      "sha256": "023bc0d7f528584a4e203b3aec52f76dad0130db11d36073018a8ad9df6570c6"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.16.arrow": {
+      "bytes": 2152,
+      "sha256": "02e1ee4a9b52f71f428a8fdff08c507bad71106785b42524d72ec8f52234a701"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.17.arrow": {
+      "bytes": 2176,
+      "sha256": "2902e5462b26bff56b9915dd81ed5a07d629d1a07023ff7969a25d178328dd1d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.18.arrow": {
+      "bytes": 2176,
+      "sha256": "7b7b588b65fc711e6e259dcfc4ca50ae6367e53f15164acee781cb9e1cd087eb"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.19.arrow": {
+      "bytes": 2176,
+      "sha256": "90dfcb60b00abef69e4818f32c866196fb4699f5277aed133307f071e55049af"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.2.arrow": {
+      "bytes": 2176,
+      "sha256": "df3fc398c2dfdd5fd3e1d8016aab712fb9a466136df2cba3ec69e567ff05af6d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.20.arrow": {
+      "bytes": 2176,
+      "sha256": "da2760e0fb9b184f467f04e94cefc6760fa995b141224de807b6dfc217bb6f3d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.21.arrow": {
+      "bytes": 2152,
+      "sha256": "87ff256f9dbeecbdcd0795c7f57bde56a80d201da512a2897b29c2bc6e646dfc"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.22.arrow": {
+      "bytes": 2152,
+      "sha256": "5e03ceed76cba1524dc8ecadf71ce2f9f631b7e44093d361dbce1b0fa1bc8b48"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.23.arrow": {
+      "bytes": 2152,
+      "sha256": "6d5587e0523c2625e2ae507fb958e4a42adb7124b9b255caf456e5b324236913"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.24.arrow": {
+      "bytes": 2152,
+      "sha256": "d8c969e487902002828e1b857f0f02870530acb7c9d59fecbf18b8ff6f22bebe"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.25.arrow": {
+      "bytes": 2152,
+      "sha256": "a3d6f92685b5a791515cd1feb510a6b585570b5c6920c590507c1624aef2ecbd"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.26.arrow": {
+      "bytes": 2152,
+      "sha256": "0b75740ee804881e9666bba45d63d1cc629a7060377258c3719f047d4ef58472"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.27.arrow": {
+      "bytes": 2248,
+      "sha256": "c144035c612335f23b32f57e6d4e521daef7fb7a04f7c100d7fba627941012bf"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.28.arrow": {
+      "bytes": 3592,
+      "sha256": "13a10b95a36a3551cbfa311660e5c8c8f2c6639d1d4fdb078c3c5b75ad6b5daa"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.3.arrow": {
+      "bytes": 2176,
+      "sha256": "c7b4dd4b6425596460f75d2fe1082f70c9a0195107f663baa4778fd941b2d69d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.4.arrow": {
+      "bytes": 2176,
+      "sha256": "dd64abd5379bc8ec1446797c8d5d614917e556aa44946a9c881a4eb1fa057716"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.5.arrow": {
+      "bytes": 2176,
+      "sha256": "13c27d087467282ac4e7c645500f115eeff40411d9ba243cbf02e83df6f9f404"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.6.arrow": {
+      "bytes": 2176,
+      "sha256": "225c383d07891979c7fb1e2e3c154b546c0798bfc2c08efbd4e6532dea0d655d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.7.arrow": {
+      "bytes": 2176,
+      "sha256": "e960bc234ec7f9992c160b383a6a5b21040d2dd3dfb08de755e1ffde18f11581"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.8.arrow": {
+      "bytes": 2176,
+      "sha256": "35fa554447762f650115314f49bdd566ede657ca46c0eea522b38af505253123"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/default_nolabel/shards/tow_test/shard.9.arrow": {
+      "bytes": 2200,
+      "sha256": "a55eaf02d2f1b736ac42c75913703cd8bfc443f81b55b396f13db53e9fcbf97c"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.0.arrow": {
+      "bytes": 4616,
+      "sha256": "6d0c9c27821de39eccffa81575394ca4d1a2ff05ac89a248715735150e41ff0d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.1.arrow": {
+      "bytes": 4616,
+      "sha256": "ec31ee572a7aef83b154f9a9682f8c1065c26c86c93b2b53e60997f9f8163f75"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.10.arrow": {
+      "bytes": 4592,
+      "sha256": "8194113d337182a6cb289f1ea482668c1a3d32f005732a23ff952bbe570aaff8"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.11.arrow": {
+      "bytes": 4688,
+      "sha256": "e3a937baee5353cb39bd19d454d93c9fb982a0d62adffa19dc5c1ee4a7786470"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.12.arrow": {
+      "bytes": 4592,
+      "sha256": "ba781664f4df952db3a5429d789a2820bd900764f673e7ef73b05577377eee04"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.13.arrow": {
+      "bytes": 4592,
+      "sha256": "c60d5aa7baff03966d3643d650784b2e8e74426e12bc6dfdbbde02e9a9abfcfa"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.14.arrow": {
+      "bytes": 4592,
+      "sha256": "76798d15cb6441bc5ca8965e7844301415ae92ffd656d92f487e0016b7623f89"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.15.arrow": {
+      "bytes": 4592,
+      "sha256": "f38f8e9e2e7bb2d7d90e059b8e464727c76053eb2d880415eb4c5d89134bcab1"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.16.arrow": {
+      "bytes": 4592,
+      "sha256": "046245c5b9f49f38d0700656b1fdcee16634d296f622998b70d3ebfeec6cd03c"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.17.arrow": {
+      "bytes": 4616,
+      "sha256": "660cc07fe0ab5d7b21829f12eda2786259a1df1d0f834347806435b7f5214928"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.18.arrow": {
+      "bytes": 4616,
+      "sha256": "da06822c374248140ed360693ca258a84e3b69d8dd8945a7f2afadf718a6e0a9"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.19.arrow": {
+      "bytes": 4616,
+      "sha256": "ff2fe5dadb76d8e384acfcd3ab936f89d9772996d103477b522c3796b67139e4"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.2.arrow": {
+      "bytes": 4616,
+      "sha256": "e86f65da9cb8ee6afa42673679425e2cb0d337e46b5f386de7774e985605d54d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.20.arrow": {
+      "bytes": 4640,
+      "sha256": "9cfa7411909c37f3d8da042cdbc8c681f253b267a9a5821a33e8e27d8379267d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.21.arrow": {
+      "bytes": 4592,
+      "sha256": "1dce0a330abe5a23c65fcceeb1a5deb2ee4efde73c0cad0689c8d53bc8091cc6"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.22.arrow": {
+      "bytes": 4592,
+      "sha256": "ff4e6aa3201f12c713b8031d76ce3ff7512f5e318bde56a95d1134f325cebeb0"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.23.arrow": {
+      "bytes": 4592,
+      "sha256": "a489acc084c8a08e760c31336bb3618035db766920498ee5a997c1d597e78b70"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.24.arrow": {
+      "bytes": 4592,
+      "sha256": "935d5f7626b8c3bd351af0e5f3c685b34884bd19c7c75252d5779f9814e62174"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.25.arrow": {
+      "bytes": 4592,
+      "sha256": "68740d6c2ee6b55c871996a2d6910bac00e64565e8e0637cdddaff2cd8404320"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.26.arrow": {
+      "bytes": 4592,
+      "sha256": "1a7bb51a881272fed819078386bd26b6db701cb59008fc9f773001f04dbbf83a"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.27.arrow": {
+      "bytes": 3752,
+      "sha256": "6b53c3bac724bc127cbccbf980415299ae78fc91dce4c1c76a244af065d2f65a"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.28.arrow": {
+      "bytes": 4960,
+      "sha256": "286d50510c890f91d4c7219396f9b9f53824643a83213ce80cb10b7de9aa94e4"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.3.arrow": {
+      "bytes": 4616,
+      "sha256": "318ed07cb11899a6bdff90af57501197394bab94be0805946ccde651585a37a5"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.4.arrow": {
+      "bytes": 4616,
+      "sha256": "9b6fe9c5325eec3953e0515b4c01bdf8871874a884169ef37393188101be253c"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.5.arrow": {
+      "bytes": 4616,
+      "sha256": "83da0258cae58443dfa373378bf9473fb7f58ce0be282cbc31b4aa558bdd4f9b"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.6.arrow": {
+      "bytes": 4616,
+      "sha256": "5336ff7b4b73a7c297f6f8d45500da68126996937591a89ca4f640bfa6ff5b1a"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.7.arrow": {
+      "bytes": 4616,
+      "sha256": "89dc82b84e5f62db02aef6856fc45e847fd6740631b292202234334da43a076d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.8.arrow": {
+      "bytes": 4616,
+      "sha256": "016a45ab7bd2fd4e687de85dcd7b822bf570d21bf0489e449981c827d5227003"
+    },
+    "data/derived/01b_netfound_funnel/dump2/final/larger_label/shards/tow_test/shard.9.arrow": {
+      "bytes": 4640,
+      "sha256": "8734d2429179942a5f4fea9fc77deae6ef95f6e5bc5a3a7b773b9190ea87140b"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_0-0-0-0_68-255-255-255-255_67.pcap": {
+      "bytes": 18428,
+      "sha256": "393b7a8458078850bae4c0e28da407ae0642a31de5ea0caa4cadb34546327174"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_33621-192-168-10-3_60013.pcap": {
+      "bytes": 1949956,
+      "sha256": "28cf732f2c036812e5a2ad0b37e5bdac49272923f71c59e7712003858f15c7e2"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_34707-192-168-10-3_60002.pcap": {
+      "bytes": 194888,
+      "sha256": "6f631f43c6ae0925483c93f6bf38529a4de4c1dc7b341123f6d63b7212fba753"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_34769-192-168-10-3_60006.pcap": {
+      "bytes": 1946916,
+      "sha256": "294e9163ebe392b3a1569a57b64afaf6df1e35b23305f8c07a2ed1f26ebca48b"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_35078-192-168-10-3_60022.pcap": {
+      "bytes": 973964,
+      "sha256": "48df3deaae55c19d2a8ab0342b489979e034e0f16f0e8d8a7f7597fb29dac9f4"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_36212-192-168-10-3_60007.pcap": {
+      "bytes": 1947372,
+      "sha256": "6cb831205051dfc5371c0b0b482198bcb9a7c8a5841f69d502f7466949895d09"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_36609-192-168-10-3_60010.pcap": {
+      "bytes": 1949424,
+      "sha256": "0035c7277656b78b237a18e6bd4683f0756cc291633d190726c51e5a6c40db09"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_37454-192-168-10-3_60001.pcap": {
+      "bytes": 1947828,
+      "sha256": "775bb8e9e3b223c55339de385b6457b25660f23162b03ecf193ee625e211dd62"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_38533-192-168-10-3_60005.pcap": {
+      "bytes": 1946916,
+      "sha256": "0e4634543af1a63c93fc523cef15af75745274e31831b8c63c950b007526d19e"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_38601-192-168-10-3_60027.pcap": {
+      "bytes": 194964,
+      "sha256": "20c1143910c1c593d5ccca3b884b4426f4cc7bb98dd767c40f5b8503a6ee801f"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_40477-192-168-10-3_60011.pcap": {
+      "bytes": 1948740,
+      "sha256": "f067ac1612377b9e6ec5d1de60a7e46c9f442e31dda3bac588d89c37c4ac8bc2"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_40616-192-168-10-3_60017.pcap": {
+      "bytes": 1947372,
+      "sha256": "7b36c3a3f22505291e917e5e859eaa74d357986168fa5b5cc98e2800505b6b62"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_41081-192-168-10-3_60018.pcap": {
+      "bytes": 974268,
+      "sha256": "39f11c878df1a1df5a77898ab73fca82b68dbacead58c7c20f6f3937740b89e5"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_42755-192-168-10-3_60012.pcap": {
+      "bytes": 1946536,
+      "sha256": "e6cce08e635938590707629b90e20619ca37a6c87f24a3c7265063129d6efc17"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_42999-192-168-10-3_60020.pcap": {
+      "bytes": 1947448,
+      "sha256": "41be290e76039a1459f1a2583e5c2966d0c6433cf5ede80fe4b615140a1aee2c"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_44488-192-168-10-3_60019.pcap": {
+      "bytes": 1946840,
+      "sha256": "483d3143ed971232455c262bcfe5adbadc57797905f8a9597dc25a47f0289c9f"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_45851-192-168-10-3_60023.pcap": {
+      "bytes": 1949424,
+      "sha256": "9da582c2b610580f0eccfb6c6534970a6c34b618e478fd4d47a1e65abb03de6d"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_46243-192-168-10-3_60015.pcap": {
+      "bytes": 1949272,
+      "sha256": "bf2afe3c220a9e9e9e62f246521dfdbb8e04374fd7c65ccf4a04178446352ee3"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_49043-192-168-10-3_60009.pcap": {
+      "bytes": 973584,
+      "sha256": "48c441f2e1cf139a3bb4049696466508fdd05549608a7f16ec8b13346bfb9961"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_49067-192-168-10-3_60016.pcap": {
+      "bytes": 1949500,
+      "sha256": "e0947608ea75dda6e67c4bc7c8d0c32cbfafaa50788d5c8897735b2917ba32ab"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_51243-192-168-10-3_60004.pcap": {
+      "bytes": 1947448,
+      "sha256": "6adfbb219428dfdb4913f9422067bc0cf65bcb91c7c370c622b4d74d3fd1d921"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_53404-192-168-10-3_60014.pcap": {
+      "bytes": 1949120,
+      "sha256": "1c3bc2e70eb2640e55c511699074f5faa7a83a49eed3834de4c690fef849cf14"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_53808-192-168-10-3_60003.pcap": {
+      "bytes": 194888,
+      "sha256": "9177d4268d61b02626aaa653d03af397cddeeb9aa9d4ae5da7679c74ebd346b0"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_56382-192-168-10-3_60026.pcap": {
+      "bytes": 389828,
+      "sha256": "a0e56f6f0727fa213c2dcf5b67110f79bfc6511d6dc4dbba5ed2ea4e8397f706"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_56922-192-168-10-3_60000.pcap": {
+      "bytes": 3131452,
+      "sha256": "8ff6c960f54a4b06bf2b460fcd1c181de724d4b67ab5cac20cb876e5143452b2"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_57746-192-168-10-3_60021.pcap": {
+      "bytes": 973736,
+      "sha256": "90d090e9cfe03c3e85a234fa2b7671b58f8dd23b0b5ef1777fc16b46fdd5b6d0"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_58743-192-168-10-3_60025.pcap": {
+      "bytes": 19556,
+      "sha256": "6e4ef3797754ec1363c7febdb7ad102a9cb1d0a42d9adad055d07218eb748067"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_59213-192-168-10-3_60008.pcap": {
+      "bytes": 1949500,
+      "sha256": "3771a2c373e31317f1d6df83ac62d3553e5cb2c5c57c5f1b0e5826646df3754f"
+    },
+    "data/derived/01b_netfound_funnel/dump2/split/tow_test/tow_test-connection-udp_192-168-10-2_60479-192-168-10-3_60024.pcap": {
+      "bytes": 19556,
+      "sha256": "42a64da4ac0067a8e0a15b7a957c778a289bb688be1b185edc9067939dd939c8"
+    }
+  },
+  "python": "3.10.21",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35"
+}

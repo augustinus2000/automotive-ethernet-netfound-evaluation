@@ -1,0 +1,11 @@
+dump,stage,check,ok,detail
+dump1,2 split,each stage-1 packet in exactly one flow file,True,"flow files 31, packets 805,528, duplicates 0, stage1-only 0, stage2-only 0"
+dump1,3 extract,records map to stage-2 packets; IP/port/UDP-length fields equal,True,"extracted files 31/31, records 805,528 (IPv6 checked on raw bytes: 1), stage2 packets without record 0, field mismatches 0"
+dump1,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,"rows with label 31, without 31"
+dump1,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"arrow rows 31, reproduced rows 31, mismatched 0, packets 411"
+dump1,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"arrow rows 31, reproduced rows 31, mismatched 0, packets 2,254"
+dump2,2 split,each stage-1 packet in exactly one flow file,True,"flow files 29, packets 541,624, duplicates 0, stage1-only 0, stage2-only 0"
+dump2,3 extract,records map to stage-2 packets; IP/port/UDP-length fields equal,True,"extracted files 29/29, records 541,624 (IPv6 checked on raw bytes: 0), stage2 packets without record 0, field mismatches 0"
+dump2,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,"rows with label 29, without 29"
+dump2,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"arrow rows 29, reproduced rows 29, mismatched 0, packets 428"
+dump2,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"arrow rows 29, reproduced rows 29, mismatched 0, packets 1,918"

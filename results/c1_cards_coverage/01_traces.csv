@@ -1,0 +1,29 @@
+stem,trace,name,role,attack,p1_role,eval_a_xspur,eval_b_session,eval_attack_extra
+c00,test/benign/Benign-ReverseDriving-University-NA-NA_2,Benign-ReverseDriving-University-NA-NA_2,test,,test,True,False,False
+c01,test/benign/Benign-SlowDriving-University-NA-NA_2,Benign-SlowDriving-University-NA-NA_2,test,,test,True,False,False
+c02,test/benign/Benign-Standstill-University-NA-IVI_Update,Benign-Standstill-University-NA-IVI_Update,test,,test,True,False,False
+c03,test/benign/Benign-Standstill-University-NA-T1_RecognizeCar,Benign-Standstill-University-NA-T1_RecognizeCar,test,,test,True,False,False
+c04,test/benign/Benign-Standstill-University-NA-T2_ReadHVBatteryCheck,Benign-Standstill-University-NA-T2_ReadHVBatteryCheck,test,,test,True,False,False
+c05,test/ethernet/Ethernet-ReverseDriving-University-RearCamera-ReplaceRTP_3,Ethernet-ReverseDriving-University-RearCamera-ReplaceRTP_3,test,ReplaceRTP,test,True,True,False
+c06,test/ethernet/Ethernet-Standstill-University-Emergency-Nmap_sS_p49000_50000_MACSpoofing_IPSpoofing_vlan4,Ethernet-Standstill-University-Emergency-Nmap_sS_p49000_50000_MACSpoofing_IPSpoofing_vlan4,test,Nmap sS,test,True,True,False
+c07,test/ethernet/Ethernet-Standstill-University-IVI-Nmap_sA_MACSpoofing_vlan3_1,Ethernet-Standstill-University-IVI-Nmap_sA_MACSpoofing_vlan3_1,test,Nmap sA,test,True,True,False
+c08,test/ethernet/Ethernet-Standstill-University-IVI-Nmap_sF_p49000_50000_IPSpoofing_vlan3,Ethernet-Standstill-University-IVI-Nmap_sF_p49000_50000_IPSpoofing_vlan3,test,Nmap sF,test,True,True,False
+c09,test/ethernet/Ethernet-Standstill-University-IVI-RestAPI_Crash_vlan3,Ethernet-Standstill-University-IVI-RestAPI_Crash_vlan3,test,RestAPI crash,test,True,True,False
+c10,train/benign/Benign-FastDriving-DrivingSchool-NA-NA,Benign-FastDriving-DrivingSchool-NA-NA,train,,train,False,False,False
+c11,train/benign/Benign-ReverseDriving-DrivingSchool-NA-NA,Benign-ReverseDriving-DrivingSchool-NA-NA,train,,train,False,False,False
+c12,train/benign/Benign-SlowDriving-University-NA-Indicators,Benign-SlowDriving-University-NA-Indicators,val,,val,False,False,False
+c13,train/benign/Benign-Standstill-University-NA-BusSilence,Benign-Standstill-University-NA-BusSilence,train,,train,False,False,False
+c14,train/benign/Benign-Standstill-University-NA-BusSilenceWakeUp,Benign-Standstill-University-NA-BusSilenceWakeUp,train,,train,False,False,False
+c15,train/benign/Benign-Standstill-University-NA-IVI_DownloadGames,Benign-Standstill-University-NA-IVI_DownloadGames,train,,train,False,False,False
+c16,train/benign/Benign-Standstill-University-NA-IgnitionOff,Benign-Standstill-University-NA-IgnitionOff,train,,train,False,False,False
+c17,train/benign/Benign-Standstill-University-NA-IgnitionOff_FailedUpdate,Benign-Standstill-University-NA-IgnitionOff_FailedUpdate,train,,train,False,False,False
+c18,train/benign/Benign-Standstill-University-NA-IgnitionOff_LockUnlock,Benign-Standstill-University-NA-IgnitionOff_LockUnlock,val,,val,False,False,False
+c19,train/benign/Benign-Standstill-University-NA-NA_1,Benign-Standstill-University-NA-NA_1,train,,train,False,False,False
+c20,train/benign/Benign-Standstill-University-NA-T1_DeleteDTC_2,Benign-Standstill-University-NA-T1_DeleteDTC_2,train,,train,False,False,False
+c21,train/benign/Benign-Standstill-University-NA-T2_ReadVIN,Benign-Standstill-University-NA-T2_ReadVIN,train,,train,False,False,False
+c22,train/ethernet/Ethernet-ReverseDriving-University-RearCamera-ReplaceRTP_2,Ethernet-ReverseDriving-University-RearCamera-ReplaceRTP_2,attack_extra,ReplaceRTP,none,False,False,True
+c23,train/ethernet/Ethernet-Standstill-University-Emergency-Nmap_sS_IPSpoofing_vlan4_4,Ethernet-Standstill-University-Emergency-Nmap_sS_IPSpoofing_vlan4_4,attack_extra,Nmap sS,none,False,False,True
+c24,train/ethernet/Ethernet-Standstill-University-IVI-Nmap_sA_MACSpoofing_vlan3_3,Ethernet-Standstill-University-IVI-Nmap_sA_MACSpoofing_vlan3_3,attack_extra,Nmap sA,none,False,False,True
+c25,train/ethernet/Ethernet-Standstill-University-IVI-Nmap_sA_p49000_50000_IPSpoofing_vlan3,Ethernet-Standstill-University-IVI-Nmap_sA_p49000_50000_IPSpoofing_vlan3,attack_extra,Nmap sA,none,False,False,True
+c26,train/ethernet/Ethernet-Standstill-University-IVI-Nmap_sS_MACSpoofing_IPSpoofing_InvalidIP_vlan3,Ethernet-Standstill-University-IVI-Nmap_sS_MACSpoofing_IPSpoofing_InvalidIP_vlan3,attack_extra,Nmap sS,none,False,False,True
+c27,train/ethernet/Ethernet-Standstill-University-IVI-Nmap_sS_p49000_50000_vlan3,Ethernet-Standstill-University-IVI-Nmap_sS_p49000_50000_vlan3,attack_extra,Nmap sS,none,False,False,True

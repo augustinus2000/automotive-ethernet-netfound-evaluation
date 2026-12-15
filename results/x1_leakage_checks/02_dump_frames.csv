@@ -1,0 +1,13 @@
+dump,other,cls,packets,distinct_frames,bytes_in_other,bytes_in_other_same_cls,bytes_and_t_rel_in_other,bytes_and_abs_ts_in_other
+dump1,dump2,C_D,85466,55247,0,0,0,0
+dump1,dump2,C_R,29847,29828,0,0,0,0
+dump1,dump2,F_I,35112,66,35112,35112,0,0
+dump1,dump2,M_F,33765,6000,0,0,0,0
+dump1,dump2,Normal,954912,931507,3334,3334,0,0
+dump1,dump2,P_I,64635,1,64635,64635,0,0
+dump2,dump1,C_D,41203,39054,0,0,0,0
+dump2,dump1,C_R,29847,29840,0,0,0,0
+dump2,dump1,F_I,16962,66,16962,16962,0,0
+dump2,dump1,M_F,16809,3000,0,0,0,0
+dump2,dump1,Normal,660777,649662,2415,2415,0,0
+dump2,dump1,P_I,26013,1,26013,26013,0,0

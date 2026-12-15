@@ -1,0 +1,128 @@
+{
+ "addresses_seen": {
+  "dst_mac": 71,
+  "ip_dst": 79,
+  "ip_src": 28,
+  "src_mac": 14
+ },
+ "endpoints_seen": 1285,
+ "flow_keys_seen": 3116,
+ "group_rate_stats": {
+  "mean": {
+   "ARP": 1.0,
+   "IPv6/ICMPv6": 5.364,
+   "IPv6/TCP": 23.786,
+   "IPv6/UDP": 216.175,
+   "IPv6/other": 2.9,
+   "gPTP": 10.566
+  },
+  "std": {
+   "ARP": 0.0,
+   "IPv6/ICMPv6": 6.047,
+   "IPv6/TCP": 26.802,
+   "IPv6/UDP": 184.039,
+   "IPv6/other": 1.931,
+   "gPTP": 4.035
+  }
+ },
+ "length_keys_seen": 2820,
+ "rtp_streams": {
+  "L|fd53:e13b:32e:d29b:8ab4:b57e:da46:938b|ff14:8d5:1f:d911:258d:55b5:c37b:3063|17|42993|42800": {
+   "rows": 294345,
+   "seq_steps": [
+    0,
+    1,
+    65535
+   ],
+   "ssrc_count": 1,
+   "ts_step_max": 39989220,
+   "ts_step_min": 0
+  }
+ },
+ "sender_fingerprints": {
+  "111919707293019": {
+   "tcp_opts": 4,
+   "tcp_window": 172,
+   "ttl": 1
+  },
+  "137225075005506": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 2
+  },
+  "146830460287614": {
+   "tcp_opts": 5,
+   "tcp_window": 416,
+   "ttl": 2
+  },
+  "176800915694346": {
+   "tcp_opts": 4,
+   "tcp_window": 382,
+   "ttl": 2
+  },
+  "18363905876542": {
+   "tcp_opts": 3,
+   "tcp_window": 157,
+   "ttl": 1
+  },
+  "18984523545758": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 1
+  },
+  "211552239457713": {
+   "tcp_opts": 2,
+   "tcp_window": 1,
+   "ttl": 1
+  },
+  "21470838777433": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 1
+  },
+  "229228744439408": {
+   "tcp_opts": 5,
+   "tcp_window": 47,
+   "ttl": 3
+  },
+  "252710462413289": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 1
+  },
+  "270960131270582": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 0
+  },
+  "32551428838805": {
+   "tcp_opts": 3,
+   "tcp_window": 75,
+   "ttl": 2
+  },
+  "41138569517960": {
+   "tcp_opts": 6,
+   "tcp_window": 642,
+   "ttl": 2
+  },
+  "73165685189103": {
+   "tcp_opts": 2,
+   "tcp_window": 22,
+   "ttl": 2
+  }
+ },
+ "streams_with_rate_stats": 2414,
+ "tcp_flags_seen": [
+  2,
+  4,
+  16,
+  17,
+  18,
+  20,
+  24,
+  25
+ ],
+ "tcp_service_endpoints": 55,
+ "train_benign_rows": 3776479,
+ "view": "V2_noimp"
+}

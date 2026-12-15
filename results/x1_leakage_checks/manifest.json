@@ -1,0 +1,50 @@
+{
+  "code_sha256": {
+    "01_tow_preboundary.py": "67600b87d93a001ddbec1bbeefafa1140b8957d10a1f13624549069ef7ddd724",
+    "02_tow_overlap.py": "f7b27d28452c39a369e4c96e477eca935d90930e9fa8ad86e284bfa3258e40b5",
+    "03_cards_traces.py": "8eca74378aeca78600d75cf37417cd9c1de76e988a1fa74d012d009b7bef264a",
+    "04_cards_splitter_loss.py": "6a0947e20e6be08b205f7fe110aed4af6caa6326e1f429abbe1eaf63cf2010a8",
+    "05_manifest.py": "22f53930179ad505772d183199937a10a9669ca3c601a8ea193de2ffc17c3a4c",
+    "README.md": "da4d6b57162199519df5e79d405ccf722b60dd4aa4ff5747d9eb823e04dee0c8",
+    "run_all.sh": "809cbf484ff528a218f632f9b326ab5653f645cfc226b73f69df43977a434837",
+    "x1_common.py": "ff6856becdd93236a06d0082afd6e331af15b4daf6a29b30f02ea3464eee58c2"
+  },
+  "dependency_sha256": {
+    "repro/00_dataset/splits.py": "ae51fae998813b394b9894d5bc5219189023443d7377d35ac791efb3b27373e2",
+    "repro/00_dataset/common.py": "33ba123c5f34eacfca0e99a8d0d0197753c2819a23712673d9a5ee0e3cedf259",
+    "repro/02_shortcut/sc_common.py": "267e8c5a735b8fcbb9490680b9856aaa6a053e85117a8ee5c529afcc5e5cb97a",
+    "repro/c0_cards_dataset/splits.py": "a067226a2d20550e279f5af86b697b7bf39c6f9a1d4c41e105856ec0b88807a8",
+    "repro/c0_cards_dataset/cards_common.py": "1e2397ff146237a6275b241533ecf9146cc2c7948405866e70c7c6034695a9ea",
+    "repro/c1_cards_coverage/cc_common.py": "1dce143cd45ef4dae3afd58e5713436bacb010ea4c03b8cda96dcd5dfcca3b48",
+    "pre_process_src/Tokenize_subflow_meta_pktcap.py": "014eaee472de84053c01458ee64850c09731a7d4113233d8cbff35a610e1e376"
+  },
+  "input_sha256": {
+    "data/derived/02_shortcut/subflows.parquet": "e297cd908a607f2ee597cd7a5b6818d00deb627a6a1f0d1786d8dd89f981a544",
+    "results/c2_cards_shortcut/03_coverage.csv": "13f5044d47726d060917a61dcac19cd70daacbb29002994cb64817b9e183794e",
+    "data/derived/02_shortcut/dump1/subflows/pktcap/packet_idx.npz": "04213d9265500e5cab7b2bd08142aeb486cbad5485c14bf853887d32041e6299",
+    "data/derived/02_shortcut/dump1/subflows/fixed12/packet_idx.npz": "4fb7ba4ce6b1fc474c5bb53aa38bc7118c53d4d6953fed970a2f676f931ec343",
+    "data/derived/02_shortcut/dump2/subflows/pktcap/packet_idx.npz": "be904a440154e4b9501a55666dfb97d255c2e845275b9fde094e572e178dbe07",
+    "data/derived/02_shortcut/dump2/subflows/fixed12/packet_idx.npz": "b3b1fcec91a5023a8a66aafe56cc9c970e1bde0f7e1e65c788ac3643af6b180d"
+  },
+  "outputs_sha256": {
+    "01_preboundary_checks.csv": "49a3c63095851356acc056a49e22020c3aa21b57872eb6a11eb7a327b3ea7c5b",
+    "01_preboundary_values.csv": "7d1f1da2ca303dd5df7565baa82d7676767c04d6c3760772fbd1afc53edd9662",
+    "02_boundary_sameflow.csv": "adf862cdfad241ae12b68e80a71dfbe462bf96aea85f6ccf3ebac73802b45afb",
+    "02_dump_cr.csv": "c4a5d16e4ee739d5757570e3122ea089cf55fd3ffae0495e36d626c9b9399148",
+    "02_dump_frames.csv": "6b77327ea9f8667aaf5b087d95d9862beb4ad7da47a9fc34f4a63013676e63e4",
+    "02_dump_ranges.csv": "539773163d4bba4e3c6496c19677a9e1cb760b13cf96e6167769a5b2989e86fd",
+    "02_split_overlap.csv": "aefa36d69e4943d74485e07bbaad54a1121ca4deb80bc522055f5cf2c8d08add",
+    "03_bytes_sharing_top.csv": "f66eda8fc345ec466cf49430863b3f30d77e62ef557d9a1727b8d7466920bbcd",
+    "03_c2_roles.csv": "5f2bb0de281b0274fcb5548128316146c0cb4c22626cac10b0be59dc7154567e",
+    "03_frame_time_dups.csv": "c5d9f1cd43ac9cb64af7f7eb372719ca4b7294838d5617243cf7f80392d2933d",
+    "03_summary.csv": "a669a9f039734caf75969d19547ce5ee28c002e309587a887e6d99de3e000916",
+    "03_time_overlap.csv": "e51ea29d9ef40b2e4d371fbddfd55f447943b19d785d1405ef7d76ae727ab283",
+    "03_trace_files.csv": "908072d5e59db1e53a54baa665ebafb1229f7bf8b7f8fac7b78398e99fa6d24e",
+    "04_splitter_loss.csv": "dcf24c4e8a9a9779c839eef07d863b08091d701e2e7a4931d8cf094006291c31"
+  },
+  "note": "CarDS raw zips and C0 parquets: per-trace sha256 of the pcapng members is in 03_trace_files.csv",
+  "python": "3.10.21",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "scipy": "1.15.3"
+}

@@ -1,0 +1,34 @@
+{
+  "code_sha256": {
+    "01_input_checks.py": "4a2d71ec5f4611ed0a90e644d95f9a773fc20c4eee07bc3cd7d8c3586dddde23",
+    "02_thresholds.py": "1751d999fa987e0fe1b3ef02c2ae36596bfc171df7d5296e6756be7fa794ea35",
+    "03_report.py": "b68c535a875ea16abbb6ac1f55b85099b58904471bf95044346809b3773accf9",
+    "README.md": "92fd3dfc7efa2d5bdebdb0834d9091291eea7b624843faba2564e344c23b2612",
+    "run_all.sh": "eb6de6930eea1d43e882aea74416984c2fe129b66098c0cd678c026ede021da3",
+    "tt_common.py": "59e5b7a58b483a0f348ee7e19db9d1e2ba866e291b8cbb033be21e5337296156"
+  },
+  "dependency_sha256": {
+    "repro/02_shortcut/04_score.py": "85b3f711870e66f5f8291278f08bcec6587e7ce05b3eb8d4bf0ccea614f9f130",
+    "repro/02_shortcut/01_build_subflows.py": "00b4de995ac4edc0a3f11111cbf74a9e062062ea1cc1327bfec6104cb27ff116",
+    "repro/02_shortcut/sc_common.py": "267e8c5a735b8fcbb9490680b9856aaa6a053e85117a8ee5c529afcc5e5cb97a",
+    "repro/c3_cards_baselines/03_evaluate.py": "413c336dc32f0062202c3793d61a7d6c8c0830e71ed4f43d5b1c1d74859d2a14",
+    "repro/c2_cards_shortcut/c2_common.py": "b27e16d4ba0a990bc54177a54078db2f590767323ac8fdb2ef9186fbea00e92d",
+    "pre_process_src/Tokenize_subflow_meta_pktcap.py": "014eaee472de84053c01458ee64850c09731a7d4113233d8cbff35a610e1e376"
+  },
+  "input_sha256": {
+    "data/derived/02_shortcut/subflows.parquet": "e297cd908a607f2ee597cd7a5b6818d00deb627a6a1f0d1786d8dd89f981a544",
+    "results/02_shortcut/04_metrics.csv": "0283570c681388e8eeb201001f3f785298a5cf622905c59e6f738347b4f9bc0d",
+    "data/derived/02_shortcut/dump1/subflows/pktcap/emb_masked.npy": "029118691e27e719edf2236a4697d44abd5cd99e0dbc7a107d87ce62f53da70c",
+    "data/derived/02_shortcut/dump1/subflows/fixed12/emb_masked.npy": "a6e8c0f1f8d51403309b5f7d2bad6462d04a9180a947cf71af13a3d44b13bce2",
+    "data/derived/02_shortcut/dump2/subflows/pktcap/emb_masked.npy": "3bf324579b2b99399b98f5f6068737720b417e343f3387e5048369242b18b003",
+    "data/derived/02_shortcut/dump2/subflows/fixed12/emb_masked.npy": "0252fc6ec04602b029030bf3f38ac6a481a11227da797658c100790030a00102"
+  },
+  "outputs_sha256": {
+    "01_input_checks.csv": "8e4570265d67495fe4808189b4eea3215fc9b3acf9882b177766bd0bb04e9ffb",
+    "02_auroc_check.csv": "9391eab7c36d9dbb73f2d5a3fea622a2b495df0a7611d15338be76f1d4462330",
+    "02_thresholds.csv": "64ecb0ab2e9d5e2ea08903a87ba1399072604d5ec7340c9818ee20ce22e24b00"
+  },
+  "python": "3.10.21",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3"
+}

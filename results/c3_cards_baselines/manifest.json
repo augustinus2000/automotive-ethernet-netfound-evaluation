@@ -1,0 +1,271 @@
+{
+ "c0_code_sha256": {
+  "cards_common.py": "1e2397ff146237a6275b241533ecf9146cc2c7948405866e70c7c6034695a9ea",
+  "pcapng.py": "91960569bfb18977f2536cc435d963c19961b3d5e057427acff68661495fb11c",
+  "splits.py": "a067226a2d20550e279f5af86b697b7bf39c6f9a1d4c41e105856ec0b88807a8"
+ },
+ "code_sha256": {
+  "01_fields.py": "c502b492753de8c5c04946e532dfc74624dcdac1081fc0e784f7b58d5293ab2d",
+  "02_scores.py": "bb96c014fb2d8007aa89d847a95afe43a2c085be6dc4d8645614df18f4c6eb4a",
+  "02b_dev_rtp_check.py": "58a405178e6689d5a49d0975aab1eee4938a07698c3c09ea569c759e513990fb",
+  "03_evaluate.py": "413c336dc32f0062202c3793d61a7d6c8c0830e71ed4f43d5b1c1d74859d2a14",
+  "04_diagnostics.py": "1e3a4f4418398c2507887960cf409fcf7a35b94c4b2ecdc8a647d9a9430635bd",
+  "06_report.py": "9e1d19ec53a68bf7670a0f6c73babaa91d2d744042681e1f87103f45127c93b4",
+  "README.md": "77a8e52773e3ce0dc33d2be8deaae6980512fbae2dd8da32a6860f9a19b88ce5",
+  "c3_common.py": "2190e386f0a66d72aaf76ea075ae480aa4605527ca99f4a66e864e796ae0e14b",
+  "reference.json": "d2b397c26f060f2aed4e9a6fc9dfa8edde2cd9a7cc264f1f96cf7063d8e5cf19",
+  "run_all.sh": "0df2236ff09952f6116f55ca0fbe879bce6b2eb33ae69077c11eee2e359357f1",
+  "test_c3.py": "7224045bea42bb3b4acb2a297c1c02f95be98b5cbb7528d72b5e87971f393ac4"
+ },
+ "derived": [
+  {
+   "bytes": 256406919,
+   "path": "data/derived/c3_cards_baselines/scores/V2.parquet"
+  },
+  {
+   "bytes": 234729010,
+   "path": "data/derived/c3_cards_baselines/scores/V1.parquet"
+  },
+  {
+   "bytes": 256997587,
+   "path": "data/derived/c3_cards_baselines/scores/V2_noimp.parquet"
+  }
+ ],
+ "inputs": [
+  {
+   "c0_parquet_bytes": 29503803,
+   "c0_parquet_sha256": "7402f6cf5fbdf3c88204dcd3083b94174594bfe4bf744819ca634233a1f3fec6",
+   "trace": "test/advanced/Advanced-ReverseDriving-University-GearSwitch-NA"
+  },
+  {
+   "c0_parquet_bytes": 15785904,
+   "c0_parquet_sha256": "8aa134dbe7cfea5c647fb2781e799e0544a42f48e499c0ea0c03aae1361b29ea",
+   "trace": "test/advanced/Advanced-SlowDriving-University-ICWarningLights-NA_2"
+  },
+  {
+   "c0_parquet_bytes": 10282544,
+   "c0_parquet_sha256": "ef9da172107326185eab48aedf232e32714bca2cdcc5b96984873396bf1f98a8",
+   "trace": "test/advanced/Advanced-SlowDriving-University-Indicator-NA_2"
+  },
+  {
+   "c0_parquet_bytes": 29445420,
+   "c0_parquet_sha256": "d637c2300743ce91e5aa481b3534cab50037f1622e09dbc89ad1838ee6d66727",
+   "trace": "test/benign/Benign-ReverseDriving-University-NA-NA_2"
+  },
+  {
+   "c0_parquet_bytes": 10413017,
+   "c0_parquet_sha256": "e2f56647c448ed97f90a40704fc82f669d1ce4782b463759020bc271db387cd2",
+   "trace": "test/benign/Benign-SlowDriving-University-NA-NA_2"
+  },
+  {
+   "c0_parquet_bytes": 10762032,
+   "c0_parquet_sha256": "34a9895d6a94abb9c14b427a787417488ccd54fa3648814ef08325e8aa26546a",
+   "trace": "test/benign/Benign-Standstill-University-NA-IVI_Update"
+  },
+  {
+   "c0_parquet_bytes": 4079843,
+   "c0_parquet_sha256": "5f6c6f284958bbab0c9c8d01cd4ee4d27f31582ca6f0db5f80b3fca2b1800a25",
+   "trace": "test/benign/Benign-Standstill-University-NA-T1_RecognizeCar"
+  },
+  {
+   "c0_parquet_bytes": 6246871,
+   "c0_parquet_sha256": "bf3d790da7c00795fb9bea2974e9fe3e72982584d2ff7724882b2ef34e9e3e4c",
+   "trace": "test/benign/Benign-Standstill-University-NA-T2_ReadHVBatteryCheck"
+  },
+  {
+   "c0_parquet_bytes": 29523251,
+   "c0_parquet_sha256": "8a3f14d7319c089ecb2e2cd0b1452908c7dfe439470847bdd74b509ec2986b3b",
+   "trace": "test/dos/DoS-ReverseDriving-University-CAN7-NA"
+  },
+  {
+   "c0_parquet_bytes": 10396964,
+   "c0_parquet_sha256": "ec25008bacae33b9bca1e2c91e022ced55239cf3814feec059ef3ed62a37cb32",
+   "trace": "test/dos/DoS-SlowDriving-University-IndicatorLeft-Flam_2"
+  },
+  {
+   "c0_parquet_bytes": 30314582,
+   "c0_parquet_sha256": "bb7f69d8bca96a66d31218724c1040bd63b661329102a07d682c576ec9433424",
+   "trace": "test/ethernet/Ethernet-ReverseDriving-University-RearCamera-ReplaceRTP_3"
+  },
+  {
+   "c0_parquet_bytes": 31734280,
+   "c0_parquet_sha256": "a6b44222f508896f0536c7a4045319b3312f298be71f391e1a2910669058a25a",
+   "trace": "test/ethernet/Ethernet-Standstill-University-Emergency-Nmap_sS_p49000_50000_MACSpoofing_IPSpoofing_vlan4"
+  },
+  {
+   "c0_parquet_bytes": 23899282,
+   "c0_parquet_sha256": "d749c2a004b6c241186ee4d311e5b642c135b0ebca18466a6e4514d49fd7f311",
+   "trace": "test/ethernet/Ethernet-Standstill-University-IVI-Nmap_sA_MACSpoofing_vlan3_1"
+  },
+  {
+   "c0_parquet_bytes": 2553109,
+   "c0_parquet_sha256": "cb8f2de69154f854e5a978ca2557191e5221f8e459715e45e44d3e9b9b35a1fe",
+   "trace": "test/ethernet/Ethernet-Standstill-University-IVI-Nmap_sF_p49000_50000_IPSpoofing_vlan3"
+  },
+  {
+   "c0_parquet_bytes": 10038354,
+   "c0_parquet_sha256": "d6834bbf5c023db7b847831fa8bec81cbbde3376578969b49084146002601a18",
+   "trace": "test/ethernet/Ethernet-Standstill-University-IVI-RestAPI_Crash_vlan3"
+  },
+  {
+   "c0_parquet_bytes": 24341313,
+   "c0_parquet_sha256": "1b365f25b2828d42ab6e13318f03b7f32eaee427ac5b6deba3ec63572b59b932",
+   "trace": "test/fuzzing/Fuzzing-SlowDriving-University-CAN8-WholePayload_20ms"
+  },
+  {
+   "c0_parquet_bytes": 10408053,
+   "c0_parquet_sha256": "1eac418c51231316e236c7425322b7fa91656e135831da7c90c39dc3f3fe81d6",
+   "trace": "test/fuzzing/Fuzzing-SlowDriving-University-Sunroof-Signal"
+  },
+  {
+   "c0_parquet_bytes": 19146374,
+   "c0_parquet_sha256": "8c7a63f57a9a98fbb6cabf6044cd73106204d83f3aeef5531c9c58370635fbfe",
+   "trace": "test/fuzzing/Fuzzing-Standstill-University-CAN1-WholePayload_20ms"
+  },
+  {
+   "c0_parquet_bytes": 19134831,
+   "c0_parquet_sha256": "58780765679dca12ef341c81b9ebcbcc85b870d3b8f88e666066d0a5ce5ad8b5",
+   "trace": "test/replay/Replay-FastDriving-DrivingSchool-GearSwitch-NA"
+  },
+  {
+   "c0_parquet_bytes": 28323385,
+   "c0_parquet_sha256": "12e7f4838f6d3302c5be9b4f25d11bdf4c56dc27d7a478d008f7ca71de334ee0",
+   "trace": "test/replay/Replay-ReverseDriving-University-IndicatorLeft-NA"
+  },
+  {
+   "c0_parquet_bytes": 10194849,
+   "c0_parquet_sha256": "3cc1c4b072908435bd26f86f36c2ce99a28bb955c14657ed4016e5a5d4fa1a3e",
+   "trace": "test/replay/Replay-Standstill-DrivingSchool-CAN7-NA"
+  },
+  {
+   "c0_parquet_bytes": 29065942,
+   "c0_parquet_sha256": "4c02c31c9cd68c419f64de8815f8bdbab1bbfc024cbffa20838769a8af3256f1",
+   "trace": "test/spoofing/Spoofing-ReverseDriving-DrivingSchool-IndicatorLeft-NA"
+  },
+  {
+   "c0_parquet_bytes": 10419726,
+   "c0_parquet_sha256": "8f1b5f1e46ae828a10b0e83d0df94c7196896596151973f9a7fb22ab9be9b46c",
+   "trace": "test/spoofing/Spoofing-SlowDriving-University-GearSwitch-NA"
+  },
+  {
+   "c0_parquet_bytes": 10388987,
+   "c0_parquet_sha256": "a76ae93ecb41a20309ffc2f2109d13cd004c0361dfd8113cfbfeaec2407f7f96",
+   "trace": "test/spoofing/Spoofing-SlowDriving-University-UnusedID-NA"
+  },
+  {
+   "c0_parquet_bytes": 111382595,
+   "c0_parquet_sha256": "20698f70d105336a0bdeff3ca4625d741195be55652769af8f6ea14d8b1e302a",
+   "trace": "test/uds/UDS-Standstill-University-NA-CaringCaribou_Auto_1"
+  },
+  {
+   "c0_parquet_bytes": 60395091,
+   "c0_parquet_sha256": "513fd2aa078e84228ef9c8fadb4a64460c04fdf769e343df1146dd52f113ab8c",
+   "trace": "test/v_mode/Vmode-ReverseDriving-University-GearSwitch-Drop"
+  },
+  {
+   "c0_parquet_bytes": 10737902,
+   "c0_parquet_sha256": "162ac58fc4b1e96be2ad13658b086057d9aedfab954ad841ffd22c9fc7c852c4",
+   "trace": "test/v_mode/Vmode-Standstill-University-IndicatorLeft-ModifySignal_OriginalCRC"
+  },
+  {
+   "c0_parquet_bytes": 9794728,
+   "c0_parquet_sha256": "cf2758a01df3e72286407e810a0bc2b38bffe87df8db59c4f71883dc736321b1",
+   "trace": "test/v_mode/Vmode-Standstill-University-KeyFob-Delay"
+  },
+  {
+   "c0_parquet_bytes": 27621754,
+   "c0_parquet_sha256": "59544ba41f8b94a0934a62569366ca1654c8349c3cbded0e90e8bc01b09daf0c",
+   "trace": "train/benign/Benign-FastDriving-DrivingSchool-NA-NA"
+  },
+  {
+   "c0_parquet_bytes": 29966129,
+   "c0_parquet_sha256": "cdd16fae2c8aed49d7148ab836668121bc31da4f8548a3069fba68b198932e26",
+   "trace": "train/benign/Benign-ReverseDriving-DrivingSchool-NA-NA"
+  },
+  {
+   "c0_parquet_bytes": 18335194,
+   "c0_parquet_sha256": "d71a7e4f9052d7ba1e71c017bb1c0f65256b49f0c751939d762dc4202ac4348b",
+   "trace": "train/benign/Benign-SlowDriving-University-NA-Indicators"
+  },
+  {
+   "c0_parquet_bytes": 16047551,
+   "c0_parquet_sha256": "03dbcdea87d68040a9d0f814247db99a76a3c90bfdb1eb889ac6bb605f70818a",
+   "trace": "train/benign/Benign-Standstill-University-NA-BusSilence"
+  },
+  {
+   "c0_parquet_bytes": 4688846,
+   "c0_parquet_sha256": "f1359220f6503e5a4024a6c13a5b7c680ca0fe41f63b73506d5fa185397c9558",
+   "trace": "train/benign/Benign-Standstill-University-NA-BusSilenceWakeUp"
+  },
+  {
+   "c0_parquet_bytes": 33039476,
+   "c0_parquet_sha256": "d4719513a095f7ae8fbda209f44c945ae4ca1dc79c817ee4d523d60174305188",
+   "trace": "train/benign/Benign-Standstill-University-NA-IVI_DownloadGames"
+  },
+  {
+   "c0_parquet_bytes": 10853292,
+   "c0_parquet_sha256": "f1ea50b0ac8b8ba83b41447f49f4f3cf097160390cd37c025ef578f109527a3f",
+   "trace": "train/benign/Benign-Standstill-University-NA-IgnitionOff"
+  },
+  {
+   "c0_parquet_bytes": 90689869,
+   "c0_parquet_sha256": "4ec72da1a6b2bbfb6000a230040433077f2b595b386629ccc2e02a61d5ca847b",
+   "trace": "train/benign/Benign-Standstill-University-NA-IgnitionOff_FailedUpdate"
+  },
+  {
+   "c0_parquet_bytes": 10917959,
+   "c0_parquet_sha256": "824eef8236d356a4a68eea5da906a830c9a78c003b8a9841b72ff6669dd798e3",
+   "trace": "train/benign/Benign-Standstill-University-NA-IgnitionOff_LockUnlock"
+  },
+  {
+   "c0_parquet_bytes": 17466994,
+   "c0_parquet_sha256": "c4cab288c1df6890f2ba3506fee0679646a1b2a5da7af13eca8a0f449bfa7dfb",
+   "trace": "train/benign/Benign-Standstill-University-NA-NA_1"
+  },
+  {
+   "c0_parquet_bytes": 26583351,
+   "c0_parquet_sha256": "cd2ec20ff7c6f05289a42a112ec964dbc8fb29dfbcabd69139b12de2890fb0a6",
+   "trace": "train/benign/Benign-Standstill-University-NA-T1_DeleteDTC_2"
+  },
+  {
+   "c0_parquet_bytes": 3438065,
+   "c0_parquet_sha256": "97bef34f247bf316695ea12d791434fe678217c2ecf11ce9fa57298ca5f7fde4",
+   "trace": "train/benign/Benign-Standstill-University-NA-T2_ReadVIN"
+  },
+  {
+   "c0_parquet_bytes": 27733845,
+   "c0_parquet_sha256": "8efcd128a5246e28d260c996ca6cf6c499f6a80b65424ae5bf3a61ac81699e4c",
+   "trace": "train/ethernet/Ethernet-ReverseDriving-University-RearCamera-ReplaceRTP_2"
+  },
+  {
+   "c0_parquet_bytes": 31324006,
+   "c0_parquet_sha256": "e8112e03711ab63434a6c80fd0aca6ce21e27797eb33436f78f2fb7b9ad1314e",
+   "trace": "train/ethernet/Ethernet-Standstill-University-Emergency-Nmap_sS_IPSpoofing_vlan4_4"
+  },
+  {
+   "c0_parquet_bytes": 25583636,
+   "c0_parquet_sha256": "405c68a4f6270cf6fe7e619bb26ae11439240540357ffbf23c9d166807bd2ecd",
+   "trace": "train/ethernet/Ethernet-Standstill-University-IVI-Nmap_sA_MACSpoofing_vlan3_3"
+  },
+  {
+   "c0_parquet_bytes": 4084276,
+   "c0_parquet_sha256": "8487b7a4d44cac1d772be61804ccb52b9caf78ccda154ecd831b9e55e3182ce2",
+   "trace": "train/ethernet/Ethernet-Standstill-University-IVI-Nmap_sA_p49000_50000_IPSpoofing_vlan3"
+  },
+  {
+   "c0_parquet_bytes": 32819281,
+   "c0_parquet_sha256": "75bc2b0b4dc30b20c89980aa9cb4015eb4d2518cd48052e3501d96659a7547b3",
+   "trace": "train/ethernet/Ethernet-Standstill-University-IVI-Nmap_sS_MACSpoofing_IPSpoofing_InvalidIP_vlan3"
+  },
+  {
+   "c0_parquet_bytes": 4255908,
+   "c0_parquet_sha256": "1e5a15f9921eb25393a37275d441f1f1f62435d296c9e7826133032944dd49d0",
+   "trace": "train/ethernet/Ethernet-Standstill-University-IVI-Nmap_sS_p49000_50000_vlan3"
+  }
+ ],
+ "numpy": "2.2.6",
+ "pandas": "2.3.3",
+ "python": "3.10.21",
+ "scapy": "2.7.0",
+ "sklearn": "1.7.2"
+}

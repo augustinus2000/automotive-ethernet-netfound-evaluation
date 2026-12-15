@@ -1,0 +1,3 @@
+scope,traces,distinct_sha256,pairs,time_overlap_pairs,time_overlap_pairs_cross_role,max_share_of_smaller,pairs_share_ge_0_5,max_share_cross_role,frame_time_dup_keys_on_timeline,frame_time_dup_keys_imputed
+P1+extra,28,28,378,0,0,0.17927217445009264,0,0.04269191704072606,0,0
+all76,76,76,2850,0,0,0.17927217445009264,0,0.11506147959531039,0,0

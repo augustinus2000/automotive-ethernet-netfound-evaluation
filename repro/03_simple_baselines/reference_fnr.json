@@ -1,0 +1,6 @@
+{
+  "_note": "Reference FNR values provided by the user (2026-10-15). Different units / windowing / thresholds -> not directly comparable; listed side by side only.",
+  "AERO (reported FNR)":   {"C_D": 0.0086, "C_R": 0.0425, "M_F": 0.0330, "F_I": 0.0243, "P_I": 0.0004},
+  "X-SPUR (reported FNR)": {"C_D": 0.0000, "C_R": 0.0014, "F_I": 0.1577, "M_F": 0.0000, "P_I": 0.0013},
+  "X-SPUR (reported overall FPR)": 0.0081
+}

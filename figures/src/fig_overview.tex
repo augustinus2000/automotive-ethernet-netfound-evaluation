@@ -1,0 +1,83 @@
+% Overview of the methodology (reproduction of the week-8 Fig. 1).
+% Compile from the repository root (create figures/regenerated first):
+%   pdflatex -output-directory=figures/regenerated figures/src/fig_overview.tex
+% Natural width is about 172 mm, close to the IEEE Access \textwidth (177.5 mm).
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usetikzlibrary{arrows.meta,calc,fit,backgrounds}
+
+\definecolor{stageA}{HTML}{EEEEFA}
+\definecolor{stageB}{HTML}{E9F6E9}
+\definecolor{stageC}{HTML}{FCF0E4}
+
+\tikzset{
+  >={Stealth[length=1.8mm]},
+  every node/.style={font=\footnotesize, align=center},
+  blk/.style={draw=black!80, fill=white, rounded corners=1.5pt, minimum height=9.5mm, inner sep=2pt, text width=#1},
+  blk/.default=24mm,
+  gry/.style={blk=#1, fill=black!8},
+  gry/.default=24mm,
+  sub/.style={font=\scriptsize},
+  stage/.style={rounded corners=3pt, inner sep=2.5mm, fill=#1},
+  stitle/.style={font=\footnotesize\bfseries, anchor=north west, inner sep=0pt},
+  link/.style={->, thick, black!80},
+  conn/.style={->, black!60},
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1mm, y=1mm]
+
+% ---------------- 1. Input stage ----------------
+\node[gry=18mm] (raw)   at (14, 0)  {Raw\\packets};
+\node[blk=24mm] (filt)  at (48, 0)  {Protocol filter};
+\node[blk=24mm] (split) at (82, 0)  {Flow splitting};
+\node[blk=50mm] (sub)   at (135,0)  {Subflow construction (entire flow)\\{\scriptsize pktcap / fixed12 / fixed1}};
+\draw[link] (raw) -- (filt);
+\draw[link] (filt) -- (split);
+\draw[link] (split) -- (sub);
+\node[draw=black!60, dashed, minimum height=5.5mm, text width=124mm, inner sep=1pt, font=\scriptsize] (cov) at (99,-14)
+  {Coverage tracking: count surviving attack packets against the originals at each stage};
+\foreach \n in {filt, split, sub} \draw[conn, black!45] (\n.south) -- (\n.south |- cov.north);
+\node[stitle] (tA) at (2, 11) {1. Input stage: do attack packets reach the model input?};
+\coordinate (AL) at (0,0); \coordinate (AR) at (166,0);
+\begin{scope}[on background layer]
+  \node[stage=stageA, fit=(tA)(raw)(sub)(cov)(AL)(AR)] (A) {};
+\end{scope}
+
+% ---------------- 2. Detection stage ----------------
+\def\yb{-46}
+\node[blk=24mm] (nf)  at (20,  \yb) {netFound\\{\scriptsize pretrained, frozen}};
+\node[blk=24mm] (emb) at (56,  \yb) {Embedding $e(x)$\\{\scriptsize masked pooling}};
+\node[blk=24mm] (knn) at (92,  \yb) {kNN distance\\{\scriptsize cosine}};
+\node[blk=36mm] (sc)  at (138, \yb) {Anomaly score $s(x)$\\{\scriptsize alarm if $s(x)>\tau_\alpha$}};
+\draw[link] (nf) -- (emb);
+\draw[link] (emb) -- (knn);
+\draw[link] (knn) -- (sc);
+\node[gry=24mm] (mb)  at (92,  \yb-15) {Memory bank\\{\scriptsize benign Train}};
+\node[gry=36mm] (thr) at (138, \yb-15) {Threshold $\tau_\alpha$\\{\scriptsize benign Val scores}};
+\draw[link] (mb) -- (knn);
+\draw[link] (thr) -- (sc);
+\node[stitle] (tB) at (2, \yb+11) {2. Detection stage: anomaly scoring with a frozen pretrained model};
+\coordinate (BL) at (0,\yb); \coordinate (BR) at (166,\yb);
+\begin{scope}[on background layer]
+  \node[stage=stageB, fit=(tB)(nf)(sc)(mb)(thr)(BL)(BR)] (B) {};
+\end{scope}
+
+% ---------------- 3. Validation stage ----------------
+\def\yc{-91}
+\node[blk=33mm] (v1) at (20,  \yc) {Statistical baselines\\{\scriptsize packet count, metadata}};
+\node[blk=33mm] (v2) at (62,  \yc) {Packet-count control\\{\scriptsize fixed12, fixed1}};
+\node[blk=33mm] (v3) at (104, \yc) {Rule probes\\{\scriptsize post-hoc diagnostics}};
+\node[blk=33mm] (v4) at (146, \yc) {Evaluation-set sensitivity\\{\scriptsize CarDS only}};
+\node[stitle] (tC) at (2, \yc+11) {3. Validation stage: what explains the observed detection performance?};
+\coordinate (CL) at (0,\yc); \coordinate (CR) at (166,\yc);
+\begin{scope}[on background layer]
+  \node[stage=stageC, fit=(tC)(v1)(v4)(CL)(CR)] (C) {};
+\end{scope}
+
+% ---------------- connectors between stages ----------------
+\draw[link] (A.south -| 85,0) -- node[right, sub, black!70] {subflows} (B.north -| 85,0);
+\draw[link] (B.south -| 85,0) -- node[right, sub, black!70] {performance validation} (C.north -| 85,0);
+\end{tikzpicture}
+\end{document}

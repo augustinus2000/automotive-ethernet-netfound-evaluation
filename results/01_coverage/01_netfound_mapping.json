@@ -1,0 +1,57 @@
+{
+  "mapping_key": "(timestamp_ns, caplen, wirelen, blake2b-128(frame bytes)), sequential match in input order",
+  "results": [
+    {
+      "dump": "dump1",
+      "input_packets": 1203737,
+      "output_packets": 805528,
+      "mapped": 805528,
+      "unique_input_keys": true,
+      "one_to_one": true,
+      "order_preserved": true,
+      "byte_identical": true,
+      "filter_stderr": ""
+    },
+    {
+      "dump": "dump2",
+      "input_packets": 791611,
+      "output_packets": 541624,
+      "mapped": 541624,
+      "unique_input_keys": true,
+      "one_to_one": true,
+      "order_preserved": true,
+      "byte_identical": true,
+      "filter_stderr": ""
+    }
+  ],
+  "filter_binary": {
+    "path": "pre_process_src/1_filter",
+    "sha256": "dfac25de0d598144ed570e7e5680d3041340f0112e29b22565677c87c90f5cc9"
+  },
+  "filter_source": {
+    "path": "pre_process_src/packets_processing_src/1_filter/1_filter.cpp",
+    "sha256": "cde21bbf5e92ba51bd5a22121338f83ac30f83cc38db9e9bf80875014be2ee1d"
+  },
+  "filter_wrapper": {
+    "path": "pre_process_src/1_filter.sh",
+    "sha256": "f3d2ee595aad46f11f85249007baaab4d05d62381922ffaebfa98ab1dc2fdd56"
+  },
+  "intermediate_files": {
+    "data/derived/01_coverage/dump1_netfound_1_filter.pcap": {
+      "bytes": 61240278,
+      "sha256": "7a383ef328410a26ec9859c0f0bd329e259b6220f33e6755cfa65d1db1e922b2"
+    },
+    "data/derived/01_coverage/dump1_netfound_1_filter_kept_packet_idx.npy": {
+      "bytes": 6444352,
+      "sha256": "1d547760b2db8db6c95fe10a54b1559afc00bc982784b6d54f8548774730af5d"
+    },
+    "data/derived/01_coverage/dump2_netfound_1_filter.pcap": {
+      "bytes": 41178052,
+      "sha256": "1b0564d00d6cd82bc29f7b13dccc62f763a92738208270402f6a9de74d367879"
+    },
+    "data/derived/01_coverage/dump2_netfound_1_filter_kept_packet_idx.npy": {
+      "bytes": 4333120,
+      "sha256": "adfe8a53a020294638965bcc6d67a2f1795530d9bba8181ffc5f0c728306d8ef"
+    }
+  }
+}

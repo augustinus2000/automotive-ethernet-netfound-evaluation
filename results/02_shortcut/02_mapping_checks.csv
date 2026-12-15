@@ -1,0 +1,9 @@
+dump,method,check,ok,detail
+dump1,pktcap,re-derived windows equal every arrow row,True,"rows 57,830, re-derived 57,830, mismatched 0"
+dump1,pktcap,each packet in at most one subflow; n_packets == mapped packets,True,duplicated packets 0
+dump1,fixed12,every row has exactly 12 recorded packets matching counts/start/end,True,"rows 67,113, mismatched 0"
+dump1,fixed12,each packet in at most one subflow; n_packets == mapped packets,True,duplicated packets 0
+dump2,pktcap,re-derived windows equal every arrow row,True,"rows 39,186, re-derived 39,186, mismatched 0"
+dump2,pktcap,each packet in at most one subflow; n_packets == mapped packets,True,duplicated packets 0
+dump2,fixed12,every row has exactly 12 recorded packets matching counts/start/end,True,"rows 45,121, mismatched 0"
+dump2,fixed12,each packet in at most one subflow; n_packets == mapped packets,True,duplicated packets 0

@@ -1,0 +1,3 @@
+dump,new_rows,old_rows,matched_keys,binary_label_equal,attack_type_equal,attack_count_equal,packet_count_equal
+dump1,57830,57830,57830,57830,57830,57810,57796
+dump2,39186,39186,39186,39186,39186,39128,39101

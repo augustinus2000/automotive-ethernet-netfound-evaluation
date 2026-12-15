@@ -1,0 +1,6 @@
+group,traces,input_benign,input_malicious,lost_1_2_fix_benign,lost_1_2_orig_benign,lost_1_2_fix_malicious,lost_1_2_orig_malicious,pcapsplitter_not_written_benign,pcapsplitter_not_written_malicious,not_written_benign_pct_of_input
+attack_extra traces,6,1538019,344899,88639,618522,91,325423,529883,325332,34.45230520559239
+test attack traces,5,1264579,156027,69384,271694,52,131722,202310,131670,15.998209680850307
+test benign traces,5,834131,0,34848,34848,0,0,0,0,0.0
+train benign traces,10,3776769,0,284362,361204,0,0,76842,0,2.0345962382131395
+val benign traces,2,413249,0,33530,33530,0,0,0,0,0.0

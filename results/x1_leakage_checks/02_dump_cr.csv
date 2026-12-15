@@ -1,0 +1,2 @@
+packets_dump1,packets_dump2,first_t_rel_s_dump1,last_t_rel_s_dump1,first_t_rel_s_dump2,last_t_rel_s_dump2,distinct_frames_dump1,distinct_frames_dump2,shared_distinct_frames,same_frame_same_position,same_gap_same_position,compared_positions
+29847,29847,170.428796,214.110946,154.501726,199.99843,29828,29840,0,0,30,29847

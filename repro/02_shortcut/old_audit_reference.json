@@ -1,0 +1,19 @@
+{
+  "_note": "Old audit numbers (PROJECT_AUDIT.md §2.2, recomputed there from experiments/input_audit/results/*). Old split: memory = Normal subflows of the whole train pcap (dump1), test = whole test pcap (dump2). Comparison only.",
+  "values": {
+    "netFound original pooling kNN k=50, overall": {"score": "netFound_original_kNN_k50", "task": "overall", "value": 0.9883, "source": "original_knn_k50_aligned.csv"},
+    "netFound original pooling kNN k=50, C_R":     {"score": "netFound_original_kNN_k50", "task": "C_R_vs_Normal", "value": 0.9867, "source": "original_knn_k50_aligned.csv"},
+    "netFound original pooling kNN k=50, C_D":     {"score": "netFound_original_kNN_k50", "task": "C_D_vs_Normal", "value": 0.9992, "source": "original_knn_k50_aligned.csv"},
+    "netFound masked pooling kNN k=50, overall":   {"score": "netFound_masked_kNN_k50", "task": "overall", "value": 0.9953, "source": "masked_knn_k50_aligned.csv"},
+    "netFound masked pooling kNN k=50, C_R":       {"score": "netFound_masked_kNN_k50", "task": "C_R_vs_Normal", "value": 0.9946, "source": "masked_knn_k50_aligned.csv"},
+    "netFound masked pooling kNN k=50, C_D":       {"score": "netFound_masked_kNN_k50", "task": "C_D_vs_Normal", "value": 0.9999, "source": "masked_knn_k50_aligned.csv"},
+    "packet_count only, overall":                  {"score": "packet_count_raw", "task": "overall", "value": 0.9913, "source": "aligned labels subflow_packet_count"},
+    "packet_count only, C_R":                      {"score": "packet_count_raw", "task": "C_R_vs_Normal", "value": 0.9900, "source": "aligned labels subflow_packet_count"},
+    "metadata Mahalanobis, overall":               {"score": "metadata_all_Mahalanobis", "task": "overall", "value": 0.9950, "source": "metadata_mahalanobis_aligned.csv",
+                                                    "note": "old metadata = 12 bursts x 4 (counts, bytes/1000, IAT, direction) = 48-d; this pipeline uses 9 subflow statistics, so the numbers are not directly comparable"}
+  },
+  "count_matched": {
+    "masked kNN k=50, C_R, pair-weighted over all counts": {"score": "netFound_masked_kNN_k50", "task": "C_R_vs_Normal", "column": "pair_weighted_auroc", "value": 0.981, "source": "count_matched_cr_summary.csv"},
+    "masked kNN k=50, C_R, macro over counts with >=30 per class": {"score": "netFound_masked_kNN_k50", "task": "C_R_vs_Normal", "column": "macro_auroc_counts_ge30", "value": 0.754, "source": "count_matched_cr_summary.csv"}
+  }
+}

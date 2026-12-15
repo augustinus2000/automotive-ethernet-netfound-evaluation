@@ -1,0 +1,19 @@
+# Python packages of the environment in which results/ was produced (Python 3.10.21,
+# CUDA build of torch 2.9.1+cu128 on NVIDIA A40). Install torch for your CUDA version
+# first if the default wheel does not match your system.
+torch==2.9.1
+transformers==4.57.3
+datasets==3.1.0
+accelerate==1.12.0
+pyarrow==22.0.0
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.15.3
+scapy==2.7.0
+matplotlib==3.10.9
+huggingface-hub==0.36.2
+pcap-splitter==1.0.0
+tqdm==4.70.1
+packaging==26.3
+pytest==9.1.1

@@ -1,0 +1,23 @@
+{
+  "generated_at": "2026-10-15T16:50:04",
+  "repos": {
+    "ET-BERT": {
+      "path": "~/external/ET-BERT",
+      "commit": "d59470624acd11405f9e88da650cf3bf65521e9a"
+    },
+    "YaTC": {
+      "path": "~/external/YaTC",
+      "commit": "a220b75f8365acaf63dbac7df87aaaa357698b85"
+    },
+    "NetMamba": {
+      "path": "~/external/NetMamba",
+      "commit": "bef641e161553aaf8cf524e73b11b6ca3932e5ed"
+    }
+  },
+  "splitter": "/usr/local/pcapplusplus/bin/PcapSplitter",
+  "split_function_sha256": "ae51fae998813b394b9894d5bc5219189023443d7377d35ac791efb3b27373e2",
+  "inputs": {
+    "~/tow_ids_sparse_exp/data/raw/Automotive_Ethernet_with_Attack_original_10_17_19_50_training.pcap": "b1796c35ac3249517f8f19b6c6b725d07fee49b1494e2d5d107cc3fa53efe5d2",
+    "~/tow_ids_sparse_exp/data/raw/Automotive_Ethernet_with_Attack_original_10_17_20_04_test.pcap": "7cf9aaf9158ae9809edac2b562fff568526151ad9eec756ee005af674a13d3ac"
+  }
+}

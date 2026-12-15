@@ -1,0 +1,761 @@
+view,run,stem,stage,check,ok,detail
+V0,nf,c00,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 836,080, kept 827,046, duplicate keys in input 830"
+V0,nf,c00,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 208, duplicate keys 830, stage-1 packets not written 0"
+V0,nf,c00,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 827,046, field mismatches 0, prefix/format errors 0"
+V0,nf,c00,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 208
+V0,nf,c00,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 208
+V0,nf,c00,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 8,170"
+V0,nf,c01,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 256,163, kept 247,132, duplicate keys in input 852"
+V0,nf,c01,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 250, duplicate keys 852, stage-1 packets not written 0"
+V0,nf,c01,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 247,132, field mismatches 0, prefix/format errors 0"
+V0,nf,c01,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 250
+V0,nf,c01,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 250
+V0,nf,c01,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 9,938"
+V0,nf,c02,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 258,772, kept 249,553, duplicate keys in input 971"
+V0,nf,c02,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 316, duplicate keys 971, stage-1 packets not written 0"
+V0,nf,c02,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 249,553, field mismatches 0, prefix/format errors 0"
+V0,nf,c02,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 316
+V0,nf,c02,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 316
+V0,nf,c02,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 9,613"
+V0,nf,c03,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 91,774, kept 88,372, duplicate keys in input 335"
+V0,nf,c03,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 185, duplicate keys 335, stage-1 packets not written 0"
+V0,nf,c03,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 88,372, field mismatches 0, prefix/format errors 0"
+V0,nf,c03,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 185
+V0,nf,c03,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 185
+V0,nf,c03,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,476"
+V0,nf,c04,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 144,097, kept 138,602, duplicate keys in input 524"
+V0,nf,c04,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 524, stage-1 packets not written 0"
+V0,nf,c04,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 138,602, field mismatches 0, prefix/format errors 0"
+V0,nf,c04,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V0,nf,c04,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V0,nf,c04,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,656"
+V0,nf,c05,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 852,879, kept 843,417, duplicate keys in input 1788"
+V0,nf,c05,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 164, duplicate keys 1781, stage-1 packets not written 0"
+V0,nf,c05,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 843,417, field mismatches 0, prefix/format errors 0"
+V0,nf,c05,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 164
+V0,nf,c05,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V0,nf,c05,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,365"
+V0,nf,c06,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 844,212, kept 810,167, duplicate keys in input 7981"
+V0,nf,c06,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,177, duplicate keys 7978, stage-1 packets not written 52"
+V0,nf,c06,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 810,115, field mismatches 0, prefix/format errors 0"
+V0,nf,c06,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,177"
+V0,nf,c06,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,177"
+V0,nf,c06,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 9,888"
+V0,nf,c07,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 593,034, kept 576,141, duplicate keys in input 3599"
+V0,nf,c07,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 793, duplicate keys 3591, stage-1 packets not written 498,253"
+V0,nf,c07,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 77,888, field mismatches 0, prefix/format errors 0"
+V0,nf,c07,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 793
+V0,nf,c07,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 793
+V0,nf,c07,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 10,219"
+V0,nf,c08,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 55,258, kept 53,348, duplicate keys in input 418"
+V0,nf,c08,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 487, duplicate keys 418, stage-1 packets not written 37,525"
+V0,nf,c08,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 15,823, field mismatches 0, prefix/format errors 0"
+V0,nf,c08,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 487
+V0,nf,c08,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 487
+V0,nf,c08,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,634"
+V0,nf,c09,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 240,521, kept 230,644, duplicate keys in input 2111"
+V0,nf,c09,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 253, duplicate keys 2110, stage-1 packets not written 0"
+V0,nf,c09,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 230,644, field mismatches 0, prefix/format errors 0"
+V0,nf,c09,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 253
+V0,nf,c09,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 253
+V0,nf,c09,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 10,083"
+V1,nf,c00,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 413,862, kept 413,523, duplicate keys in input 410"
+V1,nf,c00,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 208, duplicate keys 410, stage-1 packets not written 0"
+V1,nf,c00,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 413,523, field mismatches 0, prefix/format errors 0"
+V1,nf,c00,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 208
+V1,nf,c00,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 208
+V1,nf,c00,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,837"
+V1,nf,c00,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 208
+V1,nf,c00,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 20,408"
+V1,nf,c01,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 123,898, kept 123,566, duplicate keys in input 419"
+V1,nf,c01,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 250, duplicate keys 419, stage-1 packets not written 0"
+V1,nf,c01,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 123,566, field mismatches 0, prefix/format errors 0"
+V1,nf,c01,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 250
+V1,nf,c01,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 250
+V1,nf,c01,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,853"
+V1,nf,c01,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 250
+V1,nf,c01,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 21,452"
+V1,nf,c02,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 111,941, kept 111,568, duplicate keys in input 472"
+V1,nf,c02,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 298, duplicate keys 472, stage-1 packets not written 0"
+V1,nf,c02,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 111,568, field mismatches 0, prefix/format errors 0"
+V1,nf,c02,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 298
+V1,nf,c02,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 298
+V1,nf,c02,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,111"
+V1,nf,c02,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 298
+V1,nf,c02,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 18,044"
+V1,nf,c03,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 44,300, kept 44,186, duplicate keys in input 171"
+V1,nf,c03,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 185, duplicate keys 171, stage-1 packets not written 0"
+V1,nf,c03,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 44,186, field mismatches 0, prefix/format errors 0"
+V1,nf,c03,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 185
+V1,nf,c03,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 185
+V1,nf,c03,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,498"
+V1,nf,c03,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 185
+V1,nf,c03,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 12,631"
+V1,nf,c04,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 69,494, kept 69,301, duplicate keys in input 259"
+V1,nf,c04,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 259, stage-1 packets not written 0"
+V1,nf,c04,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 69,301, field mismatches 0, prefix/format errors 0"
+V1,nf,c04,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V1,nf,c04,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V1,nf,c04,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,650"
+V1,nf,c04,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V1,nf,c04,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 15,791"
+V1,nf,c05,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 418,330, kept 417,956, duplicate keys in input 0"
+V1,nf,c05,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 164, duplicate keys 0, stage-1 packets not written 0"
+V1,nf,c05,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 417,956, field mismatches 0, prefix/format errors 0"
+V1,nf,c05,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 164
+V1,nf,c05,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V1,nf,c05,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,310"
+V1,nf,c05,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V1,nf,c05,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 19,554"
+V1,nf,c06,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 407,269, kept 406,042, duplicate keys in input 1520"
+V1,nf,c06,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,177, duplicate keys 1520, stage-1 packets not written 0"
+V1,nf,c06,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 406,042, field mismatches 0, prefix/format errors 0"
+V1,nf,c06,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,177"
+V1,nf,c06,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,177"
+V1,nf,c06,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,678"
+V1,nf,c06,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 2,177"
+V1,nf,c06,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 24,605"
+V1,nf,c07,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 353,961, kept 353,212, duplicate keys in input 758"
+V1,nf,c07,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 793, duplicate keys 758, stage-1 packets not written 314,028"
+V1,nf,c07,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 39,184, field mismatches 0, prefix/format errors 0"
+V1,nf,c07,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 793
+V1,nf,c07,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 793
+V1,nf,c07,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,775"
+V1,nf,c07,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 793
+V1,nf,c07,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 14,043"
+V1,nf,c08,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 27,588, kept 27,528, duplicate keys in input 86"
+V1,nf,c08,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 487, duplicate keys 86, stage-1 packets not written 19,508"
+V1,nf,c08,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 8,020, field mismatches 0, prefix/format errors 0"
+V1,nf,c08,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 487
+V1,nf,c08,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 487
+V1,nf,c08,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 2,729"
+V1,nf,c08,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 487
+V1,nf,c08,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,166"
+V1,nf,c09,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 115,671, kept 115,243, duplicate keys in input 439"
+V1,nf,c09,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 236, duplicate keys 439, stage-1 packets not written 0"
+V1,nf,c09,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 115,243, field mismatches 0, prefix/format errors 0"
+V1,nf,c09,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 236
+V1,nf,c09,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 236
+V1,nf,c09,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,807"
+V1,nf,c09,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 236
+V1,nf,c09,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 17,614"
+V1,nf,c10,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 368,819, kept 367,787, duplicate keys in input 1250"
+V1,nf,c10,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 174, duplicate keys 1250, stage-1 packets not written 0"
+V1,nf,c10,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 367,787, field mismatches 0, prefix/format errors 0"
+V1,nf,c10,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 174
+V1,nf,c10,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V1,nf,c10,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,961"
+V1,nf,c10,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V1,nf,c10,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 24,891"
+V1,nf,c11,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 418,881, kept 418,545, duplicate keys in input 418"
+V1,nf,c11,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 174, duplicate keys 418, stage-1 packets not written 0"
+V1,nf,c11,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 418,545, field mismatches 0, prefix/format errors 0"
+V1,nf,c11,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 174
+V1,nf,c11,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V1,nf,c11,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,785"
+V1,nf,c11,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V1,nf,c11,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 20,864"
+V1,nf,c12,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 229,886, kept 229,231, duplicate keys in input 844"
+V1,nf,c12,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 844, stage-1 packets not written 0"
+V1,nf,c12,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 229,231, field mismatches 0, prefix/format errors 0"
+V1,nf,c12,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V1,nf,c12,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V1,nf,c12,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,107"
+V1,nf,c12,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V1,nf,c12,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 23,748"
+V1,nf,c13,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 164,979, kept 164,922, duplicate keys in input 0"
+V1,nf,c13,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 133, duplicate keys 0, stage-1 packets not written 0"
+V1,nf,c13,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 164,922, field mismatches 0, prefix/format errors 0"
+V1,nf,c13,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 133
+V1,nf,c13,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 133
+V1,nf,c13,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 3,147"
+V1,nf,c13,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 133
+V1,nf,c13,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 15,765"
+V1,nf,c14,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 44,022, kept 43,840, duplicate keys in input 125"
+V1,nf,c14,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 198, duplicate keys 124, stage-1 packets not written 0"
+V1,nf,c14,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 43,840, field mismatches 0, prefix/format errors 0"
+V1,nf,c14,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 198
+V1,nf,c14,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 198
+V1,nf,c14,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 3,513"
+V1,nf,c14,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 198
+V1,nf,c14,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 12,476"
+V1,nf,c15,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 447,237, kept 445,958, duplicate keys in input 1564"
+V1,nf,c15,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 276, duplicate keys 1564, stage-1 packets not written 0"
+V1,nf,c15,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 445,958, field mismatches 0, prefix/format errors 0"
+V1,nf,c15,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 276
+V1,nf,c15,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 276
+V1,nf,c15,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,345"
+V1,nf,c15,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 276
+V1,nf,c15,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 27,253"
+V1,nf,c16,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 107,334, kept 107,128, duplicate keys in input 100"
+V1,nf,c16,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 161, duplicate keys 100, stage-1 packets not written 0"
+V1,nf,c16,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 107,128, field mismatches 0, prefix/format errors 0"
+V1,nf,c16,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 161
+V1,nf,c16,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 161
+V1,nf,c16,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 3,704"
+V1,nf,c16,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 161
+V1,nf,c16,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 17,284"
+V1,nf,c17,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 1,132,835, kept 1,129,343, duplicate keys in input 0"
+V1,nf,c17,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 426, duplicate keys 0, stage-1 packets not written 74,324"
+V1,nf,c17,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 1,055,019, field mismatches 0, prefix/format errors 0"
+V1,nf,c17,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 426
+V1,nf,c17,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 426
+V1,nf,c17,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 8,345"
+V1,nf,c17,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 426
+V1,nf,c17,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 31,273"
+V1,nf,c18,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 107,784, kept 107,420, duplicate keys in input 57"
+V1,nf,c18,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 158, duplicate keys 57, stage-1 packets not written 0"
+V1,nf,c18,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 107,420, field mismatches 0, prefix/format errors 0"
+V1,nf,c18,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 158
+V1,nf,c18,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 158
+V1,nf,c18,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 3,492"
+V1,nf,c18,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 158
+V1,nf,c18,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 16,476"
+V1,nf,c19,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 225,877, kept 225,168, duplicate keys in input 809"
+V1,nf,c19,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 167, duplicate keys 809, stage-1 packets not written 0"
+V1,nf,c19,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 225,168, field mismatches 0, prefix/format errors 0"
+V1,nf,c19,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 167
+V1,nf,c19,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 167
+V1,nf,c19,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,733"
+V1,nf,c19,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 167
+V1,nf,c19,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 22,651"
+V1,nf,c20,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 356,865, kept 355,872, duplicate keys in input 1325"
+V1,nf,c20,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 254, duplicate keys 1325, stage-1 packets not written 0"
+V1,nf,c20,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 355,872, field mismatches 0, prefix/format errors 0"
+V1,nf,c20,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 254
+V1,nf,c20,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 254
+V1,nf,c20,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,903"
+V1,nf,c20,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 254
+V1,nf,c20,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 25,030"
+V1,nf,c21,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 37,776, kept 37,658, duplicate keys in input 136"
+V1,nf,c21,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 175, duplicate keys 136, stage-1 packets not written 0"
+V1,nf,c21,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 37,658, field mismatches 0, prefix/format errors 0"
+V1,nf,c21,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 175
+V1,nf,c21,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 175
+V1,nf,c21,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,274"
+V1,nf,c21,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 175
+V1,nf,c21,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 11,336"
+V1,nf,c22,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 360,238, kept 359,886, duplicate keys in input 3"
+V1,nf,c22,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 164, duplicate keys 3, stage-1 packets not written 0"
+V1,nf,c22,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 359,886, field mismatches 0, prefix/format errors 0"
+V1,nf,c22,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 164
+V1,nf,c22,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V1,nf,c22,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,357"
+V1,nf,c22,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V1,nf,c22,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 19,676"
+V1,nf,c23,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 410,352, kept 409,163, duplicate keys in input 1545"
+V1,nf,c23,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,163, duplicate keys 1545, stage-1 packets not written 0"
+V1,nf,c23,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 409,163, field mismatches 0, prefix/format errors 0"
+V1,nf,c23,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,163"
+V1,nf,c23,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,163"
+V1,nf,c23,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 8,383"
+V1,nf,c23,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 2,163"
+V1,nf,c23,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 25,927"
+V1,nf,c24,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 377,709, kept 377,010, duplicate keys in input 828"
+V1,nf,c24,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 614, duplicate keys 828, stage-1 packets not written 344,091"
+V1,nf,c24,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 32,919, field mismatches 0, prefix/format errors 0"
+V1,nf,c24,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 614
+V1,nf,c24,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 614
+V1,nf,c24,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,853"
+V1,nf,c24,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 614
+V1,nf,c24,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 11,982"
+V1,nf,c25,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 43,099, kept 42,993, duplicate keys in input 142"
+V1,nf,c25,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 1,060, duplicate keys 142, stage-1 packets not written 18,658"
+V1,nf,c25,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 24,335, field mismatches 0, prefix/format errors 0"
+V1,nf,c25,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 1,060"
+V1,nf,c25,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 1,060"
+V1,nf,c25,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,770"
+V1,nf,c25,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 1,060"
+V1,nf,c25,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 10,372"
+V1,nf,c26,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 505,404, kept 504,558, duplicate keys in input 1076"
+V1,nf,c26,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 3,570, duplicate keys 1076, stage-1 packets not written 479,854"
+V1,nf,c26,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 24,704, field mismatches 0, prefix/format errors 0"
+V1,nf,c26,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 3,570"
+V1,nf,c26,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 3,570"
+V1,nf,c26,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,832"
+V1,nf,c26,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 3,570"
+V1,nf,c26,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 12,375"
+V1,nf,c27,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 45,257, kept 45,107, duplicate keys in input 162"
+V1,nf,c27,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 422, duplicate keys 162, stage-1 packets not written 11,425"
+V1,nf,c27,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 33,682, field mismatches 0, prefix/format errors 0"
+V1,nf,c27,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 422
+V1,nf,c27,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 422
+V1,nf,c27,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,571"
+V1,nf,c27,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 422
+V1,nf,c27,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 10,682"
+V2,nf,c00,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 422,218, kept 413,523, duplicate keys in input 410"
+V2,nf,c00,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 208, duplicate keys 410, stage-1 packets not written 0"
+V2,nf,c00,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 413,523, field mismatches 0, prefix/format errors 0"
+V2,nf,c00,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 208
+V2,nf,c00,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 208
+V2,nf,c00,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 208 / 208
+V2,nf,c00,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,837"
+V2,nf,c00,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 208
+V2,nf,c00,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 20,408"
+V2,nf,c01,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 132,265, kept 123,566, duplicate keys in input 419"
+V2,nf,c01,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 250, duplicate keys 419, stage-1 packets not written 0"
+V2,nf,c01,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 123,566, field mismatches 0, prefix/format errors 0"
+V2,nf,c01,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 250
+V2,nf,c01,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 250
+V2,nf,c01,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 250 / 250
+V2,nf,c01,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,853"
+V2,nf,c01,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 250
+V2,nf,c01,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 21,452"
+V2,nf,c02,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 157,571, kept 148,707, duplicate keys in input 472"
+V2,nf,c02,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 316, duplicate keys 472, stage-1 packets not written 0"
+V2,nf,c02,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 148,707, field mismatches 0, prefix/format errors 0"
+V2,nf,c02,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 316
+V2,nf,c02,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 316
+V2,nf,c02,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 316 / 316
+V2,nf,c02,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,989"
+V2,nf,c02,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 316
+V2,nf,c02,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 25,109"
+V2,nf,c03,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 47,474, kept 44,186, duplicate keys in input 171"
+V2,nf,c03,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 185, duplicate keys 171, stage-1 packets not written 0"
+V2,nf,c03,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 44,186, field mismatches 0, prefix/format errors 0"
+V2,nf,c03,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 185
+V2,nf,c03,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 185
+V2,nf,c03,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 185 / 185
+V2,nf,c03,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,498"
+V2,nf,c03,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 185
+V2,nf,c03,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 12,631"
+V2,nf,c04,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 74,603, kept 69,301, duplicate keys in input 259"
+V2,nf,c04,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 259, stage-1 packets not written 0"
+V2,nf,c04,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 69,301, field mismatches 0, prefix/format errors 0"
+V2,nf,c04,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V2,nf,c04,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf,c04,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 178 / 178
+V2,nf,c04,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,650"
+V2,nf,c04,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf,c04,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 15,791"
+V2,nf,c05,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 457,609, kept 448,484, duplicate keys in input 0"
+V2,nf,c05,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 164, duplicate keys 0, stage-1 packets not written 0"
+V2,nf,c05,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 448,484, field mismatches 0, prefix/format errors 0"
+V2,nf,c05,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 164
+V2,nf,c05,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V2,nf,c05,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 164 / 164
+V2,nf,c05,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,295"
+V2,nf,c05,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V2,nf,c05,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 19,581"
+V2,nf,c06,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 438,949, kept 406,127, duplicate keys in input 1520"
+V2,nf,c06,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,177, duplicate keys 1520, stage-1 packets not written 38"
+V2,nf,c06,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 406,089, field mismatches 0, prefix/format errors 0"
+V2,nf,c06,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,177"
+V2,nf,c06,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,177"
+V2,nf,c06,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,"rows 2,177 / 2,177"
+V2,nf,c06,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,696"
+V2,nf,c06,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 2,177"
+V2,nf,c06,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 24,669"
+V2,nf,c07,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 369,809, kept 353,619, duplicate keys in input 758"
+V2,nf,c07,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 793, duplicate keys 758, stage-1 packets not written 314,433"
+V2,nf,c07,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 39,186, field mismatches 0, prefix/format errors 0"
+V2,nf,c07,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 793
+V2,nf,c07,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 793
+V2,nf,c07,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 793 / 793
+V2,nf,c07,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,777"
+V2,nf,c07,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 793
+V2,nf,c07,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 14,045"
+V2,nf,c08,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 29,379, kept 27,529, duplicate keys in input 86"
+V2,nf,c08,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 487, duplicate keys 86, stage-1 packets not written 19,509"
+V2,nf,c08,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 8,020, field mismatches 0, prefix/format errors 0"
+V2,nf,c08,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 487
+V2,nf,c08,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 487
+V2,nf,c08,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 487 / 487
+V2,nf,c08,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 2,729"
+V2,nf,c08,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 487
+V2,nf,c08,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,166"
+V2,nf,c09,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 124,860, kept 115,411, duplicate keys in input 439"
+V2,nf,c09,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 253, duplicate keys 439, stage-1 packets not written 0"
+V2,nf,c09,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 115,411, field mismatches 0, prefix/format errors 0"
+V2,nf,c09,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 253
+V2,nf,c09,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 253
+V2,nf,c09,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 253 / 253
+V2,nf,c09,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,903"
+V2,nf,c09,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 253
+V2,nf,c09,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 17,782"
+V2,nf,c10,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 393,892, kept 367,787, duplicate keys in input 1250"
+V2,nf,c10,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 174, duplicate keys 1250, stage-1 packets not written 0"
+V2,nf,c10,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 367,787, field mismatches 0, prefix/format errors 0"
+V2,nf,c10,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 174
+V2,nf,c10,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V2,nf,c10,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 174 / 174
+V2,nf,c10,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,961"
+V2,nf,c10,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V2,nf,c10,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 24,891"
+V2,nf,c11,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 427,249, kept 418,546, duplicate keys in input 418"
+V2,nf,c11,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 174, duplicate keys 418, stage-1 packets not written 0"
+V2,nf,c11,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 418,546, field mismatches 0, prefix/format errors 0"
+V2,nf,c11,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 174
+V2,nf,c11,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V2,nf,c11,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 174 / 174
+V2,nf,c11,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,785"
+V2,nf,c11,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V2,nf,c11,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 20,864"
+V2,nf,c12,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 246,607, kept 229,231, duplicate keys in input 844"
+V2,nf,c12,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 844, stage-1 packets not written 0"
+V2,nf,c12,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 229,231, field mismatches 0, prefix/format errors 0"
+V2,nf,c12,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V2,nf,c12,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf,c12,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 178 / 178
+V2,nf,c12,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,107"
+V2,nf,c12,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf,c12,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 23,748"
+V2,nf,c13,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 259,993, kept 234,270, duplicate keys in input 135"
+V2,nf,c13,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 153, duplicate keys 135, stage-1 packets not written 0"
+V2,nf,c13,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 234,270, field mismatches 0, prefix/format errors 0"
+V2,nf,c13,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 153
+V2,nf,c13,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 153
+V2,nf,c13,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 153 / 153
+V2,nf,c13,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,376"
+V2,nf,c13,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 153
+V2,nf,c13,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 21,954"
+V2,nf,c14,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 63,153, kept 57,662, duplicate keys in input 150"
+V2,nf,c14,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 217, duplicate keys 144, stage-1 packets not written 0"
+V2,nf,c14,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 57,662, field mismatches 0, prefix/format errors 0"
+V2,nf,c14,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 217
+V2,nf,c14,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 217
+V2,nf,c14,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 217 / 217
+V2,nf,c14,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,621"
+V2,nf,c14,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 217
+V2,nf,c14,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 16,623"
+V2,nf,c15,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 479,013, kept 445,959, duplicate keys in input 1564"
+V2,nf,c15,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 276, duplicate keys 1564, stage-1 packets not written 0"
+V2,nf,c15,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 445,959, field mismatches 0, prefix/format errors 0"
+V2,nf,c15,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 276
+V2,nf,c15,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 276
+V2,nf,c15,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 276 / 276
+V2,nf,c15,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,345"
+V2,nf,c15,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 276
+V2,nf,c15,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 27,253"
+V2,nf,c16,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 165,765, kept 150,664, duplicate keys in input 185"
+V2,nf,c16,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 180, duplicate keys 185, stage-1 packets not written 0"
+V2,nf,c16,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 150,664, field mismatches 0, prefix/format errors 0"
+V2,nf,c16,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 180
+V2,nf,c16,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 180
+V2,nf,c16,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 180 / 180
+V2,nf,c16,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,035"
+V2,nf,c16,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 180
+V2,nf,c16,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 23,371"
+V2,nf,c17,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 1,321,702, kept 1,198,821, duplicate keys in input 0"
+V2,nf,c17,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 431, duplicate keys 0, stage-1 packets not written 76,842"
+V2,nf,c17,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 1,121,979, field mismatches 0, prefix/format errors 0"
+V2,nf,c17,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 431
+V2,nf,c17,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 431
+V2,nf,c17,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 431 / 431
+V2,nf,c17,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 8,604"
+V2,nf,c17,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 431
+V2,nf,c17,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 31,979"
+V2,nf,c18,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 166,642, kept 150,488, duplicate keys in input 133"
+V2,nf,c18,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 133, stage-1 packets not written 0"
+V2,nf,c18,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 150,488, field mismatches 0, prefix/format errors 0"
+V2,nf,c18,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V2,nf,c18,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf,c18,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 178 / 178
+V2,nf,c18,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,745"
+V2,nf,c18,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf,c18,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 22,611"
+V2,nf,c19,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 242,586, kept 225,168, duplicate keys in input 809"
+V2,nf,c19,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 167, duplicate keys 809, stage-1 packets not written 0"
+V2,nf,c19,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 225,168, field mismatches 0, prefix/format errors 0"
+V2,nf,c19,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 167
+V2,nf,c19,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 167
+V2,nf,c19,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 167 / 167
+V2,nf,c19,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,733"
+V2,nf,c19,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 167
+V2,nf,c19,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 22,651"
+V2,nf,c20,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 382,906, kept 355,872, duplicate keys in input 1325"
+V2,nf,c20,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 254, duplicate keys 1325, stage-1 packets not written 0"
+V2,nf,c20,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 355,872, field mismatches 0, prefix/format errors 0"
+V2,nf,c20,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 254
+V2,nf,c20,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 254
+V2,nf,c20,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 254 / 254
+V2,nf,c20,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,903"
+V2,nf,c20,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 254
+V2,nf,c20,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 25,030"
+V2,nf,c21,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 40,510, kept 37,658, duplicate keys in input 136"
+V2,nf,c21,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 175, duplicate keys 136, stage-1 packets not written 0"
+V2,nf,c21,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 37,658, field mismatches 0, prefix/format errors 0"
+V2,nf,c21,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 175
+V2,nf,c21,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 175
+V2,nf,c21,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 175 / 175
+V2,nf,c21,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,274"
+V2,nf,c21,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 175
+V2,nf,c21,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 11,336"
+V2,nf,c22,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 423,455, kept 414,079, duplicate keys in input 3"
+V2,nf,c22,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 164, duplicate keys 3, stage-1 packets not written 0"
+V2,nf,c22,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 414,079, field mismatches 0, prefix/format errors 0"
+V2,nf,c22,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 164
+V2,nf,c22,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V2,nf,c22,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 164 / 164
+V2,nf,c22,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,328"
+V2,nf,c22,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V2,nf,c22,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 19,681"
+V2,nf,c23,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 441,843, kept 409,163, duplicate keys in input 1545"
+V2,nf,c23,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,163, duplicate keys 1545, stage-1 packets not written 0"
+V2,nf,c23,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 409,163, field mismatches 0, prefix/format errors 0"
+V2,nf,c23,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,163"
+V2,nf,c23,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,163"
+V2,nf,c23,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,"rows 2,163 / 2,163"
+V2,nf,c23,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 8,383"
+V2,nf,c23,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 2,163"
+V2,nf,c23,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 25,927"
+V2,nf,c24,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 395,262, kept 377,423, duplicate keys in input 828"
+V2,nf,c24,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 614, duplicate keys 828, stage-1 packets not written 344,499"
+V2,nf,c24,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 32,924, field mismatches 0, prefix/format errors 0"
+V2,nf,c24,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 614
+V2,nf,c24,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 614
+V2,nf,c24,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 614 / 614
+V2,nf,c24,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,858"
+V2,nf,c24,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 614
+V2,nf,c24,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 11,987"
+V2,nf,c25,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 45,971, kept 42,994, duplicate keys in input 142"
+V2,nf,c25,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 1,060, duplicate keys 142, stage-1 packets not written 18,658"
+V2,nf,c25,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 24,336, field mismatches 0, prefix/format errors 0"
+V2,nf,c25,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 1,060"
+V2,nf,c25,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 1,060"
+V2,nf,c25,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,"rows 1,060 / 1,060"
+V2,nf,c25,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,771"
+V2,nf,c25,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 1,060"
+V2,nf,c25,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 10,373"
+V2,nf,c26,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 527,492, kept 505,043, duplicate keys in input 1076"
+V2,nf,c26,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 3,570, duplicate keys 1076, stage-1 packets not written 480,324"
+V2,nf,c26,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 24,719, field mismatches 0, prefix/format errors 0"
+V2,nf,c26,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 3,570"
+V2,nf,c26,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 3,570"
+V2,nf,c26,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,"rows 3,570 / 3,570"
+V2,nf,c26,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,847"
+V2,nf,c26,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 3,570"
+V2,nf,c26,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 12,390"
+V2,nf,c27,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 48,895, kept 45,486, duplicate keys in input 162"
+V2,nf,c27,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 438, duplicate keys 162, stage-1 packets not written 11,734"
+V2,nf,c27,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 33,752, field mismatches 0, prefix/format errors 0"
+V2,nf,c27,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 438
+V2,nf,c27,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 438
+V2,nf,c27,4 tokenize/default,--label RESERVED_FILENAME changes only `labels`,True,rows 438 / 438
+V2,nf,c27,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,641"
+V2,nf,c27,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 438
+V2,nf,c27,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 10,752"
+V2,nf_fixsplit,c00,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 422,218, kept 413,523, duplicate keys in input 410"
+V2,nf_fixsplit,c00,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 208, duplicate keys 410, stage-1 packets not written 0"
+V2,nf_fixsplit,c00,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 413,523, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c00,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 208
+V2,nf_fixsplit,c00,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 208
+V2,nf_fixsplit,c00,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,837"
+V2,nf_fixsplit,c00,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 208
+V2,nf_fixsplit,c00,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 20,408"
+V2,nf_fixsplit,c01,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 132,265, kept 123,566, duplicate keys in input 419"
+V2,nf_fixsplit,c01,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 250, duplicate keys 419, stage-1 packets not written 0"
+V2,nf_fixsplit,c01,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 123,566, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c01,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 250
+V2,nf_fixsplit,c01,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 250
+V2,nf_fixsplit,c01,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,853"
+V2,nf_fixsplit,c01,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 250
+V2,nf_fixsplit,c01,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 21,452"
+V2,nf_fixsplit,c02,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 157,571, kept 148,707, duplicate keys in input 472"
+V2,nf_fixsplit,c02,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 316, duplicate keys 472, stage-1 packets not written 0"
+V2,nf_fixsplit,c02,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 148,707, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c02,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 316
+V2,nf_fixsplit,c02,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 316
+V2,nf_fixsplit,c02,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,989"
+V2,nf_fixsplit,c02,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 316
+V2,nf_fixsplit,c02,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 25,109"
+V2,nf_fixsplit,c03,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 47,474, kept 44,186, duplicate keys in input 171"
+V2,nf_fixsplit,c03,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 185, duplicate keys 171, stage-1 packets not written 0"
+V2,nf_fixsplit,c03,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 44,186, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c03,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 185
+V2,nf_fixsplit,c03,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 185
+V2,nf_fixsplit,c03,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,498"
+V2,nf_fixsplit,c03,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 185
+V2,nf_fixsplit,c03,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 12,631"
+V2,nf_fixsplit,c04,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 74,603, kept 69,301, duplicate keys in input 259"
+V2,nf_fixsplit,c04,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 259, stage-1 packets not written 0"
+V2,nf_fixsplit,c04,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 69,301, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c04,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V2,nf_fixsplit,c04,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf_fixsplit,c04,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,650"
+V2,nf_fixsplit,c04,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf_fixsplit,c04,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 15,791"
+V2,nf_fixsplit,c05,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 457,609, kept 448,484, duplicate keys in input 0"
+V2,nf_fixsplit,c05,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 164, duplicate keys 0, stage-1 packets not written 0"
+V2,nf_fixsplit,c05,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 448,484, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c05,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 164
+V2,nf_fixsplit,c05,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V2,nf_fixsplit,c05,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,295"
+V2,nf_fixsplit,c05,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V2,nf_fixsplit,c05,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 19,581"
+V2,nf_fixsplit,c06,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 438,949, kept 406,127, duplicate keys in input 1520"
+V2,nf_fixsplit,c06,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,177, duplicate keys 1520, stage-1 packets not written 0"
+V2,nf_fixsplit,c06,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 406,127, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c06,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,177"
+V2,nf_fixsplit,c06,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,177"
+V2,nf_fixsplit,c06,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,700"
+V2,nf_fixsplit,c06,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 2,177"
+V2,nf_fixsplit,c06,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 24,674"
+V2,nf_fixsplit,c07,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 369,809, kept 353,619, duplicate keys in input 758"
+V2,nf_fixsplit,c07,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 131,006, duplicate keys 758, stage-1 packets not written 0"
+V2,nf_fixsplit,c07,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 353,619, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c07,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 131,006"
+V2,nf_fixsplit,c07,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 131,006"
+V2,nf_fixsplit,c07,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 141,210"
+V2,nf_fixsplit,c07,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 131,006"
+V2,nf_fixsplit,c07,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 165,413"
+V2,nf_fixsplit,c08,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 29,379, kept 27,529, duplicate keys in input 86"
+V2,nf_fixsplit,c08,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,015, duplicate keys 86, stage-1 packets not written 0"
+V2,nf_fixsplit,c08,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 27,529, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c08,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,015"
+V2,nf_fixsplit,c08,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,015"
+V2,nf_fixsplit,c08,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,037"
+V2,nf_fixsplit,c08,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 2,015"
+V2,nf_fixsplit,c08,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 12,021"
+V2,nf_fixsplit,c09,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 124,860, kept 115,411, duplicate keys in input 439"
+V2,nf_fixsplit,c09,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 253, duplicate keys 439, stage-1 packets not written 0"
+V2,nf_fixsplit,c09,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 115,411, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c09,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 253
+V2,nf_fixsplit,c09,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 253
+V2,nf_fixsplit,c09,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,903"
+V2,nf_fixsplit,c09,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 253
+V2,nf_fixsplit,c09,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 17,782"
+V2,nf_fixsplit,c10,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 393,892, kept 367,787, duplicate keys in input 1250"
+V2,nf_fixsplit,c10,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 174, duplicate keys 1250, stage-1 packets not written 0"
+V2,nf_fixsplit,c10,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 367,787, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c10,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 174
+V2,nf_fixsplit,c10,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V2,nf_fixsplit,c10,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,961"
+V2,nf_fixsplit,c10,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V2,nf_fixsplit,c10,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 24,891"
+V2,nf_fixsplit,c11,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 427,249, kept 418,546, duplicate keys in input 418"
+V2,nf_fixsplit,c11,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 174, duplicate keys 418, stage-1 packets not written 0"
+V2,nf_fixsplit,c11,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 418,546, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c11,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 174
+V2,nf_fixsplit,c11,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V2,nf_fixsplit,c11,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,785"
+V2,nf_fixsplit,c11,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 174
+V2,nf_fixsplit,c11,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 20,864"
+V2,nf_fixsplit,c12,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 246,607, kept 229,231, duplicate keys in input 844"
+V2,nf_fixsplit,c12,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 844, stage-1 packets not written 0"
+V2,nf_fixsplit,c12,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 229,231, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c12,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V2,nf_fixsplit,c12,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf_fixsplit,c12,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,107"
+V2,nf_fixsplit,c12,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf_fixsplit,c12,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 23,748"
+V2,nf_fixsplit,c13,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 259,993, kept 234,270, duplicate keys in input 135"
+V2,nf_fixsplit,c13,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 153, duplicate keys 135, stage-1 packets not written 0"
+V2,nf_fixsplit,c13,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 234,270, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c13,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 153
+V2,nf_fixsplit,c13,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 153
+V2,nf_fixsplit,c13,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,376"
+V2,nf_fixsplit,c13,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 153
+V2,nf_fixsplit,c13,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 21,954"
+V2,nf_fixsplit,c14,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 63,153, kept 57,662, duplicate keys in input 150"
+V2,nf_fixsplit,c14,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 217, duplicate keys 144, stage-1 packets not written 0"
+V2,nf_fixsplit,c14,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 57,662, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c14,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 217
+V2,nf_fixsplit,c14,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 217
+V2,nf_fixsplit,c14,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,621"
+V2,nf_fixsplit,c14,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 217
+V2,nf_fixsplit,c14,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 16,623"
+V2,nf_fixsplit,c15,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 479,013, kept 445,959, duplicate keys in input 1564"
+V2,nf_fixsplit,c15,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 276, duplicate keys 1564, stage-1 packets not written 0"
+V2,nf_fixsplit,c15,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 445,959, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c15,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 276
+V2,nf_fixsplit,c15,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 276
+V2,nf_fixsplit,c15,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,345"
+V2,nf_fixsplit,c15,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 276
+V2,nf_fixsplit,c15,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 27,253"
+V2,nf_fixsplit,c16,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 165,765, kept 150,664, duplicate keys in input 185"
+V2,nf_fixsplit,c16,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 180, duplicate keys 185, stage-1 packets not written 0"
+V2,nf_fixsplit,c16,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 150,664, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c16,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 180
+V2,nf_fixsplit,c16,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 180
+V2,nf_fixsplit,c16,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,035"
+V2,nf_fixsplit,c16,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 180
+V2,nf_fixsplit,c16,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 23,371"
+V2,nf_fixsplit,c17,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 1,321,702, kept 1,198,821, duplicate keys in input 0"
+V2,nf_fixsplit,c17,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 519, duplicate keys 0, stage-1 packets not written 0"
+V2,nf_fixsplit,c17,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 1,198,821, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c17,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 519
+V2,nf_fixsplit,c17,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 519
+V2,nf_fixsplit,c17,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 11,235"
+V2,nf_fixsplit,c17,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 519
+V2,nf_fixsplit,c17,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 42,574"
+V2,nf_fixsplit,c18,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 166,642, kept 150,488, duplicate keys in input 133"
+V2,nf_fixsplit,c18,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 178, duplicate keys 133, stage-1 packets not written 0"
+V2,nf_fixsplit,c18,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 150,488, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c18,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 178
+V2,nf_fixsplit,c18,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf_fixsplit,c18,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,745"
+V2,nf_fixsplit,c18,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 178
+V2,nf_fixsplit,c18,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 22,611"
+V2,nf_fixsplit,c19,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 242,586, kept 225,168, duplicate keys in input 809"
+V2,nf_fixsplit,c19,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 167, duplicate keys 809, stage-1 packets not written 0"
+V2,nf_fixsplit,c19,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 225,168, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c19,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 167
+V2,nf_fixsplit,c19,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 167
+V2,nf_fixsplit,c19,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,733"
+V2,nf_fixsplit,c19,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 167
+V2,nf_fixsplit,c19,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 22,651"
+V2,nf_fixsplit,c20,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 382,906, kept 355,872, duplicate keys in input 1325"
+V2,nf_fixsplit,c20,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 254, duplicate keys 1325, stage-1 packets not written 0"
+V2,nf_fixsplit,c20,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 355,872, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c20,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 254
+V2,nf_fixsplit,c20,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 254
+V2,nf_fixsplit,c20,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 5,903"
+V2,nf_fixsplit,c20,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 254
+V2,nf_fixsplit,c20,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 25,030"
+V2,nf_fixsplit,c21,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 40,510, kept 37,658, duplicate keys in input 136"
+V2,nf_fixsplit,c21,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 175, duplicate keys 136, stage-1 packets not written 0"
+V2,nf_fixsplit,c21,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 37,658, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c21,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 175
+V2,nf_fixsplit,c21,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 175
+V2,nf_fixsplit,c21,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,274"
+V2,nf_fixsplit,c21,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 175
+V2,nf_fixsplit,c21,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 11,336"
+V2,nf_fixsplit,c22,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 423,455, kept 414,079, duplicate keys in input 3"
+V2,nf_fixsplit,c22,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 164, duplicate keys 3, stage-1 packets not written 0"
+V2,nf_fixsplit,c22,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 414,079, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c22,3 extract,"at most one extracted file per flow file, none without a flow file",True,extracted files 164
+V2,nf_fixsplit,c22,4 tokenize/default,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V2,nf_fixsplit,c22,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 4,328"
+V2,nf_fixsplit,c22,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,arrow rows 164
+V2,nf_fixsplit,c22,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 19,681"
+V2,nf_fixsplit,c23,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 441,843, kept 409,163, duplicate keys in input 1545"
+V2,nf_fixsplit,c23,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,163, duplicate keys 1545, stage-1 packets not written 0"
+V2,nf_fixsplit,c23,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 409,163, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c23,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,163"
+V2,nf_fixsplit,c23,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,163"
+V2,nf_fixsplit,c23,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 8,383"
+V2,nf_fixsplit,c23,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 2,163"
+V2,nf_fixsplit,c23,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 25,927"
+V2,nf_fixsplit,c24,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 395,262, kept 377,423, duplicate keys in input 828"
+V2,nf_fixsplit,c24,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 130,977, duplicate keys 828, stage-1 packets not written 0"
+V2,nf_fixsplit,c24,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 377,423, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c24,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 130,977"
+V2,nf_fixsplit,c24,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 130,977"
+V2,nf_fixsplit,c24,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 140,984"
+V2,nf_fixsplit,c24,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 130,977"
+V2,nf_fixsplit,c24,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 165,090"
+V2,nf_fixsplit,c25,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 45,971, kept 42,994, duplicate keys in input 142"
+V2,nf_fixsplit,c25,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 2,005, duplicate keys 142, stage-1 packets not written 0"
+V2,nf_fixsplit,c25,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 42,994, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c25,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 2,005"
+V2,nf_fixsplit,c25,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 2,005"
+V2,nf_fixsplit,c25,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 7,980"
+V2,nf_fixsplit,c25,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 2,005"
+V2,nf_fixsplit,c25,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 15,250"
+V2,nf_fixsplit,c26,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 527,492, kept 505,043, duplicate keys in input 1076"
+V2,nf_fixsplit,c26,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 196,125, duplicate keys 1076, stage-1 packets not written 0"
+V2,nf_fixsplit,c26,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 505,043, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c26,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 196,125"
+V2,nf_fixsplit,c26,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 196,125"
+V2,nf_fixsplit,c26,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 206,181"
+V2,nf_fixsplit,c26,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 196,125"
+V2,nf_fixsplit,c26,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 233,460"
+V2,nf_fixsplit,c27,1 filter,"1:1, order kept, byte-identical (key FIFO)",True,"input 48,895, kept 45,486, duplicate keys in input 162"
+V2,nf_fixsplit,c27,2 split,flow-file packets map 1:1 to stage-1 packets,True,"flow files 1,933, duplicate keys 162, stage-1 packets not written 0"
+V2,nf_fixsplit,c27,3 extract,"records = prefix of flow file (ts), addr32/ports equal frame bytes",True,"records 45,486, field mismatches 0, prefix/format errors 0"
+V2,nf_fixsplit,c27,3 extract,"at most one extracted file per flow file, none without a flow file",True,"extracted files 1,933"
+V2,nf_fixsplit,c27,4 tokenize/default,every arrow row belongs to an extracted flow file,True,"arrow rows 1,933"
+V2,nf_fixsplit,c27,4 tokenize/default,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 6,910"
+V2,nf_fixsplit,c27,4 tokenize/larger,every arrow row belongs to an extracted flow file,True,"arrow rows 1,933"
+V2,nf_fixsplit,c27,4 tokenize/larger,"re-derived selection equals every arrow row (counts, bytes, directions, iats, duration)",True,"mismatched 0, packets 14,284"

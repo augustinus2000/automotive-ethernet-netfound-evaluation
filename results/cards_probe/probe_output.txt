@@ -1,0 +1,40 @@
+== attack: extracted/test/attack/Ethernet-ReverseDriving-University-RearCamera-ReplaceRTP_3.pcapng
+  CRC32 file / zip: 1bfce2e3 1bfce2e3
+  block types: {'0xa0d0d0a': 1, '0x1': 1, '0x6': 852879}  packets: 852879  packets with comment: 852879
+  comment fields: {'Interface': 852879, 'Direction': 852879, 'Port': 852879, 'Propagation': 852879, 'Origin': 852879, 'Label': 852879}
+  example comment: Interface: Eth 2 (Rear View Camera (GWE side)) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: unknown / Label: malicious
+  labels: {'malicious': 21621, 'benign': 831258}
+  (interface, label): {('Eth 2', 'malicious'): 21596, ('Eth 2', 'benign'): 143048, ('Eth 6', 'benign'): 379371, ('Eth 8', 'benign'): 167804, ('Eth 4', 'benign'): 41953, ('Eth 3', 'benign'): 24328, ('Eth 1', 'benign'): 43618, ('Eth 5', 'benign'): 31136, ('Eth 8', 'malicious'): 25}
+  direction: {'Tx': 418330, 'Rx': 434549}
+  main timeline: 2025-09-27T14:31:41.988+00:00 -> 2025-09-27T14:32:44.730+00:00 (62.7 s), raw span 14337119 s
+  outlier packets (> 1 day from median): 8
+    idx 64161: 2026-03-12T13:01:27.798+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:01:27.799+00:00 | Interface: Eth 6 (Infotainmentsystem (GWE side)) / Direction: Rx / Port: 2 / Propagation: ECU --> GWE (received) / Origin: Infotainmentsystem (GWE side) / Label: benign
+    idx 64162: 2026-03-12T13:01:27.799+00:00 ethertype 0x8100 len 106 | next packet 2025-09-27T14:31:46.674+00:00 | Interface: Eth 6 (Infotainmentsystem (GWE side)) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: Infotainmentsystem (GWE side) / Label: benign
+    idx 65433: 2026-03-12T13:01:28.200+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:01:28.201+00:00 | Interface: Eth 6 (Infotainmentsystem (GWE side)) / Direction: Rx / Port: 2 / Propagation: ECU --> GWE (received) / Origin: Infotainmentsystem (GWE side) / Label: benign
+    idx 65434: 2026-03-12T13:01:28.201+00:00 ethertype 0x8100 len 106 | next packet 2025-09-27T14:31:46.767+00:00 | Interface: Eth 6 (Infotainmentsystem (GWE side)) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: Infotainmentsystem (GWE side) / Label: benign
+    idx 487459: 2026-03-12T13:03:40.327+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:03:40.327+00:00 | Interface: Eth 6 (Infotainmentsystem (GWE side)) / Direction: Rx / Port: 2 / Propagation: ECU --> GWE (received) / Origin: Infotainmentsystem (GWE side) / Label: benign
+    idx 487460: 2026-03-12T13:03:40.327+00:00 ethertype 0x8100 len 106 | next packet 2025-09-27T14:32:18.670+00:00 | Interface: Eth 6 (Infotainmentsystem (GWE side)) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: Infotainmentsystem (GWE side) / Label: benign
+    idx 488192: 2026-03-12T13:03:40.563+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:03:40.564+00:00 | Interface: Eth 6 (Infotainmentsystem (GWE side)) / Direction: Rx / Port: 2 / Propagation: ECU --> GWE (received) / Origin: Infotainmentsystem (GWE side) / Label: benign
+    idx 488193: 2026-03-12T13:03:40.564+00:00 ethertype 0x8100 len 106 | next packet 2025-09-27T14:32:18.722+00:00 | Interface: Eth 6 (Infotainmentsystem (GWE side)) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: Infotainmentsystem (GWE side) / Label: benign
+== benign: extracted/test/benign/Benign-SlowDriving-University-NA-NA_2.pcapng
+  CRC32 file / zip: 83056cb0 83056cb0
+  block types: {'0xa0d0d0a': 1, '0x1': 1, '0x6': 256163}  packets: 256163  packets with comment: 256163
+  comment fields: {'Interface': 256163, 'Direction': 256163, 'Port': 256163, 'Propagation': 256163, 'Origin': 256163, 'Label': 256163}
+  example comment: Interface: Eth 6 (Infotainmentsystem) / Direction: Rx / Port: 1 / Propagation: GWE --> ECU (received) / Origin: Infotainmentsystem / Label: benign
+  labels: {'benign': 256163}
+  (interface, label): {('Eth 6', 'benign'): 86666, ('Eth 4', 'benign'): 54908, ('Eth 5', 'benign'): 30433, ('Eth 1', 'benign'): 41678, ('Eth 3', 'benign'): 23204, ('Eth 2', 'benign'): 19274}
+  direction: {'Rx': 132265, 'Tx': 123898}
+  main timeline: 2025-02-15T18:00:22.871+00:00 -> 2025-02-15T18:01:22.924+00:00 (60.1 s), raw span 33680221 s
+  outlier packets (> 1 day from median): 12
+    idx 109136: 2026-03-12T13:36:43.132+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:36:43.134+00:00 | Interface: Eth 4 (Internet Connection) / Direction: Rx / Port: 1 / Propagation: ECU --> GWE (received) / Origin: Internet Connection / Label: benign
+    idx 109137: 2026-03-12T13:36:43.134+00:00 ethertype 0x8100 len 106 | next packet 2025-02-15T18:00:48.307+00:00 | Interface: Eth 4 (Internet Connection) / Direction: Tx / Port: 2 / Propagation: ECU --> GWE (relayed) / Origin: Internet Connection / Label: benign
+    idx 110773: 2026-03-12T13:36:43.625+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:36:43.626+00:00 | Interface: Eth 6 (Infotainmentsystem) / Direction: Rx / Port: 2 / Propagation: ECU --> GWE (received) / Origin: Infotainmentsystem / Label: benign
+    idx 110774: 2026-03-12T13:36:43.626+00:00 ethertype 0x8100 len 106 | next packet 2025-02-15T18:00:48.663+00:00 | Interface: Eth 6 (Infotainmentsystem) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: Infotainmentsystem / Label: benign
+    idx 111177: 2026-03-12T13:36:43.748+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:36:43.749+00:00 | Interface: Eth 6 (Infotainmentsystem) / Direction: Rx / Port: 2 / Propagation: ECU --> GWE (received) / Origin: Infotainmentsystem / Label: benign
+    idx 111178: 2026-03-12T13:36:43.749+00:00 ethertype 0x8100 len 106 | next packet 2025-02-15T18:00:48.760+00:00 | Interface: Eth 6 (Infotainmentsystem) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: Infotainmentsystem / Label: benign
+    idx 245101: 2026-03-12T13:37:23.716+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:37:23.716+00:00 | Interface: Eth 4 (Internet Connection) / Direction: Rx / Port: 1 / Propagation: ECU --> GWE (received) / Origin: Internet Connection / Label: benign
+    idx 245102: 2026-03-12T13:37:23.716+00:00 ethertype 0x8100 len 106 | next packet 2025-02-15T18:01:20.258+00:00 | Interface: Eth 4 (Internet Connection) / Direction: Tx / Port: 2 / Propagation: ECU --> GWE (relayed) / Origin: Internet Connection / Label: benign
+    idx 246737: 2026-03-12T13:37:24.206+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:37:24.207+00:00 | Interface: Eth 6 (Infotainmentsystem) / Direction: Rx / Port: 2 / Propagation: ECU --> GWE (received) / Origin: Infotainmentsystem / Label: benign
+    idx 246738: 2026-03-12T13:37:24.207+00:00 ethertype 0x8100 len 106 | next packet 2025-02-15T18:01:20.658+00:00 | Interface: Eth 6 (Infotainmentsystem) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: Infotainmentsystem / Label: benign
+    idx 246932: 2026-03-12T13:37:24.267+00:00 ethertype 0x8100 len 106 | next packet 2026-03-12T13:37:24.267+00:00 | Interface: Eth 6 (Infotainmentsystem) / Direction: Rx / Port: 2 / Propagation: ECU --> GWE (received) / Origin: Infotainmentsystem / Label: benign
+    idx 246933: 2026-03-12T13:37:24.267+00:00 ethertype 0x8100 len 106 | next packet 2025-02-15T18:01:20.714+00:00 | Interface: Eth 6 (Infotainmentsystem) / Direction: Tx / Port: 1 / Propagation: ECU --> GWE (relayed) / Origin: Infotainmentsystem / Label: benign

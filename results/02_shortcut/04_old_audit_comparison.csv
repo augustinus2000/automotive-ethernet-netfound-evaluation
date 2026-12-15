@@ -1,0 +1,12 @@
+item,old_audit,old_audit_source,this_pipeline_old_split,this_pipeline_new_split,note
+"netFound original pooling kNN k=50, overall",0.9883,original_knn_k50_aligned.csv,0.992766755418043,0.9832555190695331,
+"netFound original pooling kNN k=50, C_R",0.9867,original_knn_k50_aligned.csv,0.9918372562490703,0.9797047701644279,
+"netFound original pooling kNN k=50, C_D",0.9992,original_knn_k50_aligned.csv,0.9992180960725023,0.99909794158091,
+"netFound masked pooling kNN k=50, overall",0.9953,masked_knn_k50_aligned.csv,0.9952972515416216,0.9936864234307369,
+"netFound masked pooling kNN k=50, C_R",0.9946,masked_knn_k50_aligned.csv,0.9946363259837727,0.9922971977412394,
+"netFound masked pooling kNN k=50, C_D",0.9999,masked_knn_k50_aligned.csv,0.9998845132232359,0.9998847497345306,
+"packet_count only, overall",0.9913,aligned labels subflow_packet_count,0.9915556893735669,0.9914616952752127,
+"packet_count only, C_R",0.99,aligned labels subflow_packet_count,0.9903390461779554,0.9898022636903204,
+"metadata Mahalanobis, overall",0.995,metadata_mahalanobis_aligned.csv,0.9944324967098959,0.9935527223389453,"old metadata = 12 bursts x 4 (counts, bytes/1000, IAT, direction) = 48-d; this pipeline uses 9 subflow statistics, so the numbers are not directly comparable"
+"masked kNN k=50, C_R, pair-weighted over all counts",0.981,count_matched_cr_summary.csv,0.9796617282743334,,
+"masked kNN k=50, C_R, macro over counts with >=30 per class",0.754,count_matched_cr_summary.csv,0.7366684896784684,,

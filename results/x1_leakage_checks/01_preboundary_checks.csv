@@ -1,0 +1,11 @@
+dump,check,ok,detail
+dump1,no flow address in INTERNAL_IPS (direction anchor = first packet),True,flows 31
+dump1,direction == (SrcIP == anchor SrcIP) for every packet,True,
+dump1,re-computed same-direction IAT equals tokenizer IAT for every burst,True,
+dump1,"pktcap: re-derived subflows equal step-2 rows (packets, split)",True,"rows 57,830, re-derived 57,830, missing 0, packet mismatch 0, split mismatch 0"
+dump1,"fixed12: re-derived subflows equal step-2 rows (packets, split)",True,"rows 67,113, re-derived 67,113, missing 0, packet mismatch 0, split mismatch 0"
+dump2,no flow address in INTERNAL_IPS (direction anchor = first packet),True,flows 29
+dump2,direction == (SrcIP == anchor SrcIP) for every packet,True,
+dump2,re-computed same-direction IAT equals tokenizer IAT for every burst,True,
+dump2,"pktcap: re-derived subflows equal step-2 rows (packets, split)",True,"rows 39,186, re-derived 39,186, missing 0, packet mismatch 0, split mismatch 0"
+dump2,"fixed12: re-derived subflows equal step-2 rows (packets, split)",True,"rows 45,121, re-derived 45,121, missing 0, packet mismatch 0, split mismatch 0"

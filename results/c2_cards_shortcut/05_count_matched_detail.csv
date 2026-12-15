@@ -1,0 +1,879 @@
+view,run,method,eval_set,task,score,count,n_neg,n_pos,auroc
+V2,fix,pktcap,a,overall,netFound_kNN_k10,1,121,133676,0.8440167035182392
+V2,fix,pktcap,a,overall,netFound_kNN_k10,2,165,701,0.9734405394890416
+V2,fix,pktcap,a,overall,netFound_kNN_k10,8,73,1,0.9863013698630138
+V2,fix,pktcap,a,overall,netFound_kNN_k10,26,118,1,1.0
+V2,fix,pktcap,a,overall,netFound_kNN_k10,72,12829,1352,0.5570641081757722
+V2,fix,pktcap,a,overall,packet_count_raw,1,121,133676,0.5
+V2,fix,pktcap,a,overall,packet_count_raw,2,165,701,0.5
+V2,fix,pktcap,a,overall,packet_count_raw,8,73,1,0.5
+V2,fix,pktcap,a,overall,packet_count_raw,26,118,1,0.5
+V2,fix,pktcap,a,overall,packet_count_raw,72,12829,1352,0.5
+V2,fix,pktcap,a,overall,burst_count_raw,1,121,133676,0.5
+V2,fix,pktcap,a,overall,burst_count_raw,2,165,701,0.2121212121212121
+V2,fix,pktcap,a,overall,burst_count_raw,8,73,1,0.136986301369863
+V2,fix,pktcap,a,overall,burst_count_raw,26,118,1,0.5720338983050848
+V2,fix,pktcap,a,overall,burst_count_raw,72,12829,1352,0.5
+V2,fix,pktcap,a,overall,duration_raw,1,121,133676,0.5
+V2,fix,pktcap,a,overall,duration_raw,2,165,701,0.2869234427009035
+V2,fix,pktcap,a,overall,duration_raw,8,73,1,0.863013698630137
+V2,fix,pktcap,a,overall,duration_raw,26,118,1,0.9915254237288136
+V2,fix,pktcap,a,overall,duration_raw,72,12829,1352,0.0031554111178399872
+V2,fix,pktcap,a,overall,dport_novelty,1,121,133676,0.9461318090194153
+V2,fix,pktcap,a,overall,dport_novelty,2,165,701,0.9612285479617861
+V2,fix,pktcap,a,overall,dport_novelty,8,73,1,0.9863013698630136
+V2,fix,pktcap,a,overall,dport_novelty,26,118,1,0.9618644067796609
+V2,fix,pktcap,a,overall,dport_novelty,72,12829,1352,0.6542209057603866
+V2,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,1,121,133676,0.8790513339395439
+V2,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,2,165,701,0.7453940258505166
+V2,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,8,73,1,0.9589041095890412
+V2,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,26,118,1,0.847457627118644
+V2,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,72,12829,1352,0.40117503750978395
+V2,fix,pktcap,a,overall,metadata_all_Mahalanobis,1,121,133676,0.879051333939544
+V2,fix,pktcap,a,overall,metadata_all_Mahalanobis,2,165,701,0.7393247741321921
+V2,fix,pktcap,a,overall,metadata_all_Mahalanobis,8,73,1,0.9589041095890412
+V2,fix,pktcap,a,overall,metadata_all_Mahalanobis,26,118,1,0.8389830508474576
+V2,fix,pktcap,a,overall,metadata_all_Mahalanobis,72,12829,1352,0.9760952095866382
+V2,fix,pktcap,a,overall,D_unpaired,1,121,133676,0.9834710743801653
+V2,fix,pktcap,a,overall,D_unpaired,2,165,701,0.9545454545454545
+V2,fix,pktcap,a,overall,D_unpaired,8,73,1,0.952054794520548
+V2,fix,pktcap,a,overall,D_unpaired,26,118,1,0.9915254237288136
+V2,fix,pktcap,a,overall,D_unpaired,72,12829,1352,0.9688206407358328
+V2,fix,pktcap,a,overall,D_rxtx_delay_recent,1,121,133676,0.6971027331658465
+V2,fix,pktcap,a,overall,D_rxtx_delay_recent,2,165,701,0.7469243072666754
+V2,fix,pktcap,a,overall,D_rxtx_delay_recent,8,73,1,0.8904109589041096
+V2,fix,pktcap,a,overall,D_rxtx_delay_recent,26,118,1,0.9322033898305084
+V2,fix,pktcap,a,overall,D_rxtx_delay_recent,72,12829,1352,0.9093502793458423
+V2,fix,pktcap,a,Nmap sS,netFound_kNN_k10,1,121,2002,0.9008264462809917
+V2,fix,pktcap,a,Nmap sS,packet_count_raw,1,121,2002,0.5
+V2,fix,pktcap,a,Nmap sS,burst_count_raw,1,121,2002,0.5
+V2,fix,pktcap,a,Nmap sS,duration_raw,1,121,2002,0.5
+V2,fix,pktcap,a,Nmap sS,dport_novelty,1,121,2002,0.9461612767397891
+V2,fix,pktcap,a,Nmap sS,metadata_no_count_Mahalanobis,1,121,2002,0.8057851239669421
+V2,fix,pktcap,a,Nmap sS,metadata_all_Mahalanobis,1,121,2002,0.8057851239669421
+V2,fix,pktcap,a,Nmap sS,D_unpaired,1,121,2002,0.9834710743801653
+V2,fix,pktcap,a,Nmap sS,D_rxtx_delay_recent,1,121,2002,0.9517713691267411
+V2,fix,pktcap,a,Nmap sA,netFound_kNN_k10,1,121,130258,0.8429752066115702
+V2,fix,pktcap,a,Nmap sA,netFound_kNN_k10,2,165,407,0.9939393939393939
+V2,fix,pktcap,a,Nmap sA,packet_count_raw,1,121,130258,0.5
+V2,fix,pktcap,a,Nmap sA,packet_count_raw,2,165,407,0.5
+V2,fix,pktcap,a,Nmap sA,burst_count_raw,1,121,130258,0.5
+V2,fix,pktcap,a,Nmap sA,burst_count_raw,2,165,407,0.2121212121212121
+V2,fix,pktcap,a,Nmap sA,duration_raw,1,121,130258,0.5
+V2,fix,pktcap,a,Nmap sA,duration_raw,2,165,407,0.2780358871267962
+V2,fix,pktcap,a,Nmap sA,dport_novelty,1,121,130258,0.9461297343898168
+V2,fix,pktcap,a,Nmap sA,dport_novelty,2,165,407,0.9553346735164918
+V2,fix,pktcap,a,Nmap sA,metadata_no_count_Mahalanobis,1,121,130258,0.8801652892561984
+V2,fix,pktcap,a,Nmap sA,metadata_no_count_Mahalanobis,2,165,407,0.7454545454545455
+V2,fix,pktcap,a,Nmap sA,metadata_all_Mahalanobis,1,121,130258,0.8801652892561984
+V2,fix,pktcap,a,Nmap sA,metadata_all_Mahalanobis,2,165,407,0.7393939393939394
+V2,fix,pktcap,a,Nmap sA,D_unpaired,1,121,130258,0.9834710743801653
+V2,fix,pktcap,a,Nmap sA,D_unpaired,2,165,407,0.9545454545454545
+V2,fix,pktcap,a,Nmap sA,D_rxtx_delay_recent,1,121,130258,0.6935004959642078
+V2,fix,pktcap,a,Nmap sA,D_rxtx_delay_recent,2,165,407,0.7501451865088229
+V2,fix,pktcap,a,Nmap sF,netFound_kNN_k10,1,121,1416,0.859504132231405
+V2,fix,pktcap,a,Nmap sF,netFound_kNN_k10,2,165,293,0.9454545454545455
+V2,fix,pktcap,a,Nmap sF,packet_count_raw,1,121,1416,0.5
+V2,fix,pktcap,a,Nmap sF,packet_count_raw,2,165,293,0.5
+V2,fix,pktcap,a,Nmap sF,burst_count_raw,1,121,1416,0.5
+V2,fix,pktcap,a,Nmap sF,burst_count_raw,2,165,293,0.2121212121212121
+V2,fix,pktcap,a,Nmap sF,duration_raw,1,121,1416,0.5
+V2,fix,pktcap,a,Nmap sF,duration_raw,2,165,293,0.2991932981694074
+V2,fix,pktcap,a,Nmap sF,dport_novelty,1,121,1416,0.9462809917355373
+V2,fix,pktcap,a,Nmap sF,dport_novelty,2,165,293,0.9693866997621263
+V2,fix,pktcap,a,Nmap sF,metadata_no_count_Mahalanobis,1,121,1416,0.8801652892561984
+V2,fix,pktcap,a,Nmap sF,metadata_no_count_Mahalanobis,2,165,293,0.7454545454545455
+V2,fix,pktcap,a,Nmap sF,metadata_all_Mahalanobis,1,121,1416,0.8801652892561984
+V2,fix,pktcap,a,Nmap sF,metadata_all_Mahalanobis,2,165,293,0.7393939393939394
+V2,fix,pktcap,a,Nmap sF,D_unpaired,1,121,1416,0.9834710743801653
+V2,fix,pktcap,a,Nmap sF,D_unpaired,2,165,293,0.9545454545454545
+V2,fix,pktcap,a,Nmap sF,D_rxtx_delay_recent,1,121,1416,0.6684117756922071
+V2,fix,pktcap,a,Nmap sF,D_rxtx_delay_recent,2,165,293,0.7422691074568207
+V2,fix,pktcap,a,ReplaceRTP,netFound_kNN_k10,26,118,1,1.0
+V2,fix,pktcap,a,ReplaceRTP,netFound_kNN_k10,72,12829,1352,0.5570641081757722
+V2,fix,pktcap,a,ReplaceRTP,packet_count_raw,26,118,1,0.5
+V2,fix,pktcap,a,ReplaceRTP,packet_count_raw,72,12829,1352,0.5
+V2,fix,pktcap,a,ReplaceRTP,burst_count_raw,26,118,1,0.5720338983050848
+V2,fix,pktcap,a,ReplaceRTP,burst_count_raw,72,12829,1352,0.5
+V2,fix,pktcap,a,ReplaceRTP,duration_raw,26,118,1,0.9915254237288136
+V2,fix,pktcap,a,ReplaceRTP,duration_raw,72,12829,1352,0.0031554111178399872
+V2,fix,pktcap,a,ReplaceRTP,dport_novelty,26,118,1,0.9618644067796609
+V2,fix,pktcap,a,ReplaceRTP,dport_novelty,72,12829,1352,0.6542209057603866
+V2,fix,pktcap,a,ReplaceRTP,metadata_no_count_Mahalanobis,26,118,1,0.847457627118644
+V2,fix,pktcap,a,ReplaceRTP,metadata_no_count_Mahalanobis,72,12829,1352,0.40117503750978395
+V2,fix,pktcap,a,ReplaceRTP,metadata_all_Mahalanobis,26,118,1,0.8389830508474576
+V2,fix,pktcap,a,ReplaceRTP,metadata_all_Mahalanobis,72,12829,1352,0.9760952095866382
+V2,fix,pktcap,a,ReplaceRTP,D_unpaired,26,118,1,0.9915254237288136
+V2,fix,pktcap,a,ReplaceRTP,D_unpaired,72,12829,1352,0.9688206407358328
+V2,fix,pktcap,a,ReplaceRTP,D_rxtx_delay_recent,26,118,1,0.9322033898305084
+V2,fix,pktcap,a,ReplaceRTP,D_rxtx_delay_recent,72,12829,1352,0.9093502793458423
+V2,fix,pktcap,a,RestAPI crash,netFound_kNN_k10,2,165,1,0.8303030303030303
+V2,fix,pktcap,a,RestAPI crash,netFound_kNN_k10,8,73,1,0.9863013698630138
+V2,fix,pktcap,a,RestAPI crash,packet_count_raw,2,165,1,0.5
+V2,fix,pktcap,a,RestAPI crash,packet_count_raw,8,73,1,0.5
+V2,fix,pktcap,a,RestAPI crash,burst_count_raw,2,165,1,0.2121212121212121
+V2,fix,pktcap,a,RestAPI crash,burst_count_raw,8,73,1,0.136986301369863
+V2,fix,pktcap,a,RestAPI crash,duration_raw,2,165,1,0.3090909090909091
+V2,fix,pktcap,a,RestAPI crash,duration_raw,8,73,1,0.863013698630137
+V2,fix,pktcap,a,RestAPI crash,dport_novelty,2,165,1,0.9696969696969697
+V2,fix,pktcap,a,RestAPI crash,dport_novelty,8,73,1,0.9863013698630136
+V2,fix,pktcap,a,RestAPI crash,metadata_no_count_Mahalanobis,2,165,1,0.703030303030303
+V2,fix,pktcap,a,RestAPI crash,metadata_no_count_Mahalanobis,8,73,1,0.9589041095890412
+V2,fix,pktcap,a,RestAPI crash,metadata_all_Mahalanobis,2,165,1,0.6909090909090909
+V2,fix,pktcap,a,RestAPI crash,metadata_all_Mahalanobis,8,73,1,0.9589041095890412
+V2,fix,pktcap,a,RestAPI crash,D_unpaired,2,165,1,0.9545454545454545
+V2,fix,pktcap,a,RestAPI crash,D_unpaired,8,73,1,0.952054794520548
+V2,fix,pktcap,a,RestAPI crash,D_rxtx_delay_recent,2,165,1,0.8
+V2,fix,pktcap,a,RestAPI crash,D_rxtx_delay_recent,8,73,1,0.8904109589041096
+V2,fix,pktcap,b,overall,netFound_kNN_k10,1,81,133676,0.7793335941445301
+V2,fix,pktcap,b,overall,netFound_kNN_k10,2,90,701,0.9560786178475194
+V2,fix,pktcap,b,overall,netFound_kNN_k10,8,37,1,0.9729729729729729
+V2,fix,pktcap,b,overall,netFound_kNN_k10,26,85,1,1.0
+V2,fix,pktcap,b,overall,netFound_kNN_k10,72,6650,1352,0.3402247853361213
+V2,fix,pktcap,b,overall,packet_count_raw,1,81,133676,0.5
+V2,fix,pktcap,b,overall,packet_count_raw,2,90,701,0.5
+V2,fix,pktcap,b,overall,packet_count_raw,8,37,1,0.5
+V2,fix,pktcap,b,overall,packet_count_raw,26,85,1,0.5
+V2,fix,pktcap,b,overall,packet_count_raw,72,6650,1352,0.5
+V2,fix,pktcap,b,overall,burst_count_raw,1,81,133676,0.5
+V2,fix,pktcap,b,overall,burst_count_raw,2,90,701,0.21666666666666667
+V2,fix,pktcap,b,overall,burst_count_raw,8,37,1,0.13513513513513514
+V2,fix,pktcap,b,overall,burst_count_raw,26,85,1,0.5588235294117647
+V2,fix,pktcap,b,overall,burst_count_raw,72,6650,1352,0.5
+V2,fix,pktcap,b,overall,duration_raw,1,81,133676,0.5
+V2,fix,pktcap,b,overall,duration_raw,2,90,701,0.2697495641147567
+V2,fix,pktcap,b,overall,duration_raw,8,37,1,0.8648648648648649
+V2,fix,pktcap,b,overall,duration_raw,26,85,1,0.9882352941176471
+V2,fix,pktcap,b,overall,duration_raw,72,6650,1352,0.001156404324420573
+V2,fix,pktcap,b,overall,dport_novelty,1,81,133676,0.9195560926936291
+V2,fix,pktcap,b,overall,dport_novelty,2,90,701,0.9426058012363291
+V2,fix,pktcap,b,overall,dport_novelty,8,37,1,0.9864864864864865
+V2,fix,pktcap,b,overall,dport_novelty,26,85,1,0.9705882352941176
+V2,fix,pktcap,b,overall,dport_novelty,72,6650,1352,0.7042857142857143
+V2,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,1,81,133676,0.900125196762838
+V2,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,2,90,701,0.8110794103661436
+V2,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,8,37,1,0.9189189189189189
+V2,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,26,85,1,0.8705882352941177
+V2,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,72,6650,1352,0.4967955020687814
+V2,fix,pktcap,b,overall,metadata_all_Mahalanobis,1,81,133676,0.900125196762838
+V2,fix,pktcap,b,overall,metadata_all_Mahalanobis,2,90,701,0.8110794103661436
+V2,fix,pktcap,b,overall,metadata_all_Mahalanobis,8,37,1,0.9189189189189189
+V2,fix,pktcap,b,overall,metadata_all_Mahalanobis,26,85,1,0.8588235294117648
+V2,fix,pktcap,b,overall,metadata_all_Mahalanobis,72,6650,1352,0.9859112648485118
+V2,fix,pktcap,b,overall,D_unpaired,1,81,133676,0.9814814814814815
+V2,fix,pktcap,b,overall,D_unpaired,2,90,701,0.9500000000000001
+V2,fix,pktcap,b,overall,D_unpaired,8,37,1,1.0
+V2,fix,pktcap,b,overall,D_unpaired,26,85,1,1.0
+V2,fix,pktcap,b,overall,D_unpaired,72,6650,1352,0.976390977443609
+V2,fix,pktcap,b,overall,D_rxtx_delay_recent,1,81,133676,0.5475238359637953
+V2,fix,pktcap,b,overall,D_rxtx_delay_recent,2,90,701,0.5360278966555714
+V2,fix,pktcap,b,overall,D_rxtx_delay_recent,8,37,1,0.7837837837837838
+V2,fix,pktcap,b,overall,D_rxtx_delay_recent,26,85,1,0.9058823529411765
+V2,fix,pktcap,b,overall,D_rxtx_delay_recent,72,6650,1352,0.8514887440494728
+V2,fix,pktcap,b,Nmap sS,netFound_kNN_k10,1,6,2002,1.0
+V2,fix,pktcap,b,Nmap sS,packet_count_raw,1,6,2002,0.5
+V2,fix,pktcap,b,Nmap sS,burst_count_raw,1,6,2002,0.5
+V2,fix,pktcap,b,Nmap sS,duration_raw,1,6,2002,0.5
+V2,fix,pktcap,b,Nmap sS,dport_novelty,1,6,2002,1.0
+V2,fix,pktcap,b,Nmap sS,metadata_no_count_Mahalanobis,1,6,2002,1.0
+V2,fix,pktcap,b,Nmap sS,metadata_all_Mahalanobis,1,6,2002,1.0
+V2,fix,pktcap,b,Nmap sS,D_unpaired,1,6,2002,1.0
+V2,fix,pktcap,b,Nmap sS,D_rxtx_delay_recent,1,6,2002,1.0
+V2,fix,pktcap,b,Nmap sA,netFound_kNN_k10,1,25,130258,0.7999999999999999
+V2,fix,pktcap,b,Nmap sA,netFound_kNN_k10,2,18,407,1.0
+V2,fix,pktcap,b,Nmap sA,packet_count_raw,1,25,130258,0.5
+V2,fix,pktcap,b,Nmap sA,packet_count_raw,2,18,407,0.5
+V2,fix,pktcap,b,Nmap sA,burst_count_raw,1,25,130258,0.5
+V2,fix,pktcap,b,Nmap sA,burst_count_raw,2,18,407,0.2222222222222222
+V2,fix,pktcap,b,Nmap sA,duration_raw,1,25,130258,0.5
+V2,fix,pktcap,b,Nmap sA,duration_raw,2,18,407,0.34746109746109743
+V2,fix,pktcap,b,Nmap sA,dport_novelty,1,25,130258,0.9798949776597216
+V2,fix,pktcap,b,Nmap sA,dport_novelty,2,18,407,0.9339339339339341
+V2,fix,pktcap,b,Nmap sA,metadata_no_count_Mahalanobis,1,25,130258,0.96
+V2,fix,pktcap,b,Nmap sA,metadata_no_count_Mahalanobis,2,18,407,0.9444444444444444
+V2,fix,pktcap,b,Nmap sA,metadata_all_Mahalanobis,1,25,130258,0.96
+V2,fix,pktcap,b,Nmap sA,metadata_all_Mahalanobis,2,18,407,0.9444444444444444
+V2,fix,pktcap,b,Nmap sA,D_unpaired,1,25,130258,0.98
+V2,fix,pktcap,b,Nmap sA,D_unpaired,2,18,407,1.0
+V2,fix,pktcap,b,Nmap sA,D_rxtx_delay_recent,1,25,130258,0.4708883907322391
+V2,fix,pktcap,b,Nmap sA,D_rxtx_delay_recent,2,18,407,0.5885885885885886
+V2,fix,pktcap,b,Nmap sF,netFound_kNN_k10,1,20,1416,1.0
+V2,fix,pktcap,b,Nmap sF,netFound_kNN_k10,2,21,293,0.9047619047619048
+V2,fix,pktcap,b,Nmap sF,packet_count_raw,1,20,1416,0.5
+V2,fix,pktcap,b,Nmap sF,packet_count_raw,2,21,293,0.5
+V2,fix,pktcap,b,Nmap sF,burst_count_raw,1,20,1416,0.5
+V2,fix,pktcap,b,Nmap sF,burst_count_raw,2,21,293,0.33333333333333337
+V2,fix,pktcap,b,Nmap sF,duration_raw,1,20,1416,0.5
+V2,fix,pktcap,b,Nmap sF,duration_raw,2,21,293,0.36169348285389247
+V2,fix,pktcap,b,Nmap sF,dport_novelty,1,20,1416,1.0
+V2,fix,pktcap,b,Nmap sF,dport_novelty,2,21,293,0.904111815374614
+V2,fix,pktcap,b,Nmap sF,metadata_no_count_Mahalanobis,1,20,1416,0.7250000000000001
+V2,fix,pktcap,b,Nmap sF,metadata_no_count_Mahalanobis,2,21,293,0.8095238095238095
+V2,fix,pktcap,b,Nmap sF,metadata_all_Mahalanobis,1,20,1416,0.7250000000000001
+V2,fix,pktcap,b,Nmap sF,metadata_all_Mahalanobis,2,21,293,0.8095238095238095
+V2,fix,pktcap,b,Nmap sF,D_unpaired,1,20,1416,1.0
+V2,fix,pktcap,b,Nmap sF,D_unpaired,2,21,293,1.0
+V2,fix,pktcap,b,Nmap sF,D_rxtx_delay_recent,1,20,1416,0.611475988700565
+V2,fix,pktcap,b,Nmap sF,D_rxtx_delay_recent,2,21,293,0.5855680156021452
+V2,fix,pktcap,b,ReplaceRTP,netFound_kNN_k10,26,12,1,1.0
+V2,fix,pktcap,b,ReplaceRTP,netFound_kNN_k10,72,3786,1352,0.37683065060625104
+V2,fix,pktcap,b,ReplaceRTP,packet_count_raw,26,12,1,0.5
+V2,fix,pktcap,b,ReplaceRTP,packet_count_raw,72,3786,1352,0.5
+V2,fix,pktcap,b,ReplaceRTP,burst_count_raw,26,12,1,0.5833333333333333
+V2,fix,pktcap,b,ReplaceRTP,burst_count_raw,72,3786,1352,0.5
+V2,fix,pktcap,b,ReplaceRTP,duration_raw,26,12,1,1.0
+V2,fix,pktcap,b,ReplaceRTP,duration_raw,72,3786,1352,0.0017670598936599183
+V2,fix,pktcap,b,ReplaceRTP,dport_novelty,26,12,1,1.0
+V2,fix,pktcap,b,ReplaceRTP,dport_novelty,72,3786,1352,0.5532223983095615
+V2,fix,pktcap,b,ReplaceRTP,metadata_no_count_Mahalanobis,26,12,1,0.75
+V2,fix,pktcap,b,ReplaceRTP,metadata_no_count_Mahalanobis,72,3786,1352,0.13356843337490656
+V2,fix,pktcap,b,ReplaceRTP,metadata_all_Mahalanobis,26,12,1,0.75
+V2,fix,pktcap,b,ReplaceRTP,metadata_all_Mahalanobis,72,3786,1352,0.9953274990075551
+V2,fix,pktcap,b,ReplaceRTP,D_unpaired,26,12,1,1.0
+V2,fix,pktcap,b,ReplaceRTP,D_unpaired,72,3786,1352,0.9586634970945589
+V2,fix,pktcap,b,ReplaceRTP,D_rxtx_delay_recent,26,12,1,1.0
+V2,fix,pktcap,b,ReplaceRTP,D_rxtx_delay_recent,72,3786,1352,0.9402456340238249
+V2,fix,pktcap,b,RestAPI crash,netFound_kNN_k10,2,29,1,0.7931034482758621
+V2,fix,pktcap,b,RestAPI crash,netFound_kNN_k10,8,7,1,0.8571428571428572
+V2,fix,pktcap,b,RestAPI crash,packet_count_raw,2,29,1,0.5
+V2,fix,pktcap,b,RestAPI crash,packet_count_raw,8,7,1,0.5
+V2,fix,pktcap,b,RestAPI crash,burst_count_raw,2,29,1,0.12068965517241381
+V2,fix,pktcap,b,RestAPI crash,burst_count_raw,8,7,1,0.0
+V2,fix,pktcap,b,RestAPI crash,duration_raw,2,29,1,0.24137931034482762
+V2,fix,pktcap,b,RestAPI crash,duration_raw,8,7,1,0.8571428571428572
+V2,fix,pktcap,b,RestAPI crash,dport_novelty,2,29,1,0.9482758620689655
+V2,fix,pktcap,b,RestAPI crash,dport_novelty,8,7,1,1.0
+V2,fix,pktcap,b,RestAPI crash,metadata_no_count_Mahalanobis,2,29,1,0.7931034482758621
+V2,fix,pktcap,b,RestAPI crash,metadata_no_count_Mahalanobis,8,7,1,1.0
+V2,fix,pktcap,b,RestAPI crash,metadata_all_Mahalanobis,2,29,1,0.7931034482758621
+V2,fix,pktcap,b,RestAPI crash,metadata_all_Mahalanobis,8,7,1,1.0
+V2,fix,pktcap,b,RestAPI crash,D_unpaired,2,29,1,0.8448275862068966
+V2,fix,pktcap,b,RestAPI crash,D_unpaired,8,7,1,1.0
+V2,fix,pktcap,b,RestAPI crash,D_rxtx_delay_recent,2,29,1,0.2068965517241379
+V2,fix,pktcap,b,RestAPI crash,D_rxtx_delay_recent,8,7,1,0.2857142857142857
+V2_noimp,fix,pktcap,a,overall,netFound_kNN_k10,1,117,133676,0.8385559368832357
+V2_noimp,fix,pktcap,a,overall,netFound_kNN_k10,2,153,701,0.9713481207984858
+V2_noimp,fix,pktcap,a,overall,netFound_kNN_k10,8,73,1,0.9863013698630138
+V2_noimp,fix,pktcap,a,overall,netFound_kNN_k10,26,118,1,1.0
+V2_noimp,fix,pktcap,a,overall,netFound_kNN_k10,72,12829,1352,0.5570641081757722
+V2_noimp,fix,pktcap,a,overall,packet_count_raw,1,117,133676,0.5
+V2_noimp,fix,pktcap,a,overall,packet_count_raw,2,153,701,0.5
+V2_noimp,fix,pktcap,a,overall,packet_count_raw,8,73,1,0.5
+V2_noimp,fix,pktcap,a,overall,packet_count_raw,26,118,1,0.5
+V2_noimp,fix,pktcap,a,overall,packet_count_raw,72,12829,1352,0.5
+V2_noimp,fix,pktcap,a,overall,burst_count_raw,1,117,133676,0.5
+V2_noimp,fix,pktcap,a,overall,burst_count_raw,2,153,701,0.22875816993464054
+V2_noimp,fix,pktcap,a,overall,burst_count_raw,8,73,1,0.136986301369863
+V2_noimp,fix,pktcap,a,overall,burst_count_raw,26,118,1,0.5720338983050848
+V2_noimp,fix,pktcap,a,overall,burst_count_raw,72,12829,1352,0.5
+V2_noimp,fix,pktcap,a,overall,duration_raw,1,117,133676,0.5
+V2_noimp,fix,pktcap,a,overall,duration_raw,2,153,701,0.3094272421284253
+V2_noimp,fix,pktcap,a,overall,duration_raw,8,73,1,0.863013698630137
+V2_noimp,fix,pktcap,a,overall,duration_raw,26,118,1,0.9915254237288136
+V2_noimp,fix,pktcap,a,overall,duration_raw,72,12829,1352,0.0031554111178399872
+V2_noimp,fix,pktcap,a,overall,dport_novelty,1,117,133676,0.9442965552888052
+V2_noimp,fix,pktcap,a,overall,dport_novelty,2,153,701,0.9598938957418441
+V2_noimp,fix,pktcap,a,overall,dport_novelty,8,73,1,0.9863013698630136
+V2_noimp,fix,pktcap,a,overall,dport_novelty,26,118,1,0.9618644067796609
+V2_noimp,fix,pktcap,a,overall,dport_novelty,72,12829,1352,0.6542209057603866
+V2_noimp,fix,pktcap,a,overall,D_unpaired,1,117,133676,0.982905982905983
+V2_noimp,fix,pktcap,a,overall,D_unpaired,2,153,701,0.957516339869281
+V2_noimp,fix,pktcap,a,overall,D_unpaired,8,73,1,0.952054794520548
+V2_noimp,fix,pktcap,a,overall,D_unpaired,26,118,1,0.9915254237288136
+V2_noimp,fix,pktcap,a,overall,D_unpaired,72,12829,1352,0.9688206407358328
+V2_noimp,fix,pktcap,a,overall,D_rxtx_delay_recent,1,117,133676,0.7119797952595164
+V2_noimp,fix,pktcap,a,overall,D_rxtx_delay_recent,2,153,701,0.733611181039225
+V2_noimp,fix,pktcap,a,overall,D_rxtx_delay_recent,8,73,1,0.8904109589041096
+V2_noimp,fix,pktcap,a,overall,D_rxtx_delay_recent,26,118,1,0.9322033898305084
+V2_noimp,fix,pktcap,a,overall,D_rxtx_delay_recent,72,12829,1352,0.9093502793458423
+V2_noimp,fix,pktcap,a,Nmap sS,netFound_kNN_k10,1,117,2002,0.888888888888889
+V2_noimp,fix,pktcap,a,Nmap sS,packet_count_raw,1,117,2002,0.5
+V2_noimp,fix,pktcap,a,Nmap sS,burst_count_raw,1,117,2002,0.5
+V2_noimp,fix,pktcap,a,Nmap sS,duration_raw,1,117,2002,0.5
+V2_noimp,fix,pktcap,a,Nmap sS,dport_novelty,1,117,2002,0.944320636628329
+V2_noimp,fix,pktcap,a,Nmap sS,D_unpaired,1,117,2002,0.982905982905983
+V2_noimp,fix,pktcap,a,Nmap sS,D_rxtx_delay_recent,1,117,2002,0.9555999555999556
+V2_noimp,fix,pktcap,a,Nmap sA,netFound_kNN_k10,1,117,130258,0.8376068376068376
+V2_noimp,fix,pktcap,a,Nmap sA,netFound_kNN_k10,2,153,407,0.9934640522875816
+V2_noimp,fix,pktcap,a,Nmap sA,packet_count_raw,1,117,130258,0.5
+V2_noimp,fix,pktcap,a,Nmap sA,packet_count_raw,2,153,407,0.5
+V2_noimp,fix,pktcap,a,Nmap sA,burst_count_raw,1,117,130258,0.5
+V2_noimp,fix,pktcap,a,Nmap sA,burst_count_raw,2,153,407,0.22875816993464054
+V2_noimp,fix,pktcap,a,Nmap sA,duration_raw,1,117,130258,0.5
+V2_noimp,fix,pktcap,a,Nmap sA,duration_raw,2,153,407,0.2998426233720351
+V2_noimp,fix,pktcap,a,Nmap sA,dport_novelty,1,117,130258,0.944294577507125
+V2_noimp,fix,pktcap,a,Nmap sA,dport_novelty,2,153,407,0.9547702782996901
+V2_noimp,fix,pktcap,a,Nmap sA,D_unpaired,1,117,130258,0.982905982905983
+V2_noimp,fix,pktcap,a,Nmap sA,D_unpaired,2,153,407,0.957516339869281
+V2_noimp,fix,pktcap,a,Nmap sA,D_rxtx_delay_recent,1,117,130258,0.7085574611753427
+V2_noimp,fix,pktcap,a,Nmap sA,D_rxtx_delay_recent,2,153,407,0.7370846782611489
+V2_noimp,fix,pktcap,a,Nmap sF,netFound_kNN_k10,1,117,1416,0.8547008547008547
+V2_noimp,fix,pktcap,a,Nmap sF,netFound_kNN_k10,2,153,293,0.9411764705882353
+V2_noimp,fix,pktcap,a,Nmap sF,packet_count_raw,1,117,1416,0.5
+V2_noimp,fix,pktcap,a,Nmap sF,packet_count_raw,2,153,293,0.5
+V2_noimp,fix,pktcap,a,Nmap sF,burst_count_raw,1,117,1416,0.5
+V2_noimp,fix,pktcap,a,Nmap sF,burst_count_raw,2,153,293,0.22875816993464054
+V2_noimp,fix,pktcap,a,Nmap sF,duration_raw,1,117,1416,0.5
+V2_noimp,fix,pktcap,a,Nmap sF,duration_raw,2,153,293,0.3226594392023021
+V2_noimp,fix,pktcap,a,Nmap sF,dport_novelty,1,117,1416,0.9444444444444444
+V2_noimp,fix,pktcap,a,Nmap sF,dport_novelty,2,153,293,0.9669856566062147
+V2_noimp,fix,pktcap,a,Nmap sF,D_unpaired,1,117,1416,0.982905982905983
+V2_noimp,fix,pktcap,a,Nmap sF,D_unpaired,2,153,293,0.957516339869281
+V2_noimp,fix,pktcap,a,Nmap sF,D_rxtx_delay_recent,1,117,1416,0.6823603264281229
+V2_noimp,fix,pktcap,a,Nmap sF,D_rxtx_delay_recent,2,153,293,0.7285908675187937
+V2_noimp,fix,pktcap,a,ReplaceRTP,netFound_kNN_k10,26,118,1,1.0
+V2_noimp,fix,pktcap,a,ReplaceRTP,netFound_kNN_k10,72,12829,1352,0.5570641081757722
+V2_noimp,fix,pktcap,a,ReplaceRTP,packet_count_raw,26,118,1,0.5
+V2_noimp,fix,pktcap,a,ReplaceRTP,packet_count_raw,72,12829,1352,0.5
+V2_noimp,fix,pktcap,a,ReplaceRTP,burst_count_raw,26,118,1,0.5720338983050848
+V2_noimp,fix,pktcap,a,ReplaceRTP,burst_count_raw,72,12829,1352,0.5
+V2_noimp,fix,pktcap,a,ReplaceRTP,duration_raw,26,118,1,0.9915254237288136
+V2_noimp,fix,pktcap,a,ReplaceRTP,duration_raw,72,12829,1352,0.0031554111178399872
+V2_noimp,fix,pktcap,a,ReplaceRTP,dport_novelty,26,118,1,0.9618644067796609
+V2_noimp,fix,pktcap,a,ReplaceRTP,dport_novelty,72,12829,1352,0.6542209057603866
+V2_noimp,fix,pktcap,a,ReplaceRTP,D_unpaired,26,118,1,0.9915254237288136
+V2_noimp,fix,pktcap,a,ReplaceRTP,D_unpaired,72,12829,1352,0.9688206407358328
+V2_noimp,fix,pktcap,a,ReplaceRTP,D_rxtx_delay_recent,26,118,1,0.9322033898305084
+V2_noimp,fix,pktcap,a,ReplaceRTP,D_rxtx_delay_recent,72,12829,1352,0.9093502793458423
+V2_noimp,fix,pktcap,a,RestAPI crash,netFound_kNN_k10,2,153,1,0.8104575163398693
+V2_noimp,fix,pktcap,a,RestAPI crash,netFound_kNN_k10,8,73,1,0.9863013698630138
+V2_noimp,fix,pktcap,a,RestAPI crash,packet_count_raw,2,153,1,0.5
+V2_noimp,fix,pktcap,a,RestAPI crash,packet_count_raw,8,73,1,0.5
+V2_noimp,fix,pktcap,a,RestAPI crash,burst_count_raw,2,153,1,0.22875816993464054
+V2_noimp,fix,pktcap,a,RestAPI crash,burst_count_raw,8,73,1,0.136986301369863
+V2_noimp,fix,pktcap,a,RestAPI crash,duration_raw,2,153,1,0.33333333333333337
+V2_noimp,fix,pktcap,a,RestAPI crash,duration_raw,8,73,1,0.863013698630137
+V2_noimp,fix,pktcap,a,RestAPI crash,dport_novelty,2,153,1,0.9673202614379085
+V2_noimp,fix,pktcap,a,RestAPI crash,dport_novelty,8,73,1,0.9863013698630136
+V2_noimp,fix,pktcap,a,RestAPI crash,D_unpaired,2,153,1,0.957516339869281
+V2_noimp,fix,pktcap,a,RestAPI crash,D_unpaired,8,73,1,0.952054794520548
+V2_noimp,fix,pktcap,a,RestAPI crash,D_rxtx_delay_recent,2,153,1,0.7908496732026143
+V2_noimp,fix,pktcap,a,RestAPI crash,D_rxtx_delay_recent,8,73,1,0.8904109589041096
+V2_noimp,fix,pktcap,b,overall,netFound_kNN_k10,1,77,133676,0.7676759040953063
+V2_noimp,fix,pktcap,b,overall,netFound_kNN_k10,2,86,701,0.9540191752645721
+V2_noimp,fix,pktcap,b,overall,netFound_kNN_k10,8,37,1,0.9729729729729729
+V2_noimp,fix,pktcap,b,overall,netFound_kNN_k10,26,85,1,1.0
+V2_noimp,fix,pktcap,b,overall,netFound_kNN_k10,72,6650,1352,0.3402247853361213
+V2_noimp,fix,pktcap,b,overall,packet_count_raw,1,77,133676,0.5
+V2_noimp,fix,pktcap,b,overall,packet_count_raw,2,86,701,0.5
+V2_noimp,fix,pktcap,b,overall,packet_count_raw,8,37,1,0.5
+V2_noimp,fix,pktcap,b,overall,packet_count_raw,26,85,1,0.5
+V2_noimp,fix,pktcap,b,overall,packet_count_raw,72,6650,1352,0.5
+V2_noimp,fix,pktcap,b,overall,burst_count_raw,1,77,133676,0.5
+V2_noimp,fix,pktcap,b,overall,burst_count_raw,2,86,701,0.22674418604651164
+V2_noimp,fix,pktcap,b,overall,burst_count_raw,8,37,1,0.13513513513513514
+V2_noimp,fix,pktcap,b,overall,burst_count_raw,26,85,1,0.5588235294117647
+V2_noimp,fix,pktcap,b,overall,burst_count_raw,72,6650,1352,0.5
+V2_noimp,fix,pktcap,b,overall,duration_raw,1,77,133676,0.5
+V2_noimp,fix,pktcap,b,overall,duration_raw,2,86,701,0.28229605546893144
+V2_noimp,fix,pktcap,b,overall,duration_raw,8,37,1,0.8648648648648649
+V2_noimp,fix,pktcap,b,overall,duration_raw,26,85,1,0.9882352941176471
+V2_noimp,fix,pktcap,b,overall,duration_raw,72,6650,1352,0.001156404324420573
+V2_noimp,fix,pktcap,b,overall,dport_novelty,1,77,133676,0.9153869037094149
+V2_noimp,fix,pktcap,b,overall,dport_novelty,2,86,701,0.9409149719669575
+V2_noimp,fix,pktcap,b,overall,dport_novelty,8,37,1,0.9864864864864865
+V2_noimp,fix,pktcap,b,overall,dport_novelty,26,85,1,0.9705882352941176
+V2_noimp,fix,pktcap,b,overall,dport_novelty,72,6650,1352,0.7042857142857143
+V2_noimp,fix,pktcap,b,overall,D_unpaired,1,77,133676,0.9805194805194805
+V2_noimp,fix,pktcap,b,overall,D_unpaired,2,86,701,0.9476744186046512
+V2_noimp,fix,pktcap,b,overall,D_unpaired,8,37,1,1.0
+V2_noimp,fix,pktcap,b,overall,D_unpaired,26,85,1,1.0
+V2_noimp,fix,pktcap,b,overall,D_unpaired,72,6650,1352,0.976390977443609
+V2_noimp,fix,pktcap,b,overall,D_rxtx_delay_recent,1,77,133676,0.5623589096800444
+V2_noimp,fix,pktcap,b,overall,D_rxtx_delay_recent,2,86,701,0.5260757058023421
+V2_noimp,fix,pktcap,b,overall,D_rxtx_delay_recent,8,37,1,0.7837837837837838
+V2_noimp,fix,pktcap,b,overall,D_rxtx_delay_recent,26,85,1,0.9058823529411765
+V2_noimp,fix,pktcap,b,overall,D_rxtx_delay_recent,72,6650,1352,0.8514887440494728
+V2_noimp,fix,pktcap,b,Nmap sS,netFound_kNN_k10,1,6,2002,1.0
+V2_noimp,fix,pktcap,b,Nmap sS,packet_count_raw,1,6,2002,0.5
+V2_noimp,fix,pktcap,b,Nmap sS,burst_count_raw,1,6,2002,0.5
+V2_noimp,fix,pktcap,b,Nmap sS,duration_raw,1,6,2002,0.5
+V2_noimp,fix,pktcap,b,Nmap sS,dport_novelty,1,6,2002,1.0
+V2_noimp,fix,pktcap,b,Nmap sS,D_unpaired,1,6,2002,1.0
+V2_noimp,fix,pktcap,b,Nmap sS,D_rxtx_delay_recent,1,6,2002,1.0
+V2_noimp,fix,pktcap,b,Nmap sA,netFound_kNN_k10,1,25,130258,0.7999999999999999
+V2_noimp,fix,pktcap,b,Nmap sA,netFound_kNN_k10,2,18,407,1.0
+V2_noimp,fix,pktcap,b,Nmap sA,packet_count_raw,1,25,130258,0.5
+V2_noimp,fix,pktcap,b,Nmap sA,packet_count_raw,2,18,407,0.5
+V2_noimp,fix,pktcap,b,Nmap sA,burst_count_raw,1,25,130258,0.5
+V2_noimp,fix,pktcap,b,Nmap sA,burst_count_raw,2,18,407,0.2222222222222222
+V2_noimp,fix,pktcap,b,Nmap sA,duration_raw,1,25,130258,0.5
+V2_noimp,fix,pktcap,b,Nmap sA,duration_raw,2,18,407,0.34746109746109743
+V2_noimp,fix,pktcap,b,Nmap sA,dport_novelty,1,25,130258,0.9798949776597216
+V2_noimp,fix,pktcap,b,Nmap sA,dport_novelty,2,18,407,0.9339339339339341
+V2_noimp,fix,pktcap,b,Nmap sA,D_unpaired,1,25,130258,0.98
+V2_noimp,fix,pktcap,b,Nmap sA,D_unpaired,2,18,407,1.0
+V2_noimp,fix,pktcap,b,Nmap sA,D_rxtx_delay_recent,1,25,130258,0.4708883907322391
+V2_noimp,fix,pktcap,b,Nmap sA,D_rxtx_delay_recent,2,18,407,0.5885885885885886
+V2_noimp,fix,pktcap,b,Nmap sF,netFound_kNN_k10,1,17,1416,1.0
+V2_noimp,fix,pktcap,b,Nmap sF,netFound_kNN_k10,2,21,293,0.9047619047619048
+V2_noimp,fix,pktcap,b,Nmap sF,packet_count_raw,1,17,1416,0.5
+V2_noimp,fix,pktcap,b,Nmap sF,packet_count_raw,2,21,293,0.5
+V2_noimp,fix,pktcap,b,Nmap sF,burst_count_raw,1,17,1416,0.5
+V2_noimp,fix,pktcap,b,Nmap sF,burst_count_raw,2,21,293,0.33333333333333337
+V2_noimp,fix,pktcap,b,Nmap sF,duration_raw,1,17,1416,0.5
+V2_noimp,fix,pktcap,b,Nmap sF,duration_raw,2,21,293,0.36169348285389247
+V2_noimp,fix,pktcap,b,Nmap sF,dport_novelty,1,17,1416,1.0
+V2_noimp,fix,pktcap,b,Nmap sF,dport_novelty,2,21,293,0.904111815374614
+V2_noimp,fix,pktcap,b,Nmap sF,D_unpaired,1,17,1416,1.0
+V2_noimp,fix,pktcap,b,Nmap sF,D_unpaired,2,21,293,1.0
+V2_noimp,fix,pktcap,b,Nmap sF,D_rxtx_delay_recent,1,17,1416,0.6587736789631106
+V2_noimp,fix,pktcap,b,Nmap sF,D_rxtx_delay_recent,2,21,293,0.5855680156021452
+V2_noimp,fix,pktcap,b,ReplaceRTP,netFound_kNN_k10,26,12,1,1.0
+V2_noimp,fix,pktcap,b,ReplaceRTP,netFound_kNN_k10,72,3786,1352,0.37683065060625104
+V2_noimp,fix,pktcap,b,ReplaceRTP,packet_count_raw,26,12,1,0.5
+V2_noimp,fix,pktcap,b,ReplaceRTP,packet_count_raw,72,3786,1352,0.5
+V2_noimp,fix,pktcap,b,ReplaceRTP,burst_count_raw,26,12,1,0.5833333333333333
+V2_noimp,fix,pktcap,b,ReplaceRTP,burst_count_raw,72,3786,1352,0.5
+V2_noimp,fix,pktcap,b,ReplaceRTP,duration_raw,26,12,1,1.0
+V2_noimp,fix,pktcap,b,ReplaceRTP,duration_raw,72,3786,1352,0.0017670598936599183
+V2_noimp,fix,pktcap,b,ReplaceRTP,dport_novelty,26,12,1,1.0
+V2_noimp,fix,pktcap,b,ReplaceRTP,dport_novelty,72,3786,1352,0.5532223983095615
+V2_noimp,fix,pktcap,b,ReplaceRTP,D_unpaired,26,12,1,1.0
+V2_noimp,fix,pktcap,b,ReplaceRTP,D_unpaired,72,3786,1352,0.9586634970945589
+V2_noimp,fix,pktcap,b,ReplaceRTP,D_rxtx_delay_recent,26,12,1,1.0
+V2_noimp,fix,pktcap,b,ReplaceRTP,D_rxtx_delay_recent,72,3786,1352,0.9402456340238249
+V2_noimp,fix,pktcap,b,RestAPI crash,netFound_kNN_k10,2,27,1,0.7777777777777778
+V2_noimp,fix,pktcap,b,RestAPI crash,netFound_kNN_k10,8,7,1,0.8571428571428572
+V2_noimp,fix,pktcap,b,RestAPI crash,packet_count_raw,2,27,1,0.5
+V2_noimp,fix,pktcap,b,RestAPI crash,packet_count_raw,8,7,1,0.5
+V2_noimp,fix,pktcap,b,RestAPI crash,burst_count_raw,2,27,1,0.12962962962962965
+V2_noimp,fix,pktcap,b,RestAPI crash,burst_count_raw,8,7,1,0.0
+V2_noimp,fix,pktcap,b,RestAPI crash,duration_raw,2,27,1,0.2592592592592593
+V2_noimp,fix,pktcap,b,RestAPI crash,duration_raw,8,7,1,0.8571428571428572
+V2_noimp,fix,pktcap,b,RestAPI crash,dport_novelty,2,27,1,0.9444444444444444
+V2_noimp,fix,pktcap,b,RestAPI crash,dport_novelty,8,7,1,1.0
+V2_noimp,fix,pktcap,b,RestAPI crash,D_unpaired,2,27,1,0.8333333333333334
+V2_noimp,fix,pktcap,b,RestAPI crash,D_unpaired,8,7,1,1.0
+V2_noimp,fix,pktcap,b,RestAPI crash,D_rxtx_delay_recent,2,27,1,0.18518518518518523
+V2_noimp,fix,pktcap,b,RestAPI crash,D_rxtx_delay_recent,8,7,1,0.2857142857142857
+V1,fix,pktcap,a,overall,netFound_kNN_k10,1,134,134084,0.8796724441394946
+V1,fix,pktcap,a,overall,netFound_kNN_k10,2,217,293,0.9907834101382488
+V1,fix,pktcap,a,overall,netFound_kNN_k10,4,161,1,0.9751552795031055
+V1,fix,pktcap,a,overall,netFound_kNN_k10,26,118,1,1.0
+V1,fix,pktcap,a,overall,netFound_kNN_k10,72,12214,1212,0.9341451891218269
+V1,fix,pktcap,a,overall,packet_count_raw,1,134,134084,0.5
+V1,fix,pktcap,a,overall,packet_count_raw,2,217,293,0.5
+V1,fix,pktcap,a,overall,packet_count_raw,4,161,1,0.5
+V1,fix,pktcap,a,overall,packet_count_raw,26,118,1,0.5
+V1,fix,pktcap,a,overall,packet_count_raw,72,12214,1212,0.5
+V1,fix,pktcap,a,overall,burst_count_raw,1,134,134084,0.5
+V1,fix,pktcap,a,overall,burst_count_raw,2,217,293,0.16129032258064518
+V1,fix,pktcap,a,overall,burst_count_raw,4,161,1,0.639751552795031
+V1,fix,pktcap,a,overall,burst_count_raw,26,118,1,0.5720338983050848
+V1,fix,pktcap,a,overall,burst_count_raw,72,12214,1212,0.5
+V1,fix,pktcap,a,overall,duration_raw,1,134,134084,0.5
+V1,fix,pktcap,a,overall,duration_raw,2,217,293,0.22911718909737183
+V1,fix,pktcap,a,overall,duration_raw,4,161,1,0.906832298136646
+V1,fix,pktcap,a,overall,duration_raw,26,118,1,0.9915254237288136
+V1,fix,pktcap,a,overall,duration_raw,72,12214,1212,0.09367202787906108
+V1,fix,pktcap,a,overall,dport_novelty,1,134,134084,0.9513152425723772
+V1,fix,pktcap,a,overall,dport_novelty,2,217,293,0.9767226058099118
+V1,fix,pktcap,a,overall,dport_novelty,4,161,1,0.9968944099378881
+V1,fix,pktcap,a,overall,dport_novelty,26,118,1,0.9703389830508473
+V1,fix,pktcap,a,overall,dport_novelty,72,12214,1212,0.6572375962010808
+V1,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,1,134,134084,0.9054891297814202
+V1,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,2,217,293,0.8110599078341014
+V1,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,4,161,1,0.9192546583850932
+V1,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,26,118,1,0.847457627118644
+V1,fix,pktcap,a,overall,metadata_no_count_Mahalanobis,72,12214,1212,0.9994921425989004
+V1,fix,pktcap,a,overall,metadata_all_Mahalanobis,1,134,134084,0.8907866621369451
+V1,fix,pktcap,a,overall,metadata_all_Mahalanobis,2,217,293,0.8064516129032259
+V1,fix,pktcap,a,overall,metadata_all_Mahalanobis,4,161,1,0.9192546583850932
+V1,fix,pktcap,a,overall,metadata_all_Mahalanobis,26,118,1,0.8389830508474576
+V1,fix,pktcap,a,overall,metadata_all_Mahalanobis,72,12214,1212,0.9992238252808415
+V1,fix,pktcap,a,overall,D_unpaired,1,134,134084,0.9402985074626865
+V1,fix,pktcap,a,overall,D_unpaired,2,217,293,0.8502304147465438
+V1,fix,pktcap,a,overall,D_unpaired,4,161,1,0.9627329192546583
+V1,fix,pktcap,a,overall,D_unpaired,26,118,1,0.9957627118644068
+V1,fix,pktcap,a,overall,D_unpaired,72,12214,1212,0.9923448501719339
+V1,fix,pktcap,a,overall,D_rxtx_delay_recent,1,134,134084,0.7190171109044142
+V1,fix,pktcap,a,overall,D_rxtx_delay_recent,2,217,293,0.8453154244192448
+V1,fix,pktcap,a,overall,D_rxtx_delay_recent,4,161,1,0.9316770186335404
+V1,fix,pktcap,a,overall,D_rxtx_delay_recent,26,118,1,0.9322033898305084
+V1,fix,pktcap,a,overall,D_rxtx_delay_recent,72,12214,1212,0.9198148691568027
+V1,fix,pktcap,a,Nmap sS,netFound_kNN_k10,1,134,2002,0.8134328358208955
+V1,fix,pktcap,a,Nmap sS,packet_count_raw,1,134,2002,0.5
+V1,fix,pktcap,a,Nmap sS,burst_count_raw,1,134,2002,0.5
+V1,fix,pktcap,a,Nmap sS,duration_raw,1,134,2002,0.5
+V1,fix,pktcap,a,Nmap sS,dport_novelty,1,134,2002,0.9513397050710484
+V1,fix,pktcap,a,Nmap sS,metadata_no_count_Mahalanobis,1,134,2002,0.8246268656716418
+V1,fix,pktcap,a,Nmap sS,metadata_all_Mahalanobis,1,134,2002,0.8246268656716418
+V1,fix,pktcap,a,Nmap sS,D_unpaired,1,134,2002,0.9402985074626865
+V1,fix,pktcap,a,Nmap sS,D_rxtx_delay_recent,1,134,2002,0.9512427870636826
+V1,fix,pktcap,a,Nmap sA,netFound_kNN_k10,1,134,130665,0.8805970149253731
+V1,fix,pktcap,a,Nmap sA,packet_count_raw,1,134,130665,0.5
+V1,fix,pktcap,a,Nmap sA,burst_count_raw,1,134,130665,0.5
+V1,fix,pktcap,a,Nmap sA,duration_raw,1,134,130665,0.5
+V1,fix,pktcap,a,Nmap sA,dport_novelty,1,134,130665,0.9513136875603615
+V1,fix,pktcap,a,Nmap sA,metadata_no_count_Mahalanobis,1,134,130665,0.9067164179104479
+V1,fix,pktcap,a,Nmap sA,metadata_all_Mahalanobis,1,134,130665,0.8917910447761194
+V1,fix,pktcap,a,Nmap sA,D_unpaired,1,134,130665,0.9402985074626865
+V1,fix,pktcap,a,Nmap sA,D_rxtx_delay_recent,1,134,130665,0.7157388639399718
+V1,fix,pktcap,a,Nmap sF,netFound_kNN_k10,1,134,1416,0.8880597014925374
+V1,fix,pktcap,a,Nmap sF,netFound_kNN_k10,2,217,293,0.9907834101382488
+V1,fix,pktcap,a,Nmap sF,packet_count_raw,1,134,1416,0.5
+V1,fix,pktcap,a,Nmap sF,packet_count_raw,2,217,293,0.5
+V1,fix,pktcap,a,Nmap sF,burst_count_raw,1,134,1416,0.5
+V1,fix,pktcap,a,Nmap sF,burst_count_raw,2,217,293,0.16129032258064518
+V1,fix,pktcap,a,Nmap sF,duration_raw,1,134,1416,0.5
+V1,fix,pktcap,a,Nmap sF,duration_raw,2,217,293,0.22911718909737183
+V1,fix,pktcap,a,Nmap sF,dport_novelty,1,134,1416,0.9514240239480564
+V1,fix,pktcap,a,Nmap sF,dport_novelty,2,217,293,0.9767226058099118
+V1,fix,pktcap,a,Nmap sF,metadata_no_count_Mahalanobis,1,134,1416,0.9067164179104479
+V1,fix,pktcap,a,Nmap sF,metadata_no_count_Mahalanobis,2,217,293,0.8110599078341014
+V1,fix,pktcap,a,Nmap sF,metadata_all_Mahalanobis,1,134,1416,0.8917910447761194
+V1,fix,pktcap,a,Nmap sF,metadata_all_Mahalanobis,2,217,293,0.8064516129032259
+V1,fix,pktcap,a,Nmap sF,D_unpaired,1,134,1416,0.9402985074626865
+V1,fix,pktcap,a,Nmap sF,D_unpaired,2,217,293,0.8502304147465438
+V1,fix,pktcap,a,Nmap sF,D_rxtx_delay_recent,1,134,1416,0.6931075554431234
+V1,fix,pktcap,a,Nmap sF,D_rxtx_delay_recent,2,217,293,0.8453154244192448
+V1,fix,pktcap,a,ReplaceRTP,netFound_kNN_k10,26,118,1,1.0
+V1,fix,pktcap,a,ReplaceRTP,netFound_kNN_k10,72,12214,1212,0.9341451891218269
+V1,fix,pktcap,a,ReplaceRTP,packet_count_raw,26,118,1,0.5
+V1,fix,pktcap,a,ReplaceRTP,packet_count_raw,72,12214,1212,0.5
+V1,fix,pktcap,a,ReplaceRTP,burst_count_raw,26,118,1,0.5720338983050848
+V1,fix,pktcap,a,ReplaceRTP,burst_count_raw,72,12214,1212,0.5
+V1,fix,pktcap,a,ReplaceRTP,duration_raw,26,118,1,0.9915254237288136
+V1,fix,pktcap,a,ReplaceRTP,duration_raw,72,12214,1212,0.09367202787906108
+V1,fix,pktcap,a,ReplaceRTP,dport_novelty,26,118,1,0.9703389830508473
+V1,fix,pktcap,a,ReplaceRTP,dport_novelty,72,12214,1212,0.6572375962010808
+V1,fix,pktcap,a,ReplaceRTP,metadata_no_count_Mahalanobis,26,118,1,0.847457627118644
+V1,fix,pktcap,a,ReplaceRTP,metadata_no_count_Mahalanobis,72,12214,1212,0.9994921425989004
+V1,fix,pktcap,a,ReplaceRTP,metadata_all_Mahalanobis,26,118,1,0.8389830508474576
+V1,fix,pktcap,a,ReplaceRTP,metadata_all_Mahalanobis,72,12214,1212,0.9992238252808415
+V1,fix,pktcap,a,ReplaceRTP,D_unpaired,26,118,1,0.9957627118644068
+V1,fix,pktcap,a,ReplaceRTP,D_unpaired,72,12214,1212,0.9923448501719339
+V1,fix,pktcap,a,ReplaceRTP,D_rxtx_delay_recent,26,118,1,0.9322033898305084
+V1,fix,pktcap,a,ReplaceRTP,D_rxtx_delay_recent,72,12214,1212,0.9198148691568027
+V1,fix,pktcap,a,RestAPI crash,netFound_kNN_k10,1,134,1,0.8059701492537313
+V1,fix,pktcap,a,RestAPI crash,netFound_kNN_k10,4,161,1,0.9751552795031055
+V1,fix,pktcap,a,RestAPI crash,packet_count_raw,1,134,1,0.5
+V1,fix,pktcap,a,RestAPI crash,packet_count_raw,4,161,1,0.5
+V1,fix,pktcap,a,RestAPI crash,burst_count_raw,1,134,1,0.5
+V1,fix,pktcap,a,RestAPI crash,burst_count_raw,4,161,1,0.639751552795031
+V1,fix,pktcap,a,RestAPI crash,duration_raw,1,134,1,0.5
+V1,fix,pktcap,a,RestAPI crash,duration_raw,4,161,1,0.906832298136646
+V1,fix,pktcap,a,RestAPI crash,dport_novelty,1,134,1,0.9514925373134328
+V1,fix,pktcap,a,RestAPI crash,dport_novelty,4,161,1,0.9968944099378881
+V1,fix,pktcap,a,RestAPI crash,metadata_no_count_Mahalanobis,1,134,1,0.6902985074626865
+V1,fix,pktcap,a,RestAPI crash,metadata_no_count_Mahalanobis,4,161,1,0.9192546583850932
+V1,fix,pktcap,a,RestAPI crash,metadata_all_Mahalanobis,1,134,1,0.6828358208955224
+V1,fix,pktcap,a,RestAPI crash,metadata_all_Mahalanobis,4,161,1,0.9192546583850932
+V1,fix,pktcap,a,RestAPI crash,D_unpaired,1,134,1,0.9402985074626865
+V1,fix,pktcap,a,RestAPI crash,D_unpaired,4,161,1,0.9627329192546583
+V1,fix,pktcap,a,RestAPI crash,D_rxtx_delay_recent,1,134,1,0.8432835820895522
+V1,fix,pktcap,a,RestAPI crash,D_rxtx_delay_recent,4,161,1,0.9316770186335404
+V1,fix,pktcap,b,overall,netFound_kNN_k10,1,80,134084,0.8111381671191193
+V1,fix,pktcap,b,overall,netFound_kNN_k10,2,81,293,0.9753086419753086
+V1,fix,pktcap,b,overall,netFound_kNN_k10,4,44,1,0.9545454545454545
+V1,fix,pktcap,b,overall,netFound_kNN_k10,26,86,1,1.0
+V1,fix,pktcap,b,overall,netFound_kNN_k10,72,6374,1212,0.8739645693467998
+V1,fix,pktcap,b,overall,packet_count_raw,1,80,134084,0.5
+V1,fix,pktcap,b,overall,packet_count_raw,2,81,293,0.5
+V1,fix,pktcap,b,overall,packet_count_raw,4,44,1,0.5
+V1,fix,pktcap,b,overall,packet_count_raw,26,86,1,0.5
+V1,fix,pktcap,b,overall,packet_count_raw,72,6374,1212,0.5
+V1,fix,pktcap,b,overall,burst_count_raw,1,80,134084,0.5
+V1,fix,pktcap,b,overall,burst_count_raw,2,81,293,0.24074074074074076
+V1,fix,pktcap,b,overall,burst_count_raw,4,44,1,0.28409090909090906
+V1,fix,pktcap,b,overall,burst_count_raw,26,86,1,0.5581395348837209
+V1,fix,pktcap,b,overall,burst_count_raw,72,6374,1212,0.5
+V1,fix,pktcap,b,overall,duration_raw,1,80,134084,0.5
+V1,fix,pktcap,b,overall,duration_raw,2,81,293,0.3155943201449459
+V1,fix,pktcap,b,overall,duration_raw,4,44,1,0.7727272727272727
+V1,fix,pktcap,b,overall,duration_raw,26,86,1,0.9883720930232558
+V1,fix,pktcap,b,overall,duration_raw,72,6374,1212,0.07629631413094241
+V1,fix,pktcap,b,overall,dport_novelty,1,80,134084,0.918509246069628
+V1,fix,pktcap,b,overall,dport_novelty,2,81,293,0.9440652256351916
+V1,fix,pktcap,b,overall,dport_novelty,4,44,1,0.9886363636363636
+V1,fix,pktcap,b,overall,dport_novelty,26,86,1,0.9709302325581396
+V1,fix,pktcap,b,overall,dport_novelty,72,6374,1212,0.7119548164417948
+V1,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,1,80,134084,0.9111921444765967
+V1,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,2,81,293,0.7901234567901234
+V1,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,4,44,1,0.7954545454545454
+V1,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,26,86,1,0.872093023255814
+V1,fix,pktcap,b,overall,metadata_no_count_Mahalanobis,72,6374,1212,0.9990778337325418
+V1,fix,pktcap,b,overall,metadata_all_Mahalanobis,1,80,134084,0.8988788744369202
+V1,fix,pktcap,b,overall,metadata_all_Mahalanobis,2,81,293,0.7901234567901234
+V1,fix,pktcap,b,overall,metadata_all_Mahalanobis,4,44,1,0.7954545454545454
+V1,fix,pktcap,b,overall,metadata_all_Mahalanobis,26,86,1,0.8604651162790697
+V1,fix,pktcap,b,overall,metadata_all_Mahalanobis,72,6374,1212,0.9990100045461087
+V1,fix,pktcap,b,overall,D_unpaired,1,80,134084,0.99375
+V1,fix,pktcap,b,overall,D_unpaired,2,81,293,1.0
+V1,fix,pktcap,b,overall,D_unpaired,4,44,1,1.0
+V1,fix,pktcap,b,overall,D_unpaired,26,86,1,1.0
+V1,fix,pktcap,b,overall,D_unpaired,72,6374,1212,0.9968622529024161
+V1,fix,pktcap,b,overall,D_rxtx_delay_recent,1,80,134084,0.5293536607648937
+V1,fix,pktcap,b,overall,D_rxtx_delay_recent,2,81,293,0.5855981123330384
+V1,fix,pktcap,b,overall,D_rxtx_delay_recent,4,44,1,0.75
+V1,fix,pktcap,b,overall,D_rxtx_delay_recent,26,86,1,0.9069767441860465
+V1,fix,pktcap,b,overall,D_rxtx_delay_recent,72,6374,1212,0.8538286210171064
+V1,fix,pktcap,b,Nmap sS,netFound_kNN_k10,1,7,2002,0.8571428571428572
+V1,fix,pktcap,b,Nmap sS,packet_count_raw,1,7,2002,0.5
+V1,fix,pktcap,b,Nmap sS,burst_count_raw,1,7,2002,0.5
+V1,fix,pktcap,b,Nmap sS,duration_raw,1,7,2002,0.5
+V1,fix,pktcap,b,Nmap sS,dport_novelty,1,7,2002,1.0
+V1,fix,pktcap,b,Nmap sS,metadata_no_count_Mahalanobis,1,7,2002,1.0
+V1,fix,pktcap,b,Nmap sS,metadata_all_Mahalanobis,1,7,2002,1.0
+V1,fix,pktcap,b,Nmap sS,D_unpaired,1,7,2002,1.0
+V1,fix,pktcap,b,Nmap sS,D_rxtx_delay_recent,1,7,2002,0.9010275438846866
+V1,fix,pktcap,b,Nmap sA,netFound_kNN_k10,1,25,130665,0.88
+V1,fix,pktcap,b,Nmap sA,packet_count_raw,1,25,130665,0.5
+V1,fix,pktcap,b,Nmap sA,burst_count_raw,1,25,130665,0.5
+V1,fix,pktcap,b,Nmap sA,duration_raw,1,25,130665,0.5
+V1,fix,pktcap,b,Nmap sA,dport_novelty,1,25,130665,0.979866069720277
+V1,fix,pktcap,b,Nmap sA,metadata_no_count_Mahalanobis,1,25,130665,1.0
+V1,fix,pktcap,b,Nmap sA,metadata_all_Mahalanobis,1,25,130665,0.96
+V1,fix,pktcap,b,Nmap sA,D_unpaired,1,25,130665,0.98
+V1,fix,pktcap,b,Nmap sA,D_rxtx_delay_recent,1,25,130665,0.4709201392874909
+V1,fix,pktcap,b,Nmap sF,netFound_kNN_k10,1,20,1416,1.0
+V1,fix,pktcap,b,Nmap sF,netFound_kNN_k10,2,21,293,1.0
+V1,fix,pktcap,b,Nmap sF,packet_count_raw,1,20,1416,0.5
+V1,fix,pktcap,b,Nmap sF,packet_count_raw,2,21,293,0.5
+V1,fix,pktcap,b,Nmap sF,burst_count_raw,1,20,1416,0.5
+V1,fix,pktcap,b,Nmap sF,burst_count_raw,2,21,293,0.33333333333333337
+V1,fix,pktcap,b,Nmap sF,duration_raw,1,20,1416,0.5
+V1,fix,pktcap,b,Nmap sF,duration_raw,2,21,293,0.36169348285389247
+V1,fix,pktcap,b,Nmap sF,dport_novelty,1,20,1416,1.0
+V1,fix,pktcap,b,Nmap sF,dport_novelty,2,21,293,0.904111815374614
+V1,fix,pktcap,b,Nmap sF,metadata_no_count_Mahalanobis,1,20,1416,0.7250000000000001
+V1,fix,pktcap,b,Nmap sF,metadata_no_count_Mahalanobis,2,21,293,0.8095238095238095
+V1,fix,pktcap,b,Nmap sF,metadata_all_Mahalanobis,1,20,1416,0.7250000000000001
+V1,fix,pktcap,b,Nmap sF,metadata_all_Mahalanobis,2,21,293,0.8095238095238095
+V1,fix,pktcap,b,Nmap sF,D_unpaired,1,20,1416,1.0
+V1,fix,pktcap,b,Nmap sF,D_unpaired,2,21,293,1.0
+V1,fix,pktcap,b,Nmap sF,D_rxtx_delay_recent,1,20,1416,0.611475988700565
+V1,fix,pktcap,b,Nmap sF,D_rxtx_delay_recent,2,21,293,0.5855680156021452
+V1,fix,pktcap,b,ReplaceRTP,netFound_kNN_k10,26,13,1,1.0
+V1,fix,pktcap,b,ReplaceRTP,netFound_kNN_k10,72,3510,1212,0.7716350267505384
+V1,fix,pktcap,b,ReplaceRTP,packet_count_raw,26,13,1,0.5
+V1,fix,pktcap,b,ReplaceRTP,packet_count_raw,72,3510,1212,0.5
+V1,fix,pktcap,b,ReplaceRTP,burst_count_raw,26,13,1,0.5769230769230769
+V1,fix,pktcap,b,ReplaceRTP,burst_count_raw,72,3510,1212,0.5
+V1,fix,pktcap,b,ReplaceRTP,duration_raw,26,13,1,1.0
+V1,fix,pktcap,b,ReplaceRTP,duration_raw,72,3510,1212,0.1370346863746204
+V1,fix,pktcap,b,ReplaceRTP,dport_novelty,26,13,1,1.0
+V1,fix,pktcap,b,ReplaceRTP,dport_novelty,72,3510,1212,0.5552706552706552
+V1,fix,pktcap,b,ReplaceRTP,metadata_no_count_Mahalanobis,26,13,1,0.7692307692307692
+V1,fix,pktcap,b,ReplaceRTP,metadata_no_count_Mahalanobis,72,3510,1212,0.9988209077317989
+V1,fix,pktcap,b,ReplaceRTP,metadata_all_Mahalanobis,26,13,1,0.7692307692307692
+V1,fix,pktcap,b,ReplaceRTP,metadata_all_Mahalanobis,72,3510,1212,0.9987000836835821
+V1,fix,pktcap,b,ReplaceRTP,D_unpaired,26,13,1,1.0
+V1,fix,pktcap,b,ReplaceRTP,D_unpaired,72,3510,1212,0.9944444444444445
+V1,fix,pktcap,b,ReplaceRTP,D_rxtx_delay_recent,26,13,1,1.0
+V1,fix,pktcap,b,ReplaceRTP,D_rxtx_delay_recent,72,3510,1212,0.9539164386524123
+V1,fix,pktcap,b,RestAPI crash,netFound_kNN_k10,1,19,1,0.3157894736842105
+V1,fix,pktcap,b,RestAPI crash,netFound_kNN_k10,4,8,1,0.75
+V1,fix,pktcap,b,RestAPI crash,packet_count_raw,1,19,1,0.5
+V1,fix,pktcap,b,RestAPI crash,packet_count_raw,4,8,1,0.5
+V1,fix,pktcap,b,RestAPI crash,burst_count_raw,1,19,1,0.5
+V1,fix,pktcap,b,RestAPI crash,burst_count_raw,4,8,1,0.4375
+V1,fix,pktcap,b,RestAPI crash,duration_raw,1,19,1,0.5
+V1,fix,pktcap,b,RestAPI crash,duration_raw,4,8,1,0.875
+V1,fix,pktcap,b,RestAPI crash,dport_novelty,1,19,1,0.6842105263157895
+V1,fix,pktcap,b,RestAPI crash,dport_novelty,4,8,1,1.0
+V1,fix,pktcap,b,RestAPI crash,metadata_no_count_Mahalanobis,1,19,1,0.8684210526315789
+V1,fix,pktcap,b,RestAPI crash,metadata_no_count_Mahalanobis,4,8,1,0.875
+V1,fix,pktcap,b,RestAPI crash,metadata_all_Mahalanobis,1,19,1,0.868421052631579
+V1,fix,pktcap,b,RestAPI crash,metadata_all_Mahalanobis,4,8,1,0.875
+V1,fix,pktcap,b,RestAPI crash,D_unpaired,1,19,1,1.0
+V1,fix,pktcap,b,RestAPI crash,D_unpaired,4,8,1,1.0
+V1,fix,pktcap,b,RestAPI crash,D_rxtx_delay_recent,1,19,1,0.26315789473684215
+V1,fix,pktcap,b,RestAPI crash,D_rxtx_delay_recent,4,8,1,0.625
+V2,orig,pktcap,a,overall,netFound_kNN_k10,1,95,2666,0.8672562877561496
+V2,orig,pktcap,a,overall,netFound_kNN_k10,2,141,41,0.9436083722539353
+V2,orig,pktcap,a,overall,netFound_kNN_k10,8,81,1,0.9876543209876543
+V2,orig,pktcap,a,overall,netFound_kNN_k10,26,110,1,1.0
+V2,orig,pktcap,a,overall,netFound_kNN_k10,72,12083,1352,0.5844844975115411
+V2,orig,pktcap,a,overall,packet_count_raw,1,95,2666,0.5
+V2,orig,pktcap,a,overall,packet_count_raw,2,141,41,0.5
+V2,orig,pktcap,a,overall,packet_count_raw,8,81,1,0.5
+V2,orig,pktcap,a,overall,packet_count_raw,26,110,1,0.5
+V2,orig,pktcap,a,overall,packet_count_raw,72,12083,1352,0.5
+V2,orig,pktcap,a,overall,burst_count_raw,1,95,2666,0.5
+V2,orig,pktcap,a,overall,burst_count_raw,2,141,41,0.19148936170212766
+V2,orig,pktcap,a,overall,burst_count_raw,8,81,1,0.12345679012345678
+V2,orig,pktcap,a,overall,burst_count_raw,26,110,1,0.5818181818181818
+V2,orig,pktcap,a,overall,burst_count_raw,72,12083,1352,0.5
+V2,orig,pktcap,a,overall,duration_raw,1,95,2666,0.5
+V2,orig,pktcap,a,overall,duration_raw,2,141,41,0.2843798650752465
+V2,orig,pktcap,a,overall,duration_raw,8,81,1,0.8888888888888888
+V2,orig,pktcap,a,overall,duration_raw,26,110,1,1.0
+V2,orig,pktcap,a,overall,duration_raw,72,12083,1352,0.003350225045995961
+V2,orig,pktcap,a,overall,dport_novelty,1,95,2666,0.9261894420973665
+V2,orig,pktcap,a,overall,dport_novelty,2,141,41,0.9858156028368795
+V2,orig,pktcap,a,overall,dport_novelty,8,81,1,0.9814814814814815
+V2,orig,pktcap,a,overall,dport_novelty,26,110,1,0.9772727272727273
+V2,orig,pktcap,a,overall,dport_novelty,72,12083,1352,0.639824546884052
+V2,orig,pktcap,a,overall,D_unpaired,1,95,2666,0.9736842105263158
+V2,orig,pktcap,a,overall,D_unpaired,2,141,41,0.9468085106382979
+V2,orig,pktcap,a,overall,D_unpaired,8,81,1,0.9567901234567902
+V2,orig,pktcap,a,overall,D_unpaired,26,110,1,0.9909090909090909
+V2,orig,pktcap,a,overall,D_unpaired,72,12083,1352,0.9668956385003724
+V2,orig,pktcap,a,overall,D_rxtx_delay_recent,1,95,2666,0.8958463300035534
+V2,orig,pktcap,a,overall,D_rxtx_delay_recent,2,141,41,0.7913855734302024
+V2,orig,pktcap,a,overall,D_rxtx_delay_recent,8,81,1,0.8395061728395061
+V2,orig,pktcap,a,overall,D_rxtx_delay_recent,26,110,1,0.9272727272727274
+V2,orig,pktcap,a,overall,D_rxtx_delay_recent,72,12083,1352,0.9316001943167255
+V2,orig,pktcap,a,Nmap sS,netFound_kNN_k10,1,95,2002,0.8736842105263158
+V2,orig,pktcap,a,Nmap sS,packet_count_raw,1,95,2002,0.5
+V2,orig,pktcap,a,Nmap sS,burst_count_raw,1,95,2002,0.5
+V2,orig,pktcap,a,Nmap sS,duration_raw,1,95,2002,0.5
+V2,orig,pktcap,a,Nmap sS,dport_novelty,1,95,2002,0.9261475366738525
+V2,orig,pktcap,a,Nmap sS,D_unpaired,1,95,2002,0.9736842105263158
+V2,orig,pktcap,a,Nmap sS,D_rxtx_delay_recent,1,95,2002,0.9454335138545665
+V2,orig,pktcap,a,Nmap sA,netFound_kNN_k10,1,95,482,0.8421052631578947
+V2,orig,pktcap,a,Nmap sA,netFound_kNN_k10,2,141,2,0.9929078014184396
+V2,orig,pktcap,a,Nmap sA,packet_count_raw,1,95,482,0.5
+V2,orig,pktcap,a,Nmap sA,packet_count_raw,2,141,2,0.5
+V2,orig,pktcap,a,Nmap sA,burst_count_raw,1,95,482,0.5
+V2,orig,pktcap,a,Nmap sA,burst_count_raw,2,141,2,0.19148936170212766
+V2,orig,pktcap,a,Nmap sA,duration_raw,1,95,482,0.5
+V2,orig,pktcap,a,Nmap sA,duration_raw,2,141,2,0.3262411347517731
+V2,orig,pktcap,a,Nmap sA,dport_novelty,1,95,482,0.9263157894736842
+V2,orig,pktcap,a,Nmap sA,dport_novelty,2,141,2,0.9858156028368795
+V2,orig,pktcap,a,Nmap sA,D_unpaired,1,95,482,0.9736842105263158
+V2,orig,pktcap,a,Nmap sA,D_unpaired,2,141,2,0.9468085106382979
+V2,orig,pktcap,a,Nmap sA,D_rxtx_delay_recent,1,95,482,0.7449443109849312
+V2,orig,pktcap,a,Nmap sA,D_rxtx_delay_recent,2,141,2,0.7730496453900709
+V2,orig,pktcap,a,Nmap sF,netFound_kNN_k10,1,95,182,0.863157894736842
+V2,orig,pktcap,a,Nmap sF,netFound_kNN_k10,2,141,38,0.9432624113475178
+V2,orig,pktcap,a,Nmap sF,packet_count_raw,1,95,182,0.5
+V2,orig,pktcap,a,Nmap sF,packet_count_raw,2,141,38,0.5
+V2,orig,pktcap,a,Nmap sF,burst_count_raw,1,95,182,0.5
+V2,orig,pktcap,a,Nmap sF,burst_count_raw,2,141,38,0.19148936170212766
+V2,orig,pktcap,a,Nmap sF,duration_raw,1,95,182,0.5
+V2,orig,pktcap,a,Nmap sF,duration_raw,2,141,38,0.28238148562896603
+V2,orig,pktcap,a,Nmap sF,dport_novelty,1,95,182,0.9263157894736842
+V2,orig,pktcap,a,Nmap sF,dport_novelty,2,141,38,0.9858156028368795
+V2,orig,pktcap,a,Nmap sF,D_unpaired,1,95,182,0.9736842105263158
+V2,orig,pktcap,a,Nmap sF,D_unpaired,2,141,38,0.9468085106382979
+V2,orig,pktcap,a,Nmap sF,D_rxtx_delay_recent,1,95,182,0.7500289184499711
+V2,orig,pktcap,a,Nmap sF,D_rxtx_delay_recent,2,141,38,0.792086599477417
+V2,orig,pktcap,a,ReplaceRTP,netFound_kNN_k10,26,110,1,1.0
+V2,orig,pktcap,a,ReplaceRTP,netFound_kNN_k10,72,12083,1352,0.5844844975115411
+V2,orig,pktcap,a,ReplaceRTP,packet_count_raw,26,110,1,0.5
+V2,orig,pktcap,a,ReplaceRTP,packet_count_raw,72,12083,1352,0.5
+V2,orig,pktcap,a,ReplaceRTP,burst_count_raw,26,110,1,0.5818181818181818
+V2,orig,pktcap,a,ReplaceRTP,burst_count_raw,72,12083,1352,0.5
+V2,orig,pktcap,a,ReplaceRTP,duration_raw,26,110,1,1.0
+V2,orig,pktcap,a,ReplaceRTP,duration_raw,72,12083,1352,0.003350225045995961
+V2,orig,pktcap,a,ReplaceRTP,dport_novelty,26,110,1,0.9772727272727273
+V2,orig,pktcap,a,ReplaceRTP,dport_novelty,72,12083,1352,0.639824546884052
+V2,orig,pktcap,a,ReplaceRTP,D_unpaired,26,110,1,0.9909090909090909
+V2,orig,pktcap,a,ReplaceRTP,D_unpaired,72,12083,1352,0.9668956385003724
+V2,orig,pktcap,a,ReplaceRTP,D_rxtx_delay_recent,26,110,1,0.9272727272727274
+V2,orig,pktcap,a,ReplaceRTP,D_rxtx_delay_recent,72,12083,1352,0.9316001943167255
+V2,orig,pktcap,a,RestAPI crash,netFound_kNN_k10,2,141,1,0.8581560283687942
+V2,orig,pktcap,a,RestAPI crash,netFound_kNN_k10,8,81,1,0.9876543209876543
+V2,orig,pktcap,a,RestAPI crash,packet_count_raw,2,141,1,0.5
+V2,orig,pktcap,a,RestAPI crash,packet_count_raw,8,81,1,0.5
+V2,orig,pktcap,a,RestAPI crash,burst_count_raw,2,141,1,0.19148936170212766
+V2,orig,pktcap,a,RestAPI crash,burst_count_raw,8,81,1,0.12345679012345678
+V2,orig,pktcap,a,RestAPI crash,duration_raw,2,141,1,0.276595744680851
+V2,orig,pktcap,a,RestAPI crash,duration_raw,8,81,1,0.8888888888888888
+V2,orig,pktcap,a,RestAPI crash,dport_novelty,2,141,1,0.9858156028368795
+V2,orig,pktcap,a,RestAPI crash,dport_novelty,8,81,1,0.9814814814814815
+V2,orig,pktcap,a,RestAPI crash,D_unpaired,2,141,1,0.9468085106382979
+V2,orig,pktcap,a,RestAPI crash,D_unpaired,8,81,1,0.9567901234567902
+V2,orig,pktcap,a,RestAPI crash,D_rxtx_delay_recent,2,141,1,0.8014184397163121
+V2,orig,pktcap,a,RestAPI crash,D_rxtx_delay_recent,8,81,1,0.8395061728395061
+V2,orig,pktcap,b,overall,netFound_kNN_k10,1,55,2666,0.7888972243060766
+V2,orig,pktcap,b,overall,netFound_kNN_k10,2,66,41,0.8965262379896526
+V2,orig,pktcap,b,overall,netFound_kNN_k10,8,45,1,0.9777777777777777
+V2,orig,pktcap,b,overall,netFound_kNN_k10,26,77,1,1.0
+V2,orig,pktcap,b,overall,netFound_kNN_k10,72,5904,1352,0.3689541790943058
+V2,orig,pktcap,b,overall,packet_count_raw,1,55,2666,0.5
+V2,orig,pktcap,b,overall,packet_count_raw,2,66,41,0.5
+V2,orig,pktcap,b,overall,packet_count_raw,8,45,1,0.5
+V2,orig,pktcap,b,overall,packet_count_raw,26,77,1,0.5
+V2,orig,pktcap,b,overall,packet_count_raw,72,5904,1352,0.5
+V2,orig,pktcap,b,overall,burst_count_raw,1,55,2666,0.5
+V2,orig,pktcap,b,overall,burst_count_raw,2,66,41,0.17424242424242425
+V2,orig,pktcap,b,overall,burst_count_raw,8,45,1,0.1111111111111111
+V2,orig,pktcap,b,overall,burst_count_raw,26,77,1,0.5714285714285714
+V2,orig,pktcap,b,overall,burst_count_raw,72,5904,1352,0.5
+V2,orig,pktcap,b,overall,duration_raw,1,55,2666,0.5
+V2,orig,pktcap,b,overall,duration_raw,2,66,41,0.2246858832224686
+V2,orig,pktcap,b,overall,duration_raw,8,45,1,0.9111111111111111
+V2,orig,pktcap,b,overall,duration_raw,26,77,1,1.0
+V2,orig,pktcap,b,overall,duration_raw,72,5904,1352,0.0013025218085021028
+V2,orig,pktcap,b,overall,dport_novelty,1,55,2666,0.8725090363499965
+V2,orig,pktcap,b,overall,dport_novelty,2,66,41,0.9772727272727273
+V2,orig,pktcap,b,overall,dport_novelty,8,45,1,0.9777777777777777
+V2,orig,pktcap,b,overall,dport_novelty,26,77,1,0.9935064935064934
+V2,orig,pktcap,b,overall,dport_novelty,72,5904,1352,0.6811483739837398
+V2,orig,pktcap,b,overall,D_unpaired,1,55,2666,0.9636363636363636
+V2,orig,pktcap,b,overall,D_unpaired,2,66,41,0.9318181818181819
+V2,orig,pktcap,b,overall,D_unpaired,8,45,1,1.0
+V2,orig,pktcap,b,overall,D_unpaired,26,77,1,1.0
+V2,orig,pktcap,b,overall,D_unpaired,72,5904,1352,0.9734078590785908
+V2,orig,pktcap,b,overall,D_rxtx_delay_recent,1,55,2666,0.8200982063697743
+V2,orig,pktcap,b,overall,D_rxtx_delay_recent,2,66,41,0.5543237250554324
+V2,orig,pktcap,b,overall,D_rxtx_delay_recent,8,45,1,0.7111111111111111
+V2,orig,pktcap,b,overall,D_rxtx_delay_recent,26,77,1,0.8961038961038961
+V2,orig,pktcap,b,overall,D_rxtx_delay_recent,72,5904,1352,0.8897138485992848
+V2,orig,pktcap,b,Nmap sS,netFound_kNN_k10,1,6,2002,1.0
+V2,orig,pktcap,b,Nmap sS,packet_count_raw,1,6,2002,0.5
+V2,orig,pktcap,b,Nmap sS,burst_count_raw,1,6,2002,0.5
+V2,orig,pktcap,b,Nmap sS,duration_raw,1,6,2002,0.5
+V2,orig,pktcap,b,Nmap sS,dport_novelty,1,6,2002,1.0
+V2,orig,pktcap,b,Nmap sS,D_unpaired,1,6,2002,1.0
+V2,orig,pktcap,b,Nmap sS,D_rxtx_delay_recent,1,6,2002,1.0
+V2,orig,pktcap,b,Nmap sA,netFound_kNN_k10,1,15,482,0.9333333333333333
+V2,orig,pktcap,b,Nmap sA,netFound_kNN_k10,2,6,2,1.0
+V2,orig,pktcap,b,Nmap sA,packet_count_raw,1,15,482,0.5
+V2,orig,pktcap,b,Nmap sA,packet_count_raw,2,6,2,0.5
+V2,orig,pktcap,b,Nmap sA,burst_count_raw,1,15,482,0.5
+V2,orig,pktcap,b,Nmap sA,burst_count_raw,2,6,2,0.33333333333333337
+V2,orig,pktcap,b,Nmap sA,duration_raw,1,15,482,0.5
+V2,orig,pktcap,b,Nmap sA,duration_raw,2,6,2,0.33333333333333337
+V2,orig,pktcap,b,Nmap sA,dport_novelty,1,15,482,0.9333333333333333
+V2,orig,pktcap,b,Nmap sA,dport_novelty,2,6,2,1.0
+V2,orig,pktcap,b,Nmap sA,D_unpaired,1,15,482,0.9333333333333333
+V2,orig,pktcap,b,Nmap sA,D_unpaired,2,6,2,1.0
+V2,orig,pktcap,b,Nmap sA,D_rxtx_delay_recent,1,15,482,0.5221300138312587
+V2,orig,pktcap,b,Nmap sA,D_rxtx_delay_recent,2,6,2,0.5
+V2,orig,pktcap,b,Nmap sF,netFound_kNN_k10,1,4,182,1.0
+V2,orig,pktcap,b,Nmap sF,netFound_kNN_k10,2,9,38,0.7777777777777778
+V2,orig,pktcap,b,Nmap sF,packet_count_raw,1,4,182,0.5
+V2,orig,pktcap,b,Nmap sF,packet_count_raw,2,9,38,0.5
+V2,orig,pktcap,b,Nmap sF,burst_count_raw,1,4,182,0.5
+V2,orig,pktcap,b,Nmap sF,burst_count_raw,2,9,38,0.1111111111111111
+V2,orig,pktcap,b,Nmap sF,duration_raw,1,4,182,0.5
+V2,orig,pktcap,b,Nmap sF,duration_raw,2,9,38,0.058479532163742715
+V2,orig,pktcap,b,Nmap sF,dport_novelty,1,4,182,1.0
+V2,orig,pktcap,b,Nmap sF,dport_novelty,2,9,38,1.0
+V2,orig,pktcap,b,Nmap sF,D_unpaired,1,4,182,1.0
+V2,orig,pktcap,b,Nmap sF,D_unpaired,2,9,38,1.0
+V2,orig,pktcap,b,Nmap sF,D_rxtx_delay_recent,1,4,182,0.6071428571428572
+V2,orig,pktcap,b,Nmap sF,D_rxtx_delay_recent,2,9,38,0.7017543859649122
+V2,orig,pktcap,b,ReplaceRTP,netFound_kNN_k10,26,12,1,1.0
+V2,orig,pktcap,b,ReplaceRTP,netFound_kNN_k10,72,3786,1352,0.3768196125870148
+V2,orig,pktcap,b,ReplaceRTP,packet_count_raw,26,12,1,0.5
+V2,orig,pktcap,b,ReplaceRTP,packet_count_raw,72,3786,1352,0.5
+V2,orig,pktcap,b,ReplaceRTP,burst_count_raw,26,12,1,0.5833333333333333
+V2,orig,pktcap,b,ReplaceRTP,burst_count_raw,72,3786,1352,0.5
+V2,orig,pktcap,b,ReplaceRTP,duration_raw,26,12,1,1.0
+V2,orig,pktcap,b,ReplaceRTP,duration_raw,72,3786,1352,0.0017670598936599183
+V2,orig,pktcap,b,ReplaceRTP,dport_novelty,26,12,1,1.0
+V2,orig,pktcap,b,ReplaceRTP,dport_novelty,72,3786,1352,0.5532223983095615
+V2,orig,pktcap,b,ReplaceRTP,D_unpaired,26,12,1,1.0
+V2,orig,pktcap,b,ReplaceRTP,D_unpaired,72,3786,1352,0.9586634970945589
+V2,orig,pktcap,b,ReplaceRTP,D_rxtx_delay_recent,26,12,1,1.0
+V2,orig,pktcap,b,ReplaceRTP,D_rxtx_delay_recent,72,3786,1352,0.9402456340238249
+V2,orig,pktcap,b,RestAPI crash,netFound_kNN_k10,2,29,1,0.7931034482758621
+V2,orig,pktcap,b,RestAPI crash,netFound_kNN_k10,8,7,1,0.8571428571428572
+V2,orig,pktcap,b,RestAPI crash,packet_count_raw,2,29,1,0.5
+V2,orig,pktcap,b,RestAPI crash,packet_count_raw,8,7,1,0.5
+V2,orig,pktcap,b,RestAPI crash,burst_count_raw,2,29,1,0.12068965517241381
+V2,orig,pktcap,b,RestAPI crash,burst_count_raw,8,7,1,0.0
+V2,orig,pktcap,b,RestAPI crash,duration_raw,2,29,1,0.24137931034482762
+V2,orig,pktcap,b,RestAPI crash,duration_raw,8,7,1,0.8571428571428572
+V2,orig,pktcap,b,RestAPI crash,dport_novelty,2,29,1,0.9482758620689655
+V2,orig,pktcap,b,RestAPI crash,dport_novelty,8,7,1,1.0
+V2,orig,pktcap,b,RestAPI crash,D_unpaired,2,29,1,0.8448275862068966
+V2,orig,pktcap,b,RestAPI crash,D_unpaired,8,7,1,1.0
+V2,orig,pktcap,b,RestAPI crash,D_rxtx_delay_recent,2,29,1,0.2068965517241379
+V2,orig,pktcap,b,RestAPI crash,D_rxtx_delay_recent,8,7,1,0.2857142857142857

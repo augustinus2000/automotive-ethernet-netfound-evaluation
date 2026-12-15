@@ -1,0 +1,119 @@
+{
+ "addresses_seen": {
+  "dst_mac": 69,
+  "ip_dst": 79,
+  "ip_src": 27,
+  "src_mac": 13
+ },
+ "endpoints_seen": 1277,
+ "flow_keys_seen": 2883,
+ "group_rate_stats": {
+  "mean": {
+   "IPv6/ICMPv6": 5.331,
+   "IPv6/TCP": 23.246,
+   "IPv6/UDP": 217.911,
+   "IPv6/other": 2.868
+  },
+  "std": {
+   "IPv6/ICMPv6": 6.048,
+   "IPv6/TCP": 27.116,
+   "IPv6/UDP": 190.293,
+   "IPv6/other": 1.95
+  }
+ },
+ "length_keys_seen": 2727,
+ "rtp_streams": {
+  "L|fd53:e13b:32e:d29b:8ab4:b57e:da46:938b|ff14:8d5:1f:d911:258d:55b5:c37b:3063|17|42993|42800": {
+   "rows": 294344,
+   "seq_steps": [
+    0,
+    1,
+    65535
+   ],
+   "ssrc_count": 1,
+   "ts_step_max": 39989220,
+   "ts_step_min": 0
+  }
+ },
+ "sender_fingerprints": {
+  "111919707293019": {
+   "tcp_opts": 4,
+   "tcp_window": 172,
+   "ttl": 1
+  },
+  "137225075005506": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 2
+  },
+  "146830460287614": {
+   "tcp_opts": 5,
+   "tcp_window": 416,
+   "ttl": 2
+  },
+  "176800915694346": {
+   "tcp_opts": 4,
+   "tcp_window": 382,
+   "ttl": 2
+  },
+  "18363905876542": {
+   "tcp_opts": 3,
+   "tcp_window": 157,
+   "ttl": 1
+  },
+  "18984523545758": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 1
+  },
+  "211552239457713": {
+   "tcp_opts": 2,
+   "tcp_window": 1,
+   "ttl": 1
+  },
+  "21470838777433": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 1
+  },
+  "229228744439408": {
+   "tcp_opts": 5,
+   "tcp_window": 47,
+   "ttl": 3
+  },
+  "252710462413289": {
+   "tcp_opts": 0,
+   "tcp_window": 0,
+   "ttl": 1
+  },
+  "32551428838805": {
+   "tcp_opts": 3,
+   "tcp_window": 75,
+   "ttl": 2
+  },
+  "41138569517960": {
+   "tcp_opts": 6,
+   "tcp_window": 639,
+   "ttl": 2
+  },
+  "73165685189103": {
+   "tcp_opts": 2,
+   "tcp_window": 22,
+   "ttl": 2
+  }
+ },
+ "streams_with_rate_stats": 2276,
+ "tcp_flags_seen": [
+  2,
+  4,
+  16,
+  17,
+  18,
+  20,
+  24,
+  25
+ ],
+ "tcp_service_endpoints": 55,
+ "train_benign_rows": 3304625,
+ "view": "V1"
+}

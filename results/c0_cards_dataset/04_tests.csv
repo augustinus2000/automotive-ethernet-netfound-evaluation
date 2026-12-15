@@ -1,0 +1,26 @@
+check,expected,got,ok
+scapy test/ethernet/Ethernet-Standstill-University-IVI-Nmap_sF_p49000_50000_IPSpoofing_vlan3: packet count,55258,55258,True
+scapy: packets with different bytes / timestamp / comment,"(0, 0, 0)","(0, 0, 0)",True
+capinfos: traces with different packet count,0,0,True
+capinfos: traces with different earliest/latest timestamp (us),0,0,True
+probe ReplaceRTP_3 benign / malicious / Rx / Tx / off-timeline,"(831258, 21621, 434549, 418330, 8)","(831258, 21621, 434549, 418330, 8)",True
+probe Benign-SlowDriving_2 benign / malicious / Rx / Tx / off-timeline,"(256163, 0, 132265, 123898, 12)","(256163, 0, 132265, 123898, 12)",True
+all traces: comment has exactly the 6 fields,True,True,True
+"all traces: blocks = 1 SHB + 1 IDB (linktype 1, us, no offset) + EPBs","(True, {'[[1, 1000000, 0]]'})","(True, {'[[1, 1000000, 0]]'})",True
+pairs with different labels,0,0,True
+pairs with Tx before Rx,0,0,True
+malicious observations that are Rx or paired,"(0, 0)","(0, 0)",True
+V2 rows = observations - pairs,True,True,True
+malicious count equal in V0 / V1 / V2,True,True,True
+CAN-category traces: malicious observations,0,0,True
+benign-category traces: malicious observations,0,0,True
+ethernet-category traces with malicious observations,11,11,True
+"off-timeline packets: (proto, dport, wirelen, label) values","{('IPv6/UDP', 13400, 106, 'benign')}","{('IPv6/UDP', 13400, 106, 'benign')}",True
+off-timeline packets total = sum per trace,2273,2273,True
+assign_split_cards deterministic,True,True,True
+P1 val: curated train benign traces,"(2, {'train'}, {'benign'})","(2, {'train'}, {'benign'})",True
+P1 train: curated train benign traces,"(10, {'train'}, {'benign'})","(10, {'train'}, {'benign'})",True
+"P1 test: 5 benign + 5 attack, curated test","(5, 5, {'test'})","(5, 5, {'test'})",True
+P1+ train = P1 train + 30 curated train CAN-category traces; val/test unchanged,"(40, True, True)","(40, True, True)",True
+eval sets: a / b / other_fp / attack_extra traces,"(10, 5, 18, 6)","(10, 5, 18, 6)",True
+no attack trace in any train/val role,0,0,True

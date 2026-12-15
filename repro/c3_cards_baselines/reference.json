@@ -1,0 +1,6 @@
+{
+ "_note": "Reference values provided by the user (2026-10-16). X-SPUR on CarDS and the AERO re-implementation as reported by X-SPUR. Different units, windowing, thresholds and trace lists -> not directly comparable; listed side by side only.",
+ "X-SPUR CarDS AUC": 0.9923,
+ "X-SPUR CarDS FNR": {"RTP_replace": 0.0003, "Nmap_sS / Nmap_sA (SYN / ACK scan, range)": [0.014, 0.026], "Nmap_sF": 0.073, "RestAPI_crash": 0.090},
+ "AERO re-implementation AUC (reported by X-SPUR)": 0.6239
+}

@@ -1,0 +1,7 @@
+dump,measure,seconds,median,mean,p5,p95
+dump1,normal pkt/s (attack-free full seconds),272,1761.5,1751.389705882353,1602.3,1829.0
+dump1,normal_udp pkt/s (attack-free full seconds),272,1288.0,1272.1544117647059,1127.8,1303.0
+dump1,total pkt/s (attack-free full seconds),272,1761.5,1751.389705882353,1602.3,1829.0
+dump2,normal pkt/s (attack-free full seconds),239,1708.0,1683.0041841004183,1548.7,1786.1
+dump2,normal_udp pkt/s (attack-free full seconds),239,1233.0,1205.7280334728034,1069.8,1273.1
+dump2,total pkt/s (attack-free full seconds),239,1708.0,1683.0041841004183,1548.7,1786.1

@@ -1,0 +1,103 @@
+view,run,method,group,subflows,frac_rows_with_rx_time,mean_frac_rx_time,rows_with_imputed,frac_all_same_direction,frac_unpaired_any
+V2,fix,pktcap,extra benign in Nmap sA trace,10387,0.0001925483777799172,4.241450279767407e-05,6,1.0,0.0001925483777799172
+V2,fix,pktcap,extra benign in Nmap sS trace,27803,0.0007553141747293458,0.0007294238900044277,5,1.0,0.0007912815163831241
+V2,fix,pktcap,extra benign in ReplaceRTP trace,8044,0.07695176529090005,0.07291438536525519,2,1.0,0.07695176529090005
+V2,fix,pktcap,extra malicious Nmap sA,132367,0.0030898940068143873,0.0015449470034071937,0,1.0,1.0
+V2,fix,pktcap,extra malicious Nmap sS,199515,0.0036438363030348595,0.0018368173773782377,0,1.0,1.0
+V2,fix,pktcap,extra malicious ReplaceRTP,514,0.9941634241245136,0.4066147859922179,0,1.0,1.0
+V2,fix,pktcap,test benign (benign traces),22017,0.10382885951764545,0.06784764123780729,15,1.0,0.11046009901439796
+V2,fix,pktcap,test benign in Nmap sA trace,8057,0.0,0.0,3,1.0,0.00037234702742956435
+V2,fix,pktcap,test benign in Nmap sF trace,1136,0.0008802816901408451,9.780907668231611e-05,3,1.0,0.0008802816901408451
+V2,fix,pktcap,test benign in Nmap sS trace,15189,0.0007242083086444137,0.0003384590188469998,2,1.0,0.0007242083086444137
+V2,fix,pktcap,test benign in ReplaceRTP trace,7542,0.04136833731105807,0.03904892307757317,2,1.0,0.04852824184566428
+V2,fix,pktcap,test benign in RestAPI crash trace,4280,0.005373831775700935,0.00497051624388073,4,1.0,0.006308411214953271
+V2,fix,pktcap,test malicious Nmap sA,130665,0.0031148356484138827,0.0015574178242069414,0,1.0,1.0
+V2,fix,pktcap,test malicious Nmap sF,1709,0.0,0.0,0,1.0,1.0
+V2,fix,pktcap,test malicious Nmap sS,2002,0.0,0.0,0,1.0,1.0
+V2,fix,pktcap,test malicious ReplaceRTP,1353,0.7405764966740577,0.10475691878130902,0,1.0,1.0
+V2,fix,pktcap,test malicious RestAPI crash,2,1.0,0.5,0,1.0,1.0
+V2,fix,pktcap,train benign,122909,0.09941501436021773,0.06500546269866202,47,1.0,0.10587507830996916
+V2,fix,pktcap,val benign,14187,0.19947839571438641,0.148701418504419,7,1.0,0.2180164939733559
+V2,fix,fixed12,extra benign in Nmap sA trace,23792,8.406186953597848e-05,7.005155794664873e-06,0,1.0,8.406186953597848e-05
+V2,fix,fixed12,extra benign in Nmap sS trace,62778,4.7787441460384214e-05,3.716801002474327e-05,0,1.0,6.371658861384561e-05
+V2,fix,fixed12,extra benign in ReplaceRTP trace,31439,0.10776424186519927,0.1053468621775502,0,1.0,0.10776424186519927
+V2,fix,fixed12,extra malicious ReplaceRTP,3005,0.9986688851913478,0.40063782584581253,0,1.0,1.0
+V2,fix,fixed12,test benign (benign traces),66222,0.09123856120322552,0.04603077527105796,0,1.0,0.09602549001842288
+V2,fix,fixed12,test benign in Nmap sA trace,18403,0.0,0.0,0,1.0,0.00010867793294571537
+V2,fix,fixed12,test benign in Nmap sF trace,1985,0.0,0.0,0,1.0,0.0
+V2,fix,fixed12,test benign in Nmap sS trace,33589,0.0003870314686355652,0.0001786299086010301,0,1.0,0.0003870314686355652
+V2,fix,fixed12,test benign in ReplaceRTP trace,31321,0.06072603045879761,0.05549790875131701,0,1.0,0.07020848631908304
+V2,fix,fixed12,test benign in RestAPI crash trace,9497,0.0012635569127092765,0.0009301182829665508,0,1.0,0.0016847425502790356
+V2,fix,fixed12,test malicious ReplaceRTP,5986,0.4166388239224858,0.1345918253703085,0,1.0,1.0
+V2,fix,fixed12,train benign,290205,0.10385761789080133,0.05603395301022842,10,1.0,0.1099843214279561
+V2,fix,fixed12,val benign,31518,0.18145186877339933,0.11318664466865495,0,1.0,0.20026651437273937
+V2,fix,fixed1,extra benign in Nmap sA trace,288050,0.0014372504773476826,0.0014372504773476826,15,1.0,0.0014407220968581844
+V2,fix,fixed1,extra benign in Nmap sS trace,758166,0.0011395921209866968,0.0011395921209866968,29,1.0,0.00114091109334895
+V2,fix,fixed1,extra benign in ReplaceRTP trace,403164,0.13441924378168685,0.13441924378168685,4,1.0,0.13442172416187953
+V2,fix,fixed1,extra malicious Nmap sA,132367,0.0,0.0,0,1.0,1.0
+V2,fix,fixed1,extra malicious Nmap sS,201526,0.0,0.0,0,1.0,1.0
+V2,fix,fixed1,extra malicious ReplaceRTP,10915,0.0,0.0,0,1.0,1.0
+V2,fix,fixed1,test benign (benign traces),799283,0.04646539460991914,0.04646539460991914,50,1.0,0.059879917375948194
+V2,fix,fixed1,test benign in Nmap sA trace,222954,0.0018254886658234434,0.0018254886658234434,12,1.0,0.001937619419252402
+V2,fix,fixed1,test benign in Nmap sF trace,25820,3.872966692486444e-05,3.872966692486444e-05,3,1.0,3.872966692486444e-05
+V2,fix,fixed1,test benign in Nmap sS trace,404125,0.0002103309619548407,0.0002103309619548407,14,1.0,0.0002103309619548407
+V2,fix,fixed1,test benign in ReplaceRTP trace,426890,0.07151256764037574,0.07151256764037574,4,1.0,0.074860034200848
+V2,fix,fixed1,test benign in RestAPI crash trace,115406,0.0014557302046687348,0.0014557302046687348,8,1.0,0.0014990555083791138
+V2,fix,fixed1,test malicious Nmap sA,130665,0.0,0.0,0,1.0,1.0
+V2,fix,fixed1,test malicious Nmap sF,1709,0.0,0.0,0,1.0,1.0
+V2,fix,fixed1,test malicious Nmap sS,2002,0.0,0.0,0,1.0,1.0
+V2,fix,fixed1,test malicious ReplaceRTP,21594,0.0,0.0,0,1.0,1.0
+V2,fix,fixed1,test malicious RestAPI crash,5,0.0,0.0,0,1.0,1.0
+V2,fix,fixed1,train benign,3492407,0.05617501052998691,0.05617501052998691,290,1.0,0.06872566685383462
+V2,fix,fixed1,val benign,379719,0.11342071373831702,0.11342071373831702,30,1.0,0.15378213889744785
+V1,fix,pktcap,extra benign in Nmap sA trace,10387,0.0,0.0,6,1.0,9.62741888899586e-05
+V1,fix,pktcap,extra benign in Nmap sS trace,27784,0.0,0.0,5,1.0,3.599193780593147e-05
+V1,fix,pktcap,extra benign in ReplaceRTP trace,7461,0.0,0.0,2,1.0,0.00013403029084573114
+V1,fix,pktcap,extra malicious Nmap sA,132367,0.0,0.0,0,1.0,1.0
+V1,fix,pktcap,extra malicious Nmap sS,199515,0.0,0.0,0,1.0,1.0
+V1,fix,pktcap,extra malicious ReplaceRTP,307,0.0,0.0,0,1.0,1.0
+V1,fix,pktcap,test benign (benign traces),20931,0.0,0.0,15,1.0,0.04161291863742774
+V1,fix,pktcap,test benign in Nmap sA trace,8057,0.0,0.0,3,1.0,0.00037234702742956435
+V1,fix,pktcap,test benign in Nmap sF trace,1136,0.0,0.0,3,1.0,0.0
+V1,fix,pktcap,test benign in Nmap sS trace,15187,0.0,0.0,2,1.0,0.0
+V1,fix,pktcap,test benign in ReplaceRTP trace,7246,0.0,0.0,2,1.0,0.007590394700524427
+V1,fix,pktcap,test benign in RestAPI crash trace,4260,0.0,0.0,4,1.0,0.0009389671361502347
+V1,fix,pktcap,test malicious Nmap sA,130665,0.0,0.0,0,1.0,1.0
+V1,fix,pktcap,test malicious Nmap sF,1709,0.0,0.0,0,1.0,1.0
+V1,fix,pktcap,test malicious Nmap sS,2002,0.0,0.0,0,1.0,1.0
+V1,fix,pktcap,test malicious ReplaceRTP,1213,0.0,0.0,0,1.0,1.0
+V1,fix,pktcap,test malicious RestAPI crash,2,0.0,0.0,0,1.0,1.0
+V1,fix,pktcap,train benign,117264,0.0,0.0,47,1.0,0.023758357211079273
+V1,fix,pktcap,val benign,12530,0.0,0.0,7,1.0,0.07853152434158021
+V1,fix,fixed12,extra benign in Nmap sA trace,23791,0.0,0.0,0,1.0,4.203270144172166e-05
+V1,fix,fixed12,extra benign in Nmap sS trace,62775,0.0,0.0,0,1.0,1.5929908403026682e-05
+V1,fix,fixed12,extra benign in ReplaceRTP trace,28112,0.0,0.0,0,1.0,3.557199772339215e-05
+V1,fix,fixed12,extra malicious ReplaceRTP,1817,0.0,0.0,0,1.0,1.0
+V1,fix,fixed12,test benign (benign traces),63131,0.0,0.0,0,1.0,0.028322060477419968
+V1,fix,fixed12,test benign in Nmap sA trace,18403,0.0,0.0,0,1.0,0.00010867793294571537
+V1,fix,fixed12,test benign in Nmap sF trace,1985,0.0,0.0,0,1.0,0.0
+V1,fix,fixed12,test benign in Nmap sS trace,33580,0.0,0.0,0,1.0,0.0
+V1,fix,fixed12,test benign in ReplaceRTP trace,29527,0.0,0.0,0,1.0,0.010024723134758018
+V1,fix,fixed12,test benign in RestAPI crash trace,9488,0.0,0.0,0,1.0,0.00042158516020236085
+V1,fix,fixed12,test malicious ReplaceRTP,5237,0.0,0.0,0,1.0,1.0
+V1,fix,fixed12,train benign,273894,0.0,0.0,10,1.0,0.018536368084003302
+V1,fix,fixed12,val benign,27944,0.0,0.0,0,1.0,0.06316203836243917
+V2,orig,pktcap,extra benign in Nmap sA trace,2341,0.00042716787697565144,3.28590674596655e-05,3,1.0,0.00042716787697565144
+V2,orig,pktcap,extra benign in Nmap sS trace,17266,0.0009266767056643114,0.0009266767056643114,2,1.0,0.0009845939997683308
+V2,orig,pktcap,extra benign in ReplaceRTP trace,8044,0.07695176529090005,0.07291438536525519,2,1.0,0.07695176529090005
+V2,orig,pktcap,extra malicious Nmap sA,1070,0.004672897196261682,0.002336448598130841,0,1.0,1.0
+V2,orig,pktcap,extra malicious Nmap sS,5489,0.00874476225177628,0.004417926762616141,0,1.0,1.0
+V2,orig,pktcap,extra malicious ReplaceRTP,514,0.9941634241245136,0.4066147859922179,0,1.0,1.0
+V2,orig,pktcap,test benign (benign traces),22017,0.10382885951764545,0.06784764123780729,15,1.0,0.11046009901439796
+V2,orig,pktcap,test benign in Nmap sA trace,1521,0.0,0.0,3,1.0,0.0013149243918474688
+V2,orig,pktcap,test benign in Nmap sF trace,479,0.0,0.0,0,1.0,0.0
+V2,orig,pktcap,test benign in Nmap sS trace,15188,0.0006584145377929945,0.00031966945954390273,2,1.0,0.0006584145377929945
+V2,orig,pktcap,test benign in ReplaceRTP trace,7542,0.04136833731105807,0.03904892307757317,2,1.0,0.04852824184566428
+V2,orig,pktcap,test benign in RestAPI crash trace,4280,0.005373831775700935,0.00497051624388073,4,1.0,0.006308411214953271
+V2,orig,pktcap,test malicious Nmap sA,484,0.004132231404958678,0.002066115702479339,0,1.0,1.0
+V2,orig,pktcap,test malicious Nmap sF,220,0.0,0.0,0,1.0,1.0
+V2,orig,pktcap,test malicious Nmap sS,2002,0.0,0.0,0,1.0,1.0
+V2,orig,pktcap,test malicious ReplaceRTP,1353,0.7405764966740577,0.10475691878130902,0,1.0,1.0
+V2,orig,pktcap,test malicious RestAPI crash,2,1.0,0.5,0,1.0,1.0
+V2,orig,pktcap,train benign,119879,0.10039289617030506,0.06614018105739704,45,1.0,0.10701624137672153
+V2,orig,pktcap,val benign,14187,0.19947839571438641,0.148701418504419,7,1.0,0.2180164939733559

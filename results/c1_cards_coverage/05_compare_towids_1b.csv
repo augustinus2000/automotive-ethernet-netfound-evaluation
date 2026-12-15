@@ -1,0 +1,10 @@
+dataset,attack,flow_type,malicious,filter,split,tokenize_default,tokenize_larger,fixsplit_tokenize_default,fixsplit_tokenize_larger,first5_connection
+TOW-IDS dump1 test,C_D,"{""attack-only flow (separate 5-tuple)"": ""1 flows / 85,466 pkts""}",85466,85466,85466,72,456,,,
+TOW-IDS dump1 test,C_R,"{""mixed with Normal"": ""26 flows / 29,847 pkts""}",29847,29847,29847,0,0,,,
+TOW-IDS dump2 test,C_D,"{""attack-only flow (separate 5-tuple)"": ""1 flows / 41,203 pkts""}",41203,41203,41203,72,120,,,
+TOW-IDS dump2 test,C_R,"{""mixed with Normal"": ""26 flows / 29,847 pkts""}",29847,29847,29847,0,0,,,
+CarDS test (V2),Nmap sS,"{""misc 파일(TCP/UDP 아님)"": ""1 flows / 4 pkts"", ""공격만 있는 flow(새 5-tuple)"": ""2002 flows / 2,002 pkts""}",2006,2002,2002,2002,2002,2002,2002,2002
+CarDS test (V2),Nmap sA,"{""benign과 섞인 flow"": ""407 flows / 407 pkts"", ""misc 파일(TCP/UDP 아님)"": ""1 flows / 21 pkts"", ""공격만 있는 flow(새 5-tuple)"": ""130258 flows / 130,258 pkts""}",130686,130665,484,484,484,130665,130665,130665
+CarDS test (V2),Nmap sF,"{""benign과 섞인 flow"": ""293 flows / 293 pkts"", ""공격만 있는 flow(새 5-tuple)"": ""1416 flows / 1,416 pkts""}",1709,1709,220,220,220,1709,1709,1709
+CarDS test (V2),ReplaceRTP,"{""benign과 섞인 flow"": ""1 flows / 21,568 pkts"", ""misc 파일(TCP/UDP 아님)"": ""1 flows / 27 pkts"", ""공격만 있는 flow(새 5-tuple)"": ""1 flows / 26 pkts""}",21621,21594,21594,31,32,31,32,9
+CarDS test (V2),RestAPI crash,"{""benign과 섞인 flow"": ""2 flows / 5 pkts""}",5,5,5,5,5,5,5,4

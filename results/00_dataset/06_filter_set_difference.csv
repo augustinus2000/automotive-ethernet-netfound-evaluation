@@ -1,0 +1,15 @@
+dump,selected_by,group,wirelen,label,packets
+dump1,length_only,0x22ea,60,Normal,778
+dump1,length_only,0x88f5,60,Normal,1214
+dump1,length_only,ARP,60,Normal,1019
+dump1,length_only,AVTP(untagged),82,Normal,74
+dump1,protocol_only,IPv4/UDP,160,Normal,1
+dump1,protocol_only,IPv4/UDP,342,Normal,52
+dump1,protocol_only,IPv4/UDP,384,Normal,16
+dump1,protocol_only,VLAN/AVTP,242,Normal,1
+dump2,length_only,0x22ea,60,Normal,546
+dump2,length_only,0x88f5,60,Normal,902
+dump2,length_only,ARP,60,Normal,730
+dump2,length_only,AVTP(untagged),82,Normal,52
+dump2,protocol_only,IPv4/UDP,342,Normal,38
+dump2,protocol_only,IPv4/UDP,384,Normal,12

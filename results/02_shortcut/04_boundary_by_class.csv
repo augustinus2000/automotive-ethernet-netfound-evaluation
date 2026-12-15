@@ -1,0 +1,13 @@
+method,dump,attack_type,subflows,boundary,boundary_ratio
+fixed12,dump1,C_D,7122,0,0.0
+fixed12,dump1,C_R,6709,0,0.0
+fixed12,dump1,Normal,53282,99,0.0018580383619233513
+fixed12,dump2,C_D,3433,0,0.0
+fixed12,dump2,C_R,6751,0,0.0
+fixed12,dump2,Normal,34937,103,0.00294816383776512
+pktcap,dump1,C_D,1190,0,0.0
+pktcap,dump1,C_R,3889,0,0.0
+pktcap,dump1,Normal,52751,103,0.001952569619533279
+pktcap,dump2,C_D,573,0,0.0
+pktcap,dump2,C_R,3977,0,0.0
+pktcap,dump2,Normal,34636,104,0.0030026561958655736

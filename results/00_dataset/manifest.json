@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-10-15T12:57:34",
+  "raw_dir": "~/tow_ids_sparse_exp/data/raw",
+  "files": {
+    "Automotive_Ethernet_with_Attack_original_10_17_19_50_training.pcap": {
+      "path": "~/tow_ids_sparse_exp/data/raw/Automotive_Ethernet_with_Attack_original_10_17_19_50_training.pcap",
+      "bytes": 198979326,
+      "sha256": "b1796c35ac3249517f8f19b6c6b725d07fee49b1494e2d5d107cc3fa53efe5d2"
+    },
+    "y_train.csv": {
+      "path": "~/tow_ids_sparse_exp/data/raw/y_train.csv",
+      "bytes": 26326022,
+      "sha256": "0bc5be54d4d4319f61ce15185473a09e99a4ef68514b13a258762957e83a6164"
+    },
+    "Automotive_Ethernet_with_Attack_original_10_17_20_04_test.pcap": {
+      "path": "~/tow_ids_sparse_exp/data/raw/Automotive_Ethernet_with_Attack_original_10_17_20_04_test.pcap",
+      "bytes": 134309632,
+      "sha256": "7cf9aaf9158ae9809edac2b562fff568526151ad9eec756ee005af674a13d3ac"
+    },
+    "y_test.csv": {
+      "path": "~/tow_ids_sparse_exp/data/raw/y_test.csv",
+      "bytes": 17173503,
+      "sha256": "9510565cce11e28acc6c99625212f5bb0c9f001f2795576fd7a9bbe2ed5a2e06"
+    }
+  },
+  "aero_repo": {
+    "url": "https://github.com/sallysooo/AERO",
+    "path": "~/external/AERO",
+    "commit": "38765ca067174eacca6f5458d4bc88aac9563819",
+    "commit_date": "2025-08-16 16:18:44 +0900",
+    "dirty": false,
+    "authors": [
+      "Jisoo Kim <<redacted>>",
+      "kimjisoo <<redacted>>",
+      "sallysooo <<redacted>>"
+    ],
+    "files": {
+      "Modularization/src/utils/data_utils.py": "dcc6f454b77bbb39ca539aa706c4ad253a6c8e941d9ff4e9dd3f80fcca629522",
+      "Modularization/src/utils/data_utils_ver2.py": "713d24e72b93efad9b49f7039f3ad69afbc4a9a2d7d6815923d71f47551a4de2"
+    }
+  },
+  "python": "3.10.21",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35"
+}

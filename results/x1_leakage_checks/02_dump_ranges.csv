@@ -1,0 +1,3 @@
+dump,pcap,packets,first_ts_ns,last_ts_ns,first_utc,last_utc,overlaps_other_dump
+dump1,Automotive_Ethernet_with_Attack_original_10_17_19_50_training.pcap,1203737,1599904264715221000,1599904816915384000,2020-09-12 09:51:04.715221+00:00,2020-09-12 10:00:16.915384+00:00,False
+dump2,Automotive_Ethernet_with_Attack_original_10_17_20_04_test.pcap,791611,1599904979795192000,1599905376423838000,2020-09-12 10:02:59.795192+00:00,2020-09-12 10:09:36.423838+00:00,False

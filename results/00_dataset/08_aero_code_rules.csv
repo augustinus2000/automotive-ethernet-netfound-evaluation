@@ -1,0 +1,27 @@
+source,rule,value
+original,length_map,"{60: 'UDP', 68: 'PTP', 90: 'PTP', 82: 'AVTP', 434: 'AVTP'}"
+original,label_special,"[('P_I', 'PTP')]"
+original,drop_unassigned,True
+original,split_args,"[('dataset_train', 'Train', '5', '60', 'False'), ('dataset_train', 'Validation', '60', '71.11', 'False'), ('dataset_train', 'Test', '71.11', 'None', 'True'), ('dataset_test', 'Train', '5', '80', 'False'), ('dataset_test', 'Validation', '80', '91.88', 'False'), ('dataset_test', 'Test', '91.89', 'None', 'True')]"
+original,inclusive_query,True
+original,last5_rule,True
+original,dup_ts_shift_1ms,True
+original,sorted_by_abstime,True
+original,time_base_first_packet,True
+ver2,ethertype_avtp,True
+ver2,ethertype_ptp,True
+ver2,ipv4_udp_only,True
+ver2,unknown_dropped,True
+ver2,vlan_single_tag_at_12,True
+ver2,label_special_if_missed,True
+ver2,train_valid_benign_assert,True
+ver2,no_wirelen_rule,True
+extract_aero_features.py,valid_lengths,"[60, 68, 82, 90, 434]"
+extract_aero_features.py,udp_60,True
+extract_aero_features.py,ptp_68_90,True
+extract_aero_features.py,avtp_82_434,True
+extract_aero_features.py,label_special_pi,True
+extract_aero_features.py,inclusive_query,True
+extract_aero_features.py,trim_last5,True
+extract_aero_features.py,mentions_third_party,True
+extract_aero_features.py,dup_ts_shift,False

@@ -1,0 +1,9 @@
+{
+  "ulimit_n_soft": 1048576,
+  "ulimit_n_hard": 1048576,
+  "max_connection_files_one_trace": 196126,
+  "concurrent_open_files_upper": 472792,
+  "est_total_files": 3246630,
+  "est_bytes_upper": 40457131120,
+  "ok": true
+}

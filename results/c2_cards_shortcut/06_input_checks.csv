@@ -1,0 +1,7 @@
+test,check,ok,detail
+T1 input format,"classic pcap, linktype 1, records = C1 map (V2, V1; 28 traces each)",True,failed []
+T2 MAC / VLAN,"c09: all MAC bytes flipped, VLAN ID ^ 0xABC -> extracted files byte-identical",True,"frames 124,860, VLAN tags changed 115,837, extracted files 253"
+T3/T4 reference,tokenizer re-run equals the 02 arrow (V2 fix pktcap),True,"rows 4,282, mismatched 0"
+T3 addresses / ports,"address fields ^ 0x01010101, ports ^ 0x5A5A -> identical model columns",True,"rows 4,282, mismatched 0, internalIPs membership changed 0"
+T4 absolute time,"all timestamps + 200 days -> identical model columns, start/end shifted",True,"rows 4,282, mismatched 0"
+T5 non-model columns,"start/end time, source_file, labels, flow_duration changed -> identical embeddings",True,"rows 2,048, max |diff| 0.0"
