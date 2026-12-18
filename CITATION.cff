@@ -16,6 +16,15 @@ repository-code: "https://github.com/augustinus2000/automotive-ethernet-netfound
 url: "https://github.com/augustinus2000/automotive-ethernet-netfound-evaluation"
 license: MIT
 version: 1.0.0
+doi: 10.5281/zenodo.25368637
+date-released: 2026-12-18
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25368637
+    description: "Zenodo version DOI of release v1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25368636
+    description: "Zenodo concept DOI (all versions)"
 keywords:
   - automotive Ethernet
   - intrusion detection

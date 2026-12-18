@@ -1,5 +1,7 @@
 # Evaluating Frozen netFound-small for Automotive Ethernet Intrusion Detection
 
+[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.25368636.svg)](https://doi.org/10.5281/zenodo.25368636)
+
 **Input coverage, frozen-model detection, and simple traffic baselines on TOW-IDS and CarDS**
 
 This repository contains the evaluation pipeline, result tables, figures, and the final manuscript of a study that applies a network foundation model (FM) pretrained on general network traffic to automotive Ethernet intrusion detection.
@@ -266,7 +268,12 @@ pdflatex -output-directory=figures/regenerated figures/src/fig_tokenization.tex
 
 ## Citation
 
-If you use the code or results in this repository, please cite the repository itself. Its citation metadata is in [`CITATION.cff`](CITATION.cff); on GitHub, use **Cite this repository** in the sidebar to get the reference in APA or BibTeX format. The citation refers to the research software and results in this repository, not to a published paper. A Zenodo DOI will be added here once it has been issued.
+If you use the code or results in this repository, please cite the repository itself. The releases are archived on Zenodo:
+
+- **All versions (concept DOI):** [10.5281/zenodo.25368636](https://doi.org/10.5281/zenodo.25368636). Use this to cite the project as a whole; it always resolves to the latest release.
+- **Version 1.0.0 (version DOI):** [10.5281/zenodo.25368637](https://doi.org/10.5281/zenodo.25368637). Use this to cite exactly the v1.0.0 release (tag `v1.0.0`, released 2026-12-18), for example when reporting results obtained with it.
+
+Citation metadata is in [`CITATION.cff`](CITATION.cff); on GitHub, use **Cite this repository** in the sidebar to get the reference in APA or BibTeX format. These DOIs identify the research software and results in this repository. They do not indicate that the accompanying manuscript has been peer reviewed or formally published.
 
 ## Paper and references
 
